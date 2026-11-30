@@ -1,41 +1,12 @@
 {
   "date": "2026-11-26",
-  "generated_at": "2026-11-30T09:01:21.843221+00:00",
+  "generated_at": "2026-11-30T13:00:09.877992+00:00",
   "results": {
     "hn_show_ai_7d": {
       "verification_status": "unconfirmed",
       "sources_count": 1,
       "sources": [
         "Show HN AI 7d"
-      ]
-    },
-    "huggingface_blog": {
-      "verification_status": "unconfirmed",
-      "sources_count": 1,
-      "sources": [
-        "Hugging Face Blog"
-      ]
-    },
-    "hn_llm_24h": {
-      "verification_status": "verified",
-      "sources_count": 2,
-      "sources": [
-        "HN top LLM 24h",
-        "Hugging Face Blog"
-      ]
-    },
-    "hn_ai_24h": {
-      "verification_status": "unconfirmed",
-      "sources_count": 1,
-      "sources": [
-        "HN top AI 24h"
-      ]
-    },
-    "latent_space": {
-      "verification_status": "unconfirmed",
-      "sources_count": 1,
-      "sources": [
-        "Latent Space (Substack)"
       ]
     }
   }
