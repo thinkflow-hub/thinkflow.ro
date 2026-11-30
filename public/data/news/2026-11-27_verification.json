@@ -1,6 +1,6 @@
 {
   "date": "2026-11-27",
-  "generated_at": "2026-11-29T09:00:05.046053+00:00",
+  "generated_at": "2026-11-29T21:00:07.514361+00:00",
   "results": {
     "huggingface_blog": {
       "verification_status": "unconfirmed",
@@ -21,8 +21,8 @@
       "verification_status": "verified",
       "sources_count": 2,
       "sources": [
-        "ArXiv cs.AI",
-        "HN top LLM 24h"
+        "HN top LLM 24h",
+        "ArXiv cs.AI"
       ]
     },
     "latent_space": {
@@ -43,16 +43,16 @@
       "verification_status": "verified",
       "sources_count": 2,
       "sources": [
-        "ArXiv cs.AI",
-        "MIT Technology Review AI"
+        "MIT Technology Review AI",
+        "ArXiv cs.AI"
       ]
     },
     "hn_show_ai_7d": {
       "verification_status": "verified",
       "sources_count": 2,
       "sources": [
-        "ArXiv cs.AI",
-        "Show HN AI 7d"
+        "Show HN AI 7d",
+        "ArXiv cs.AI"
       ]
     }
   }
