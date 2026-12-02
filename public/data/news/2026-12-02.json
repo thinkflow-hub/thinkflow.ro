@@ -1,0 +1,1455 @@
+{
+  "date": "2026-12-02",
+  "last_updated": "2026-12-02T06:00:01.507616+00:00",
+  "total_items": 30,
+  "items": [
+    {
+      "source_id": "openai_blog",
+      "source_name": "OpenAI Blog",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "published": "Tue, 01 Dec 2026 16:30:00 GMT",
+      "score": 75,
+      "category": "ai_labs",
+      "weight": 10,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/3LqS85T7rW62goNRkfPevN/f46756085ee4c5f743e775af131f55de/openai-and-aws-expand-partnership-at-re-invent-social.png?w=1600&h=900&fit=fill",
+      "cluster_id": "0494ef44-0c7d-5b01-8a33-ff807dbd7425",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "openai",
+        "aws",
+        "partnership",
+        "expand",
+        "invent"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "OpenAI and AWS expand partnership at re:Invent",
+        "url": "https://openai.com/index/openai-aws-reinvent-2026",
+        "description": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+        "keywords": "AI, tech, news",
+        "datePublished": "Tue, 01 Dec 2026 16:30:00 GMT",
+        "dateModified": "Tue, 01 Dec 2026 16:30:00 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "OpenAI Blog",
+          "url": "https://openai.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 18,
+        "articleBody": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+      }
+    },
+    {
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "description": "",
+      "published": "Tue, 01 Dec 2026 15:56:55 GMT",
+      "score": 67,
+      "category": "ai_labs",
+      "weight": 9,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/QQq0wmkssD9S-AMbK1H9Q.png",
+      "cluster_id": "64da2d0a-9273-5fca-87b0-5954b04e9dec",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "introducing",
+        "tulu",
+        "deep",
+        "research",
+        "trained"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+        "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "Tue, 01 Dec 2026 15:56:55 GMT",
+        "dateModified": "Tue, 01 Dec 2026 15:56:55 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "trending_agent",
+      "source_name": "GitHub Trending — AI Agents",
+      "title": "career-ops-hq/career-ops — Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, ta",
+      "url": "https://github.com/career-ops-hq/career-ops",
+      "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCod",
+      "published": "2026-12-01T16:31:36Z",
+      "score": 66,
+      "category": "open_source",
+      "weight": 10,
+      "stars": 85998,
+      "language": "JavaScript",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "cluster_id": "55d711b2-e016-5657-abe1-735fa3af90f4",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "job",
+        "each",
+        "search",
+        "finder",
+        "scan"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "career-ops-hq/career-ops — Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, ta",
+        "url": "https://github.com/career-ops-hq/career-ops",
+        "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCod",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-01T16:31:36Z",
+        "dateModified": "2026-12-01T16:31:36Z",
+        "author": {
+          "@type": "Organization",
+          "name": "GitHub Trending — AI Agents",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "open_source",
+        "inLanguage": "en-US",
+        "wordCount": 50,
+        "articleBody": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCod"
+      }
+    },
+    {
+      "source_id": "trending_ai",
+      "source_name": "GitHub Trending — AI",
+      "title": "ItzCrazyKns/Vane — Vane is an AI-powered answering engine.",
+      "url": "https://github.com/ItzCrazyKns/Vane",
+      "description": "Vane is an AI-powered answering engine.",
+      "published": "2026-12-01T18:45:16Z",
+      "score": 62,
+      "category": "open_source",
+      "weight": 9,
+      "stars": 38388,
+      "language": "TypeScript",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "cluster_id": "3fa9983d-f100-5229-84b6-1603530317e1",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "vane",
+        "ai-powered",
+        "answering",
+        "engine",
+        "itzcrazykns"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "ItzCrazyKns/Vane — Vane is an AI-powered answering engine.",
+        "url": "https://github.com/ItzCrazyKns/Vane",
+        "description": "Vane is an AI-powered answering engine.",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-01T18:45:16Z",
+        "dateModified": "2026-12-01T18:45:16Z",
+        "author": {
+          "@type": "Organization",
+          "name": "GitHub Trending — AI",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "open_source",
+        "inLanguage": "en-US",
+        "wordCount": 6,
+        "articleBody": "Vane is an AI-powered answering engine."
+      }
+    },
+    {
+      "source_id": "nousresearch_releases",
+      "source_name": "NousResearch releases",
+      "title": "NousResearch releases: Hermes Agent v0.23.6",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6",
+      "description": "# Hermes Agent v0.23.6\n\n**Release Date:** December 1, 2026\n\n> Patch release. This tag rolls up the ~586 PRs merged since v0.23.5 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this window ship with v0.24.0.",
+      "published": "2026-12-02T05:35:59Z",
+      "score": 60,
+      "category": "releases",
+      "weight": 10,
+      "tag": "v0.23.6",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "cluster_id": "43059d58-830a-5b8a-826d-22c2e4995338",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "release",
+        "hermes",
+        "agent",
+        "nousresearch",
+        "date"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "NousResearch releases: Hermes Agent v0.23.6",
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v0.23.6",
+        "description": "# Hermes Agent v0.23.6\n\n**Release Date:** December 1, 2026\n\n> Patch release. This tag rolls up the ~586 PRs merged since v0.23.5 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this window ship with v0.24.0.",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-02T05:35:59Z",
+        "dateModified": "2026-12-02T05:35:59Z",
+        "author": {
+          "@type": "Organization",
+          "name": "NousResearch releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 50,
+        "articleBody": "# Hermes Agent v0.23.6\n\n**Release Date:** December 1, 2026\n\n> Patch release. This tag rolls up the ~586 PRs merged since v0.23.5 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this window ship with v0.24.0."
+      }
+    },
+    {
+      "source_id": "hn_ai_24h",
+      "source_name": "HN top AI 24h",
+      "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+      "description": "",
+      "published": "2026-12-01T12:13:00+00:00",
+      "score": 59,
+      "category": "trending",
+      "weight": 8,
+      "points": 217,
+      "comments_url": "https://news.ycombinator.com/item?id=50713966",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=lkml.iu.edu&sz=64",
+      "cluster_id": "493ac1de-6d82-516a-beba-a11ecc302e5e",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "issues",
+        "squashfs",
+        "fix",
+        "lot",
+        "style"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Squashfs: Fix a lot of AI issues and AI style issues",
+        "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-01T12:13:00+00:00",
+        "dateModified": "2026-12-01T12:13:00+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "HN top AI 24h",
+          "url": "https://lkml.iu.edu"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "trending",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "hn_ai_24h",
+      "source_name": "HN top AI 24h",
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "description": "",
+      "published": "2026-12-01T18:05:55+00:00",
+      "score": 59,
+      "category": "trending",
+      "weight": 8,
+      "points": 156,
+      "comments_url": "https://news.ycombinator.com/item?id=50718594",
+      "sentiment": "neutral",
+      "thumbnail": "https://www.quantamagazine.org/wp-content/uploads/2026/11/Qualia_PlatonicSpaces-crInbarKranz-Social.webp",
+      "cluster_id": "c91dde62-3697-567c-8cce-669b77eefe93",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "michael",
+        "levin",
+        "platonic",
+        "hypothesis",
+        "aims"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+        "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-01T18:05:55+00:00",
+        "dateModified": "2026-12-01T18:05:55+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "HN top AI 24h",
+          "url": "https://www.quantamagazine.org"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "trending",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "hn_ai_24h",
+      "source_name": "HN top AI 24h",
+      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "description": "",
+      "published": "2026-12-01T16:27:59+00:00",
+      "score": 59,
+      "category": "trending",
+      "weight": 8,
+      "points": 366,
+      "comments_url": "https://news.ycombinator.com/item?id=50717029",
+      "sentiment": "neutral",
+      "thumbnail": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png",
+      "cluster_id": "5c02b946-4715-5ac5-91c5-3a7b24d3b510",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "minute",
+        "cache",
+        "claude",
+        "prompt",
+        "gpt"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+        "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-01T16:27:59+00:00",
+        "dateModified": "2026-12-01T16:27:59+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "HN top AI 24h",
+          "url": "https://www.requesty.ai"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "trending",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "ollama_releases",
+      "source_name": "Ollama releases",
+      "title": "Ollama releases: v0.40.20",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1",
+      "description": "## What's Changed\r\n* bump llama-server by @pdevine in https://github.com/ollama/ollama/pull/19953\r\n\r\n\r\n**Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.19...v0.40.20-rc0",
+      "published": "2026-11-28T23:06:39Z",
+      "score": 54,
+      "category": "releases",
+      "weight": 9,
+      "tag": "v0.40.20-rc1",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "cluster_id": "845db8fc-8aee-5528-84bb-0f6123cdce07",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "ollama",
+        "github",
+        "com",
+        "https",
+        "changed"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Ollama releases: v0.40.20",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1",
+        "description": "## What's Changed\r\n* bump llama-server by @pdevine in https://github.com/ollama/ollama/pull/19953\r\n\r\n\r\n**Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.19...v0.40.20-rc0",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-11-28T23:06:39Z",
+        "dateModified": "2026-11-28T23:06:39Z",
+        "author": {
+          "@type": "Organization",
+          "name": "Ollama releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 13,
+        "articleBody": "## What's Changed\r\n* bump llama-server by @pdevine in https://github.com/ollama/ollama/pull/19953\r\n\r\n\r\n**Full Changelog**: https://github.com/ollama/ollama/compare/v0.40.19...v0.40.20-rc0"
+      }
+    },
+    {
+      "source_id": "pod_lex_fridman",
+      "source_name": "Lex Fridman Podcast",
+      "title": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
+      "url": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-kokotajlo",
+      "description": "<p>Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold.<br />\nThank you for listening ❤ Check out our sponsors: <a href=\"https://lexfridman.co",
+      "published": "Tue, 01 Dec 2026 22:43:29 +0000",
+      "score": 52,
+      "category": "ai_labs",
+      "weight": 7,
+      "format": "podcast",
+      "sentiment": "neutral",
+      "thumbnail": "https://lexfridman.com/wordpress/wp-content/uploads/2026/12/thumb_daniel_kokotajlo_f598ceaf.jpg",
+      "cluster_id": "d4711ad4-43b6-520e-80df-64a81f1369e9",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "superintelligent",
+        "threat",
+        "future",
+        "human",
+        "civilization"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "#506 – Threat of Superintelligent AI and the Future of Human Civilization",
+        "url": "https://lexfridman.com/daniel-kokotajlo/?utm_source=rss&utm_medium=rss&utm_campaign=daniel-kokotajlo",
+        "description": "<p>Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold.<br />\nThank you for listening ❤ Check out our sponsors: <a href=\"https://lexfridman.co",
+        "keywords": "AI, tech, news",
+        "datePublished": "Tue, 01 Dec 2026 22:43:29 +0000",
+        "dateModified": "Tue, 01 Dec 2026 22:43:29 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "Lex Fridman Podcast",
+          "url": "https://lexfridman.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 46,
+        "articleBody": "<p>Daniel Kokotajlo is an AI researcher, executive director of the AI Futures Project, lead author of AI 2027 and co-author of AI 2040, detailed scenarios of how the transition to superintelligent AI could unfold.<br />\nThank you for listening ❤ Check out our sponsors: <a href=\"https://lexfridman.co"
+      }
+    },
+    {
+      "source_id": "latent_space",
+      "source_name": "Latent Space (Substack)",
+      "title": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+      "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+      "description": "December 1, 2026 — Amazon, the open frontier lab?",
+      "published": "Wed, 02 Dec 2026 00:02:51 GMT",
+      "score": 48,
+      "category": "newsletters",
+      "weight": 8,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://latent.space/og/card/post/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/6518cdd9e86822d3836695b898e1352e0feadb4f3a51039868270a0c2a1bd684.png",
+      "cluster_id": "1f5b05c0-c0b5-56b8-94b9-27afba1da756",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "amazon",
+        "open",
+        "ainews",
+        "a55b",
+        "weights"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+        "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/",
+        "description": "December 1, 2026 — Amazon, the open frontier lab?",
+        "keywords": "AI, tech, news",
+        "datePublished": "Wed, 02 Dec 2026 00:02:51 GMT",
+        "dateModified": "Wed, 02 Dec 2026 00:02:51 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "Latent Space (Substack)",
+          "url": "https://latent.space"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "newsletters",
+        "inLanguage": "en-US",
+        "wordCount": 9,
+        "articleBody": "December 1, 2026 — Amazon, the open frontier lab?"
+      }
+    },
+    {
+      "source_id": "latent_space",
+      "source_name": "Latent Space (Substack)",
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+      "description": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
+      "published": "Tue, 01 Dec 2026 20:18:12 GMT",
+      "score": 48,
+      "category": "newsletters",
+      "weight": 8,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://latent.space/og/card/post/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/feaf1129008c3ec1dad9e92e1d3ad5b1f749970e1f135d50d847cc81bdf48ef2.png",
+      "cluster_id": "4dfcf8f1-9109-5cda-b2eb-33c02cb31a1c",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "google",
+        "deepmind",
+        "melvin",
+        "johnson",
+        "omar"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+        "url": "https://latent.space/p/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero/",
+        "description": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an...",
+        "keywords": "AI, tech, news",
+        "datePublished": "Tue, 01 Dec 2026 20:18:12 GMT",
+        "dateModified": "Tue, 01 Dec 2026 20:18:12 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "Latent Space (Substack)",
+          "url": "https://latent.space"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "newsletters",
+        "inLanguage": "en-US",
+        "wordCount": 42,
+        "articleBody": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an..."
+      }
+    },
+    {
+      "source_id": "import_ai",
+      "source_name": "Import AI (Jack Clark)",
+      "title": "Import AI 467: Self-sustaining AI viruses; pacing AI progress; confusion about AI and creativity",
+      "url": "https://importai.substack.com/p/import-ai-467-self-sustaining-ai",
+      "description": "When do we build the moon arcology?",
+      "published": "Mon, 03 Aug 2026 13:31:22 GMT",
+      "score": 48,
+      "category": "newsletters",
+      "weight": 8,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!3yYS!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd6d17996-2bef-40a4-abe3-be72a0e8a227_258x258.png",
+      "cluster_id": "da75c291-9d9c-5d66-baeb-52560fd49679",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "import",
+        "self-sustaining",
+        "viruses",
+        "pacing",
+        "progress"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Import AI 467: Self-sustaining AI viruses; pacing AI progress; confusion about AI and creativity",
+        "url": "https://importai.substack.com/p/import-ai-467-self-sustaining-ai",
+        "description": "When do we build the moon arcology?",
+        "keywords": "AI, tech, news",
+        "datePublished": "Mon, 03 Aug 2026 13:31:22 GMT",
+        "dateModified": "Mon, 03 Aug 2026 13:31:22 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "Import AI (Jack Clark)",
+          "url": "https://importai.substack.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "newsletters",
+        "inLanguage": "en-US",
+        "wordCount": 7,
+        "articleBody": "When do we build the moon arcology?"
+      }
+    },
+    {
+      "source_id": "ggml_releases",
+      "source_name": "ggml/llama.cpp releases",
+      "title": "ggml/llama.cpp releases: b12919",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12919",
+      "description": "<details open>\n\nhexagon: optimize IQ2_XSS grid gathers (#33407)\n\nCo-authored-by: Max Krasnyansky <maxk@qti.qualcomm.com>\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml-org/llama.cpp/attestations/75015411>\n\n**macOS/iOS:**\n- [macOS Apple Silicon (arm64)](",
+      "published": "2026-12-02T04:42:36Z",
+      "score": 48,
+      "category": "releases",
+      "weight": 8,
+      "tag": "b12919",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "cluster_id": "c761b72e-2116-536a-acb7-55cc94baf592",
+      "cluster_size": 3,
+      "cluster_topics": [
+        "llama",
+        "cpp",
+        "details",
+        "attestations",
+        "opencl"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "ggml/llama.cpp releases: b12919",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12919",
+        "description": "<details open>\n\nhexagon: optimize IQ2_XSS grid gathers (#33407)\n\nCo-authored-by: Max Krasnyansky <maxk@qti.qualcomm.com>\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml-org/llama.cpp/attestations/75015411>\n\n**macOS/iOS:**\n- [macOS Apple Silicon (arm64)](",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-02T04:42:36Z",
+        "dateModified": "2026-12-02T04:42:36Z",
+        "author": {
+          "@type": "Organization",
+          "name": "ggml/llama.cpp releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 25,
+        "articleBody": "<details open>\n\nhexagon: optimize IQ2_XSS grid gathers (#33407)\n\nCo-authored-by: Max Krasnyansky <maxk@qti.qualcomm.com>\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml-org/llama.cpp/attestations/75015411>\n\n**macOS/iOS:**\n- [macOS Apple Silicon (arm64)]("
+      }
+    },
+    {
+      "source_id": "ggml_releases",
+      "source_name": "ggml/llama.cpp releases",
+      "title": "ggml/llama.cpp releases: b12918",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12918",
+      "description": "<details open>\n\nggml-cuda : optimize mmvq nwarps for Pascal DP4A (#25479)\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml-org/llama.cpp/attestations/75006763>\n\n**macOS/iOS:**\n- [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/",
+      "published": "2026-12-02T04:14:42Z",
+      "score": 48,
+      "category": "releases",
+      "weight": 8,
+      "tag": "b12918",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "cluster_id": "c761b72e-2116-536a-acb7-55cc94baf592",
+      "cluster_size": 3,
+      "cluster_topics": [
+        "llama",
+        "cpp",
+        "details",
+        "attestations",
+        "opencl"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "ggml/llama.cpp releases: b12918",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12918",
+        "description": "<details open>\n\nggml-cuda : optimize mmvq nwarps for Pascal DP4A (#25479)\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml-org/llama.cpp/attestations/75006763>\n\n**macOS/iOS:**\n- [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-02T04:14:42Z",
+        "dateModified": "2026-12-02T04:14:42Z",
+        "author": {
+          "@type": "Organization",
+          "name": "ggml/llama.cpp releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 24,
+        "articleBody": "<details open>\n\nggml-cuda : optimize mmvq nwarps for Pascal DP4A (#25479)\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml-org/llama.cpp/attestations/75006763>\n\n**macOS/iOS:**\n- [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/releases/"
+      }
+    },
+    {
+      "source_id": "ggml_releases",
+      "source_name": "ggml/llama.cpp releases",
+      "title": "ggml/llama.cpp releases: b12917",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12917",
+      "description": "<details open>\n\njinja : support Unicode whitespace and multi-byte chars in strip/trim (#33461)\n\n* jinja : support Unicode whitespace and multi-byte chars in strip/trim\n\nAssisted-by: Antigravity\n\n* jinja : clarify Unicode strip comments and use args.func_name\n\nAssisted-by: Antigravity\n\n---------\n\nCo-",
+      "published": "2026-12-02T03:55:08Z",
+      "score": 48,
+      "category": "releases",
+      "weight": 8,
+      "tag": "b12917",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "cluster_id": "04ac7a36-9bac-5e8c-b9a1-97d3989d5c2e",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "jinja",
+        "unicode",
+        "strip",
+        "whitespace",
+        "multi-byte"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "ggml/llama.cpp releases: b12917",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12917",
+        "description": "<details open>\n\njinja : support Unicode whitespace and multi-byte chars in strip/trim (#33461)\n\n* jinja : support Unicode whitespace and multi-byte chars in strip/trim\n\nAssisted-by: Antigravity\n\n* jinja : clarify Unicode strip comments and use args.func_name\n\nAssisted-by: Antigravity\n\n---------\n\nCo-",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-02T03:55:08Z",
+        "dateModified": "2026-12-02T03:55:08Z",
+        "author": {
+          "@type": "Organization",
+          "name": "ggml/llama.cpp releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 40,
+        "articleBody": "<details open>\n\njinja : support Unicode whitespace and multi-byte chars in strip/trim (#33461)\n\n* jinja : support Unicode whitespace and multi-byte chars in strip/trim\n\nAssisted-by: Antigravity\n\n* jinja : clarify Unicode strip comments and use args.func_name\n\nAssisted-by: Antigravity\n\n---------\n\nCo-"
+      }
+    },
+    {
+      "source_id": "ggml_releases",
+      "source_name": "ggml/llama.cpp releases",
+      "title": "ggml/llama.cpp releases: b12916",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12916",
+      "description": "<details open>\n\nVulkan: one thread per row for soft_max and sum_rows on short rows (#33197)\n\n* vulkan : one thread per row for soft_max and sum_rows on short rows\n\nA row of at most 8 columns got a whole workgroup with a shared memory\nreduction. Each invocation now handles a whole row, with fastdiv f",
+      "published": "2026-12-02T03:36:43Z",
+      "score": 48,
+      "category": "releases",
+      "weight": 8,
+      "tag": "b12916",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "cluster_id": "659eba29-18ba-5119-ab6d-1fa3c5f01f6e",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "row",
+        "vulkan",
+        "thread",
+        "per",
+        "soft_max"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "ggml/llama.cpp releases: b12916",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12916",
+        "description": "<details open>\n\nVulkan: one thread per row for soft_max and sum_rows on short rows (#33197)\n\n* vulkan : one thread per row for soft_max and sum_rows on short rows\n\nA row of at most 8 columns got a whole workgroup with a shared memory\nreduction. Each invocation now handles a whole row, with fastdiv f",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-02T03:36:43Z",
+        "dateModified": "2026-12-02T03:36:43Z",
+        "author": {
+          "@type": "Organization",
+          "name": "ggml/llama.cpp releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 55,
+        "articleBody": "<details open>\n\nVulkan: one thread per row for soft_max and sum_rows on short rows (#33197)\n\n* vulkan : one thread per row for soft_max and sum_rows on short rows\n\nA row of at most 8 columns got a whole workgroup with a shared memory\nreduction. Each invocation now handles a whole row, with fastdiv f"
+      }
+    },
+    {
+      "source_id": "ggml_releases",
+      "source_name": "ggml/llama.cpp releases",
+      "title": "ggml/llama.cpp releases: b12914",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12914",
+      "description": "<details open>\n\nopencl: add log and non-contig scale (#33237)\n\n* opencl: refactor scale\n\nAssisted-by: Codex\n\n* opencl: add log\n\nAssisted-by: Codex\n\n* docs: update OpenCL operation support\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml-org/llama.cpp/atte",
+      "published": "2026-12-02T03:19:57Z",
+      "score": 48,
+      "category": "releases",
+      "weight": 8,
+      "tag": "b12914",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "cluster_id": "c761b72e-2116-536a-acb7-55cc94baf592",
+      "cluster_size": 3,
+      "cluster_topics": [
+        "llama",
+        "cpp",
+        "details",
+        "attestations",
+        "opencl"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "ggml/llama.cpp releases: b12914",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12914",
+        "description": "<details open>\n\nopencl: add log and non-contig scale (#33237)\n\n* opencl: refactor scale\n\nAssisted-by: Codex\n\n* opencl: add log\n\nAssisted-by: Codex\n\n* docs: update OpenCL operation support\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml-org/llama.cpp/atte",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-02T03:19:57Z",
+        "dateModified": "2026-12-02T03:19:57Z",
+        "author": {
+          "@type": "Organization",
+          "name": "ggml/llama.cpp releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 34,
+        "articleBody": "<details open>\n\nopencl: add log and non-contig scale (#33237)\n\n* opencl: refactor scale\n\nAssisted-by: Codex\n\n* opencl: add log\n\nAssisted-by: Codex\n\n* docs: update OpenCL operation support\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml-org/llama.cpp/atte"
+      }
+    },
+    {
+      "source_id": "huggingface_transformers_releases",
+      "source_name": "Transformers releases",
+      "title": "Transformers releases: Release v5.25.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+      "description": "# Release v5.25.0\r\n\r\n\r\n## New Model additions\r\n\r\n### Ergo\r\n\r\n<img width=\"1436\" height=\"772\" alt=\"image\" src=\"https://github.com/user-attachments/assets/54729412-44ef-48f6-8ea1-4b8d3d5c88bc\" />\r\n\r\nAmazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is des",
+      "published": "2026-12-01T18:05:19Z",
+      "score": 42,
+      "category": "releases",
+      "weight": 7,
+      "tag": "v5.25.0",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "cluster_id": "4bba86d1-ca77-5d4f-b5f6-ca5a5198ecfc",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "ergo",
+        "release",
+        "model",
+        "transformers",
+        "additions"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Transformers releases: Release v5.25.0",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.0",
+        "description": "# Release v5.25.0\r\n\r\n\r\n## New Model additions\r\n\r\n### Ergo\r\n\r\n<img width=\"1436\" height=\"772\" alt=\"image\" src=\"https://github.com/user-attachments/assets/54729412-44ef-48f6-8ea1-4b8d3d5c88bc\" />\r\n\r\nAmazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is des",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-01T18:05:19Z",
+        "dateModified": "2026-12-01T18:05:19Z",
+        "author": {
+          "@type": "Organization",
+          "name": "Transformers releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 31,
+        "articleBody": "# Release v5.25.0\r\n\r\n\r\n## New Model additions\r\n\r\n### Ergo\r\n\r\n<img width=\"1436\" height=\"772\" alt=\"image\" src=\"https://github.com/user-attachments/assets/54729412-44ef-48f6-8ea1-4b8d3d5c88bc\" />\r\n\r\nAmazon Ergo is a frontier open-weights model for software engineering and agentic workflows. Ergo is des"
+      }
+    },
+    {
+      "source_id": "hn_ai_24h",
+      "source_name": "HN top AI 24h",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "description": "",
+      "published": "2026-12-02T01:56:11+00:00",
+      "score": 42,
+      "category": "trending",
+      "weight": 8,
+      "points": 79,
+      "comments_url": "https://news.ycombinator.com/item?id=50724017",
+      "sentiment": "neutral",
+      "thumbnail": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
+      "cluster_id": "e12d7aaf-ffae-5d77-9f36-377cb95bfa3b",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "code-driven",
+        "illustrations",
+        "useful",
+        "images",
+        "models"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Code-driven AI illustrations are more useful than images from image models",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-02T01:56:11+00:00",
+        "dateModified": "2026-12-02T01:56:11+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "HN top AI 24h",
+          "url": "https://simonwillison.net"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "trending",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "hn_show_ai_7d",
+      "source_name": "Show HN AI 7d",
+      "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+      "url": "https://gomodel.enterpilot.io/",
+      "description": "",
+      "published": "2026-12-01T14:24:52+00:00",
+      "score": 42,
+      "category": "open_source",
+      "weight": 9,
+      "points": 60,
+      "comments_url": "https://news.ycombinator.com/item?id=50715415",
+      "sentiment": "neutral",
+      "thumbnail": "https://gomodel.enterpilot.io/og-image.png",
+      "cluster_id": "7817c209-7b83-5ee6-b8c9-752cfe6a4c47",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "gomodel",
+        "gateway",
+        "alternative",
+        "open-source",
+        "litellm"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+        "url": "https://gomodel.enterpilot.io/",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-01T14:24:52+00:00",
+        "dateModified": "2026-12-01T14:24:52+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "Show HN AI 7d",
+          "url": "https://gomodel.enterpilot.io"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "open_source",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "hn_ai_24h",
+      "source_name": "HN top AI 24h",
+      "title": "It seems a Gemini ban might not be limited to just Gemini",
+      "url": "https://flaviocopes.com/google-ai-account-bans/",
+      "description": "",
+      "published": "2026-12-01T08:57:09+00:00",
+      "score": 40,
+      "category": "trending",
+      "weight": 8,
+      "points": 68,
+      "comments_url": "https://news.ycombinator.com/item?id=50712458",
+      "sentiment": "neutral",
+      "thumbnail": "https://images.flaviocopes.com/google-ai-account-bans/og.jpg?v=09b28201",
+      "cluster_id": "adc80212-6f79-5a21-8aa2-67a536b6da58",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "gemini",
+        "seems",
+        "ban",
+        "limited"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "It seems a Gemini ban might not be limited to just Gemini",
+        "url": "https://flaviocopes.com/google-ai-account-bans/",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-01T08:57:09+00:00",
+        "dateModified": "2026-12-01T08:57:09+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "HN top AI 24h",
+          "url": "https://flaviocopes.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "trending",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "mit_technology_review_ai",
+      "source_name": "MIT Technology Review AI",
+      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptogra",
+      "published": "Tue, 01 Dec 2026 13:10:00 +0000",
+      "score": 32,
+      "category": "industry",
+      "weight": 8,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/GettyImages-2279230718.jpg?resize=1200,600",
+      "cluster_id": "79c5288a-23a6-529c-8976-cb01d9bfb849",
+      "cluster_size": 2,
+      "cluster_topics": [
+        "cryptography",
+        "anthropic",
+        "bombshell",
+        "download",
+        "breakthrough"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "The Download: AI’s impacts on cryptography and medicine",
+        "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+        "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptogra",
+        "keywords": "AI, tech, news",
+        "datePublished": "Tue, 01 Dec 2026 13:10:00 +0000",
+        "dateModified": "Tue, 01 Dec 2026 13:10:00 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "industry",
+        "inLanguage": "en-US",
+        "wordCount": 45,
+        "articleBody": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Anthropic’s bombshell cryptography breakthrough is kind of fine, actually After days of wild rumors, Anthropic has published new findings in cryptogra"
+      }
+    },
+    {
+      "source_id": "mit_technology_review_ai",
+      "source_name": "MIT Technology Review AI",
+      "title": "Securing the enterprise with AI detection and response",
+      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+      "description": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap",
+      "published": "Tue, 01 Dec 2026 13:00:00 +0000",
+      "score": 32,
+      "category": "industry",
+      "weight": 8,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Crowdstrike-Social-Card-cover.png?resize=1200,600",
+      "cluster_id": "69305661-f70e-5b5f-bc1e-5caf9eacf023",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "customer",
+        "files",
+        "results",
+        "securing",
+        "detection"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Securing the enterprise with AI detection and response",
+        "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+        "description": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap",
+        "keywords": "AI, tech, news",
+        "datePublished": "Tue, 01 Dec 2026 13:00:00 +0000",
+        "dateModified": "Tue, 01 Dec 2026 13:00:00 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "industry",
+        "inLanguage": "en-US",
+        "wordCount": 46,
+        "articleBody": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap"
+      }
+    },
+    {
+      "source_id": "mit_technology_review_ai",
+      "source_name": "MIT Technology Review AI",
+      "title": "Raising the stakes for enterprise networks with AI modernization",
+      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+      "description": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t",
+      "published": "Tue, 01 Dec 2026 12:00:00 +0000",
+      "score": 32,
+      "category": "industry",
+      "weight": 8,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/TataSocialCard-1200v3.png?resize=1200,600",
+      "cluster_id": "588ecd4a-105e-5b8d-a4d1-5366d3d1ddb6",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "networks",
+        "network",
+        "enterprise",
+        "raising",
+        "stakes"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Raising the stakes for enterprise networks with AI modernization",
+        "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+        "description": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t",
+        "keywords": "AI, tech, news",
+        "datePublished": "Tue, 01 Dec 2026 12:00:00 +0000",
+        "dateModified": "Tue, 01 Dec 2026 12:00:00 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "industry",
+        "inLanguage": "en-US",
+        "wordCount": 48,
+        "articleBody": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t"
+      }
+    },
+    {
+      "source_id": "mit_technology_review_ai",
+      "source_name": "MIT Technology Review AI",
+      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+      "description": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthroug",
+      "published": "Tue, 01 Dec 2026 10:25:16 +0000",
+      "score": 32,
+      "category": "industry",
+      "weight": 8,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/numbers.jpg?resize=1200,600",
+      "cluster_id": "79c5288a-23a6-529c-8976-cb01d9bfb849",
+      "cluster_size": 2,
+      "cluster_topics": [
+        "cryptography",
+        "anthropic",
+        "bombshell",
+        "download",
+        "breakthrough"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
+        "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
+        "description": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthroug",
+        "keywords": "AI, tech, news",
+        "datePublished": "Tue, 01 Dec 2026 10:25:16 +0000",
+        "dateModified": "Tue, 01 Dec 2026 10:25:16 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "industry",
+        "inLanguage": "en-US",
+        "wordCount": 43,
+        "articleBody": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthroug"
+      }
+    },
+    {
+      "source_id": "hn_show_ai_7d",
+      "source_name": "Show HN AI 7d",
+      "title": "Show HN: Sandprobe – what can a hijacked AI agent reach from its sandbox?",
+      "url": "https://github.com/summationai/sandprobe",
+      "description": "",
+      "published": "2026-12-01T18:43:04+00:00",
+      "score": 31,
+      "category": "open_source",
+      "weight": 9,
+      "points": 10,
+      "comments_url": "https://news.ycombinator.com/item?id=50719147",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "cluster_id": "0e75521e-3479-510e-b201-92bc7b00fa5b",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "sandprobe",
+        "hijacked",
+        "reach",
+        "sandbox",
+        "show"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Show HN: Sandprobe – what can a hijacked AI agent reach from its sandbox?",
+        "url": "https://github.com/summationai/sandprobe",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-01T18:43:04+00:00",
+        "dateModified": "2026-12-01T18:43:04+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "Show HN AI 7d",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "open_source",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "hn_show_ai_7d",
+      "source_name": "Show HN AI 7d",
+      "title": "Show HN: 2shell – catalog of named AI-era RCE vulns",
+      "url": "https://2shell.wtf",
+      "description": "",
+      "published": "2026-12-01T17:14:41+00:00",
+      "score": 29,
+      "category": "open_source",
+      "weight": 9,
+      "points": 4,
+      "comments_url": "https://news.ycombinator.com/item?id=50717732",
+      "sentiment": "neutral",
+      "thumbnail": "https://2shell.wtf/opengraph-image-12o0cb?c7d4881c06f29d58",
+      "cluster_id": "dc18f585-8a13-5e5a-93fc-71954c526a08",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "shell",
+        "catalog",
+        "named",
+        "ai-era",
+        "rce"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Show HN: 2shell – catalog of named AI-era RCE vulns",
+        "url": "https://2shell.wtf",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-01T17:14:41+00:00",
+        "dateModified": "2026-12-01T17:14:41+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "Show HN AI 7d",
+          "url": "https://2shell.wtf"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "open_source",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "marktechpost",
+      "source_name": "MarkTechPost",
+      "title": "10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, Nexos AI and 5 More Ranked",
+      "url": "https://www.marktechpost.com/2026/12/01/10-best-ai-gateways/",
+      "description": "<p>Marktechpost ranks the 10 best AI gateways for 2026. We compare Bifrost, Portkey, LiteLLM, Kong, TrueFoundry, Cloudflare, Vercel, OpenRouter and Orq.ai on latency, pricing, licensing, governance and deployment.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/01/10-best-ai-gateways/\"",
+      "published": "Wed, 02 Dec 2026 04:34:56 +0000",
+      "score": 24,
+      "category": "industry",
+      "weight": 6,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=www.marktechpost.com&sz=64",
+      "cluster_id": "a72bfe25-766a-56ba-8e0a-3a3c2b27fcae",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "best",
+        "gateways",
+        "bifrost",
+        "portkey",
+        "kong"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "10 Best AI Gateways in 2026: Bifrost, Portkey, LiteLLM, Kong, Nexos AI and 5 More Ranked",
+        "url": "https://www.marktechpost.com/2026/12/01/10-best-ai-gateways/",
+        "description": "<p>Marktechpost ranks the 10 best AI gateways for 2026. We compare Bifrost, Portkey, LiteLLM, Kong, TrueFoundry, Cloudflare, Vercel, OpenRouter and Orq.ai on latency, pricing, licensing, governance and deployment.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/01/10-best-ai-gateways/\"",
+        "keywords": "AI, tech, news",
+        "datePublished": "Wed, 02 Dec 2026 04:34:56 +0000",
+        "dateModified": "Wed, 02 Dec 2026 04:34:56 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "MarkTechPost",
+          "url": "https://www.marktechpost.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "industry",
+        "inLanguage": "en-US",
+        "wordCount": 32,
+        "articleBody": "<p>Marktechpost ranks the 10 best AI gateways for 2026. We compare Bifrost, Portkey, LiteLLM, Kong, TrueFoundry, Cloudflare, Vercel, OpenRouter and Orq.ai on latency, pricing, licensing, governance and deployment.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/01/10-best-ai-gateways/\""
+      }
+    },
+    {
+      "source_id": "marktechpost",
+      "source_name": "MarkTechPost",
+      "title": "Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder",
+      "url": "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/",
+      "description": "<p>Mistral AI released Mistral Multimodal Embed (Clipstral), a 1.24B open-weight model that maps images, videos and multilingual text into one 1,024-dimension space. It leads open models up to 4B on image and video retrieval.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/01/mistral-a",
+      "published": "Tue, 01 Dec 2026 16:09:13 +0000",
+      "score": 24,
+      "category": "industry",
+      "weight": 6,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=www.marktechpost.com&sz=64",
+      "cluster_id": "2ecaeccc-8bb3-50d0-9477-b22b44242361",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "mistral",
+        "multimodal",
+        "embed",
+        "open",
+        "embedder"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Mistral AI Releases Mistral Multimodal Embed, a 1.2B Open Embedder",
+        "url": "https://www.marktechpost.com/2026/12/01/mistral-ai-releases-mistral-multimodal-embed-clipstral/",
+        "description": "<p>Mistral AI released Mistral Multimodal Embed (Clipstral), a 1.24B open-weight model that maps images, videos and multilingual text into one 1,024-dimension space. It leads open models up to 4B on image and video retrieval.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/01/mistral-a",
+        "keywords": "AI, tech, news",
+        "datePublished": "Tue, 01 Dec 2026 16:09:13 +0000",
+        "dateModified": "Tue, 01 Dec 2026 16:09:13 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "MarkTechPost",
+          "url": "https://www.marktechpost.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "industry",
+        "inLanguage": "en-US",
+        "wordCount": 38,
+        "articleBody": "<p>Mistral AI released Mistral Multimodal Embed (Clipstral), a 1.24B open-weight model that maps images, videos and multilingual text into one 1,024-dimension space. It leads open models up to 4B on image and video retrieval.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/01/mistral-a"
+      }
+    }
+  ],
+  "enriched": true,
+  "enriched_at": "2026-12-02T09:05:28.430756+00:00",
+  "enricher_model": "qwen2.5-7b",
+  "clustered": true,
+  "clustered_at": "2026-12-02T09:05:28.525480+00:00",
+  "cluster_threshold": 0.3,
+  "geo_metadata": {
+    "date": "2026-12-02",
+    "generated_at": "2026-12-02T09:12:52.695055+00:00",
+    "schemas_generated": 30,
+    "topics": [],
+    "faq_items": []
+  },
+  "geo_enriched": true,
+  "geo_enriched_at": "2026-12-02T09:12:52.695055+00:00"
+}
