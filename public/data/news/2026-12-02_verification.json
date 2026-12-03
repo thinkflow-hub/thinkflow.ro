@@ -1,19 +1,50 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-03T05:00:08.886691+00:00",
+  "generated_at": "2026-12-03T09:15:02.612409+00:00",
   "results": {
-    "nousresearch_releases": {
+    "openai_blog": {
       "verification_status": "unconfirmed",
       "sources_count": 1,
       "sources": [
+        "OpenAI Blog"
+      ]
+    },
+    "nousresearch_releases": {
+      "verification_status": "verified",
+      "sources_count": 2,
+      "sources": [
+        "OpenAI Blog",
         "NousResearch releases"
       ]
     },
-    "latent_space": {
+    "huggingface_blog": {
       "verification_status": "unconfirmed",
       "sources_count": 1,
       "sources": [
+        "Hugging Face Blog"
+      ]
+    },
+    "hn_ai_24h": {
+      "verification_status": "unconfirmed",
+      "sources_count": 1,
+      "sources": [
+        "HN top AI 24h"
+      ]
+    },
+    "latent_space": {
+      "verification_status": "verified",
+      "sources_count": 2,
+      "sources": [
+        "HN top AI 24h",
         "Latent Space (Substack)"
+      ]
+    },
+    "mistral_blog": {
+      "verification_status": "verified",
+      "sources_count": 2,
+      "sources": [
+        "ggml/llama.cpp releases",
+        "Mistral AI"
       ]
     },
     "ggml_releases": {
@@ -23,11 +54,18 @@
         "ggml/llama.cpp releases"
       ]
     },
-    "hn_ai_24h": {
+    "mit_technology_review_ai": {
       "verification_status": "unconfirmed",
       "sources_count": 1,
       "sources": [
-        "HN top AI 24h"
+        "MIT Technology Review AI"
+      ]
+    },
+    "hn_show_ai_7d": {
+      "verification_status": "unconfirmed",
+      "sources_count": 1,
+      "sources": [
+        "Show HN AI 7d"
       ]
     },
     "marktechpost": {

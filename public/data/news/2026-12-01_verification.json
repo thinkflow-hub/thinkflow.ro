@@ -1,7 +1,14 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-03T05:00:08.885687+00:00",
+  "generated_at": "2026-12-03T09:15:02.613411+00:00",
   "results": {
+    "hn_show_ai_7d": {
+      "verification_status": "unconfirmed",
+      "sources_count": 1,
+      "sources": [
+        "Show HN AI 7d"
+      ]
+    },
     "openai_blog": {
       "verification_status": "unconfirmed",
       "sources_count": 1,
@@ -41,8 +48,8 @@
       "verification_status": "verified",
       "sources_count": 2,
       "sources": [
-        "GitHub Trending — LLM",
-        "Lex Fridman Podcast"
+        "Lex Fridman Podcast",
+        "GitHub Trending — LLM"
       ]
     },
     "trending_llm": {
@@ -64,13 +71,6 @@
       "sources_count": 1,
       "sources": [
         "Transformers releases"
-      ]
-    },
-    "hn_show_ai_7d": {
-      "verification_status": "unconfirmed",
-      "sources_count": 1,
-      "sources": [
-        "Show HN AI 7d"
       ]
     },
     "mit_technology_review_ai": {
