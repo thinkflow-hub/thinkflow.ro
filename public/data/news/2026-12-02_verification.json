@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-03T17:00:16.118666+00:00",
+  "generated_at": "2026-12-03T21:00:07.444657+00:00",
   "results": {
     "openai_blog": {
       "verification_status": "unconfirmed",
@@ -13,8 +13,8 @@
       "verification_status": "verified",
       "sources_count": 2,
       "sources": [
-        "OpenAI Blog",
-        "NousResearch releases"
+        "NousResearch releases",
+        "OpenAI Blog"
       ]
     },
     "huggingface_blog": {
@@ -35,16 +35,16 @@
       "verification_status": "verified",
       "sources_count": 2,
       "sources": [
-        "Latent Space (Substack)",
-        "HN top AI 24h"
+        "HN top AI 24h",
+        "Latent Space (Substack)"
       ]
     },
     "mistral_blog": {
       "verification_status": "verified",
       "sources_count": 2,
       "sources": [
-        "Mistral AI",
-        "ggml/llama.cpp releases"
+        "ggml/llama.cpp releases",
+        "Mistral AI"
       ]
     },
     "ggml_releases": {
