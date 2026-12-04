@@ -1,6 +1,6 @@
 {
   "date": "2026-12-01",
-  "generated_at": "2026-12-04T09:00:34.690120+00:00",
+  "generated_at": "2026-12-04T13:00:06.559752+00:00",
   "results": {
     "hn_show_ai_7d": {
       "verification_status": "unconfirmed",
@@ -45,18 +45,10 @@
       ]
     },
     "pod_lex_fridman": {
-      "verification_status": "verified",
-      "sources_count": 2,
-      "sources": [
-        "Lex Fridman Podcast",
-        "GitHub Trending — LLM"
-      ]
-    },
-    "trending_llm": {
       "verification_status": "unconfirmed",
       "sources_count": 1,
       "sources": [
-        "GitHub Trending — LLM"
+        "Lex Fridman Podcast"
       ]
     },
     "latent_space": {
@@ -85,20 +77,6 @@
       "sources_count": 1,
       "sources": [
         "MarkTechPost"
-      ]
-    },
-    "nousresearch_releases": {
-      "verification_status": "unconfirmed",
-      "sources_count": 1,
-      "sources": [
-        "NousResearch releases"
-      ]
-    },
-    "ggml_releases": {
-      "verification_status": "unconfirmed",
-      "sources_count": 1,
-      "sources": [
-        "ggml/llama.cpp releases"
       ]
     }
   }
