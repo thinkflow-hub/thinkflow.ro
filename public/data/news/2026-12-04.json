@@ -1,0 +1,1451 @@
+{
+  "date": "2026-12-04",
+  "last_updated": "2026-12-04T06:00:01.500549+00:00",
+  "total_items": 30,
+  "items": [
+    {
+      "source_id": "openai_blog",
+      "source_name": "OpenAI Blog",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "description": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "published": "Thu, 03 Dec 2026 12:00:00 GMT",
+      "score": 75,
+      "category": "ai_labs",
+      "weight": 10,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/4ZS0o1ptFdm4gcLSp43XqE/adba41479316613ef5e7f5dc0c80d873/how-we-measure-alignment-social.png?w=1600&h=900&fit=fill",
+      "cluster_id": "0494ef44-0c7d-5b01-8a33-ff807dbd7425",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "measure",
+        "alignment",
+        "through",
+        "static",
+        "evals"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "How we measure alignment",
+        "url": "https://openai.com/index/how-we-measure-alignment",
+        "description": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+        "keywords": "AI, tech, news",
+        "datePublished": "Thu, 03 Dec 2026 12:00:00 GMT",
+        "dateModified": "Thu, 03 Dec 2026 12:00:00 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "OpenAI Blog",
+          "url": "https://openai.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 26,
+        "articleBody": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+      }
+    },
+    {
+      "source_id": "openai_blog",
+      "source_name": "OpenAI Blog",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "description": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "published": "Thu, 03 Dec 2026 14:00:00 GMT",
+      "score": 75,
+      "category": "ai_labs",
+      "weight": 10,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/2L72uPoBSjK97itM3XrvHr/8c94fd50ce5f79ed125d5791815b46a7/Intuit-NightFalcon-SEO.png?w=1600&h=900&fit=fill",
+      "cluster_id": "64da2d0a-9273-5fca-87b0-5954b04e9dec",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "intuit",
+        "nightfalcon",
+        "openai",
+        "secure",
+        "complex"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "url": "https://openai.com/business/customer-stories/intuit",
+        "description": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+        "keywords": "AI, tech, news",
+        "datePublished": "Thu, 03 Dec 2026 14:00:00 GMT",
+        "dateModified": "Thu, 03 Dec 2026 14:00:00 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "OpenAI Blog",
+          "url": "https://openai.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 15,
+        "articleBody": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+      }
+    },
+    {
+      "source_id": "openai_blog",
+      "source_name": "OpenAI Blog",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "description": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "published": "Thu, 03 Dec 2026 08:00:00 GMT",
+      "score": 75,
+      "category": "ai_labs",
+      "weight": 10,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/4X6eOKOY9LAkPWQjZz0PaA/e24a32e0928ab017396904c0f0568c7a/og.png?w=1600&h=900&fit=fill",
+      "cluster_id": "55d711b2-e016-5657-abe1-735fa3af90f4",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "legal",
+        "pillsbury",
+        "collective",
+        "knowledge",
+        "chief"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Pillsbury is rethinking access to its collective legal knowledge",
+        "url": "https://openai.com/business/customer-stories/pillsbury",
+        "description": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+        "keywords": "AI, tech, news",
+        "datePublished": "Thu, 03 Dec 2026 08:00:00 GMT",
+        "dateModified": "Thu, 03 Dec 2026 08:00:00 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "OpenAI Blog",
+          "url": "https://openai.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 24,
+        "articleBody": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+      }
+    },
+    {
+      "source_id": "google_ai_blog",
+      "source_name": "Google AI Blog",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp\">Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "published": "Thu, 03 Dec 2026 18:00:00 +0000",
+      "score": 67,
+      "category": "ai_labs",
+      "weight": 9,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-1300.png",
+      "cluster_id": "b0ea0ff2-3cd1-529a-ab07-f7daa74b6a68",
+      "cluster_size": 2,
+      "cluster_topics": [
+        "mid-conversation",
+        "instructions",
+        "november",
+        "storage",
+        "googleapis"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Introducing mid-conversation instructions in the Gemini API",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+        "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp\">Update system instructions and tools mid-conversation while preserving your prompt cache.",
+        "keywords": "AI, tech, news",
+        "datePublished": "Thu, 03 Dec 2026 18:00:00 +0000",
+        "dateModified": "Thu, 03 Dec 2026 18:00:00 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "Google AI Blog",
+          "url": "https://blog.google"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 12,
+        "articleBody": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp\">Update system instructions and tools mid-conversation while preserving your prompt cache."
+      }
+    },
+    {
+      "source_id": "google_ai_blog",
+      "source_name": "Google AI Blog",
+      "title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from November 2026",
+      "published": "Thu, 03 Dec 2026 17:00:00 +0000",
+      "score": 67,
+      "category": "ai_labs",
+      "weight": 9,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.width-1300.png",
+      "cluster_id": "b0ea0ff2-3cd1-529a-ab07-f7daa74b6a68",
+      "cluster_size": 2,
+      "cluster_topics": [
+        "mid-conversation",
+        "instructions",
+        "november",
+        "storage",
+        "googleapis"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "The latest AI news we announced in November 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+        "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from November 2026",
+        "keywords": "AI, tech, news",
+        "datePublished": "Thu, 03 Dec 2026 17:00:00 +0000",
+        "dateModified": "Thu, 03 Dec 2026 17:00:00 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "Google AI Blog",
+          "url": "https://blog.google"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 10,
+        "articleBody": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/AI_Recap_November_hero.max-600x600.format-webp.webp\">Here are Google’s latest AI updates from November 2026"
+      }
+    },
+    {
+      "source_id": "google_ai_blog",
+      "source_name": "Google AI Blog",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp\">See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "published": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "score": 67,
+      "category": "ai_labs",
+      "weight": 9,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.width-1300.png",
+      "cluster_id": "a4c18387-a429-55ce-87fb-28ae2c74a44f",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "holiday",
+        "trends",
+        "prompts",
+        "try",
+        "gemini"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "3 Gemini holiday trends — and prompts to try",
+        "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+        "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp\">See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+        "keywords": "AI, tech, news",
+        "datePublished": "Thu, 03 Dec 2026 14:00:00 +0000",
+        "dateModified": "Thu, 03 Dec 2026 14:00:00 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "Google AI Blog",
+          "url": "https://blog.google"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 21,
+        "articleBody": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Holiday_Trends.max-600x600.format-webp.webp\">See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try."
+      }
+    },
+    {
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "description": "",
+      "published": "Fri, 04 Dec 2026 00:00:00 GMT",
+      "score": 67,
+      "category": "ai_labs",
+      "weight": 9,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://huggingface.co/blog/assets/qwen4/thumbnail.png",
+      "cluster_id": "064b7cce-d220-5130-a2de-0f13306aa494",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "welcome",
+        "cutting-edge",
+        "intelligence",
+        "on-device",
+        "qwen"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "url": "https://huggingface.co/blog/qwen4",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "Fri, 04 Dec 2026 00:00:00 GMT",
+        "dateModified": "Fri, 04 Dec 2026 00:00:00 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "title": "Evaluating agents entirely on the Hub",
+      "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+      "description": "",
+      "published": "Sat, 28 Nov 2026 00:00:00 GMT",
+      "score": 67,
+      "category": "ai_labs",
+      "weight": 9,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://huggingface.co/blog/assets/agent-evals-on-the-hub/thumbnail.png",
+      "cluster_id": "a8f13988-3665-5932-be0e-9a3eb841842d",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "evaluating",
+        "entirely",
+        "hub",
+        "agents"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Evaluating agents entirely on the Hub",
+        "url": "https://huggingface.co/blog/agent-evals-on-the-hub",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "Sat, 28 Nov 2026 00:00:00 GMT",
+        "dateModified": "Sat, 28 Nov 2026 00:00:00 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "trending_ai",
+      "source_name": "GitHub Trending — AI",
+      "title": "Significant-Gravitas/AutoGPT — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+      "published": "2026-12-04T05:59:09Z",
+      "score": 62,
+      "category": "open_source",
+      "weight": 9,
+      "stars": 188274,
+      "language": "Python",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "cluster_id": "4288b62f-b04e-59ef-a85e-6bc5257a8040",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "autogpt",
+        "gives",
+        "team",
+        "experts",
+        "research"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Significant-Gravitas/AutoGPT — AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-ho",
+        "url": "https://github.com/Significant-Gravitas/AutoGPT",
+        "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-04T05:59:09Z",
+        "dateModified": "2026-12-04T05:59:09Z",
+        "author": {
+          "@type": "Organization",
+          "name": "GitHub Trending — AI",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "open_source",
+        "inLanguage": "en-US",
+        "wordCount": 27,
+        "articleBody": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access."
+      }
+    },
+    {
+      "source_id": "trending_ai",
+      "source_name": "GitHub Trending — AI",
+      "title": "mvanhorn/last30days-skill — The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "published": "2026-12-03T06:41:32Z",
+      "score": 62,
+      "category": "open_source",
+      "weight": 9,
+      "stars": 80367,
+      "language": "Python",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "cluster_id": "565060f3-1c42-5aa7-8cd3-ce9b24f64879",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "agentic",
+        "social",
+        "engine",
+        "skill",
+        "researches"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "mvanhorn/last30days-skill — The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Pol",
+        "url": "https://github.com/mvanhorn/last30days-skill",
+        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-03T06:41:32Z",
+        "dateModified": "2026-12-03T06:41:32Z",
+        "author": {
+          "@type": "Organization",
+          "name": "GitHub Trending — AI",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "open_source",
+        "inLanguage": "en-US",
+        "wordCount": 23,
+        "articleBody": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
+      }
+    },
+    {
+      "source_id": "trending_ai",
+      "source_name": "GitHub Trending — AI",
+      "title": "LibreChat-AI/LibreChat — The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Featu",
+      "url": "https://github.com/LibreChat-AI/LibreChat",
+      "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secur",
+      "published": "2026-12-04T05:47:27Z",
+      "score": 62,
+      "category": "open_source",
+      "weight": 9,
+      "stars": 47814,
+      "language": "TypeScript",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "cluster_id": "0d32cded-1650-5bd2-b79a-d7b1a4902c16",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "open-source",
+        "self-hosted",
+        "unified",
+        "deepseek",
+        "local"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "LibreChat-AI/LibreChat — The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Featu",
+        "url": "https://github.com/LibreChat-AI/LibreChat",
+        "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secur",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-04T05:47:27Z",
+        "dateModified": "2026-12-04T05:47:27Z",
+        "author": {
+          "@type": "Organization",
+          "name": "GitHub Trending — AI",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "open_source",
+        "inLanguage": "en-US",
+        "wordCount": 40,
+        "articleBody": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secur"
+      }
+    },
+    {
+      "source_id": "hn_llm_24h",
+      "source_name": "HN top LLM 24h",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "description": "",
+      "published": "2026-12-04T00:55:48+00:00",
+      "score": 62,
+      "category": "trending",
+      "weight": 9,
+      "points": 342,
+      "comments_url": "https://news.ycombinator.com/item?id=50754860",
+      "sentiment": "neutral",
+      "thumbnail": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
+      "cluster_id": "3f10a1db-9948-537d-ac43-54cace17de33",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "quit",
+        "big",
+        "tech",
+        "build"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "I quit big tech to build with AI",
+        "url": "https://drawsolve.com/blog/building-with-ai",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-04T00:55:48+00:00",
+        "dateModified": "2026-12-04T00:55:48+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "HN top LLM 24h",
+          "url": "https://drawsolve.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "trending",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "hn_ai_24h",
+      "source_name": "HN top AI 24h",
+      "title": "A fictional, and simplified, account of an AI-enabled attack",
+      "url": "https://ai-killchain.airwars.org",
+      "description": "",
+      "published": "2026-12-03T08:18:38+00:00",
+      "score": 59,
+      "category": "trending",
+      "weight": 8,
+      "points": 538,
+      "comments_url": "https://news.ycombinator.com/item?id=50742477",
+      "sentiment": "neutral",
+      "thumbnail": "https://ai-killchain.airwars.org/images/small-og-image.png",
+      "cluster_id": "46129602-dabb-5681-8be5-bc7d88d3702d",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "fictional",
+        "simplified",
+        "account",
+        "ai-enabled",
+        "attack"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "A fictional, and simplified, account of an AI-enabled attack",
+        "url": "https://ai-killchain.airwars.org",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-03T08:18:38+00:00",
+        "dateModified": "2026-12-03T08:18:38+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "HN top AI 24h",
+          "url": "https://ai-killchain.airwars.org"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "trending",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "hn_ai_24h",
+      "source_name": "HN top AI 24h",
+      "title": "Redmond WA Police secretly implemented AI mass surveillance",
+      "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+      "description": "",
+      "published": "2026-12-03T20:58:47+00:00",
+      "score": 59,
+      "category": "trending",
+      "weight": 8,
+      "points": 241,
+      "comments_url": "https://news.ycombinator.com/item?id=50752383",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=eastsidewatch.com&sz=64",
+      "cluster_id": "43e90d32-a9e3-5c99-98da-37252cf64f49",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "redmond",
+        "police",
+        "secretly",
+        "implemented",
+        "mass"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Redmond WA Police secretly implemented AI mass surveillance",
+        "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-03T20:58:47+00:00",
+        "dateModified": "2026-12-03T20:58:47+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "HN top AI 24h",
+          "url": "https://eastsidewatch.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "trending",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "hn_ai_24h",
+      "source_name": "HN top AI 24h",
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "description": "",
+      "published": "2026-12-04T02:12:12+00:00",
+      "score": 59,
+      "category": "trending",
+      "weight": 8,
+      "points": 428,
+      "comments_url": "https://news.ycombinator.com/item?id=50755448",
+      "sentiment": "neutral",
+      "thumbnail": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "cluster_id": "de223605-cbc8-5005-842c-ad0a3194bc6f",
+      "cluster_size": 2,
+      "cluster_topics": [
+        "qwen4-35b-a3b",
+        "github",
+        "https",
+        "com",
+        "alibaba"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Qwen4-35B-A3B",
+        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-04T02:12:12+00:00",
+        "dateModified": "2026-12-04T02:12:12+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "HN top AI 24h",
+          "url": "https://huggingface.co"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "trending",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "ollama_releases",
+      "source_name": "Ollama releases",
+      "title": "Ollama releases: v0.40.21",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+      "description": "## Qwen4-35B-A3B \r\n\r\nAlibaba's new Qwen4-35B-A3B is now available. \r\n\r\n<img width=\"5400\" height=\"3600\" alt=\"image\" src=\"https://github.com/user-attachments/assets/fe42b0b2-1f65-43e9-ab1e-0030bd3a13d6\" />\r\n\r\n## What's Changed\r\n* build: add sm120 to cuda woa preset by @sarahwu185 in https://github.com",
+      "published": "2026-12-04T03:20:31Z",
+      "score": 54,
+      "category": "releases",
+      "weight": 9,
+      "tag": "v0.40.21",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "cluster_id": "de223605-cbc8-5005-842c-ad0a3194bc6f",
+      "cluster_size": 2,
+      "cluster_topics": [
+        "qwen4-35b-a3b",
+        "github",
+        "https",
+        "com",
+        "alibaba"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Ollama releases: v0.40.21",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+        "description": "## Qwen4-35B-A3B \r\n\r\nAlibaba's new Qwen4-35B-A3B is now available. \r\n\r\n<img width=\"5400\" height=\"3600\" alt=\"image\" src=\"https://github.com/user-attachments/assets/fe42b0b2-1f65-43e9-ab1e-0030bd3a13d6\" />\r\n\r\n## What's Changed\r\n* build: add sm120 to cuda woa preset by @sarahwu185 in https://github.com",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-04T03:20:31Z",
+        "dateModified": "2026-12-04T03:20:31Z",
+        "author": {
+          "@type": "Organization",
+          "name": "Ollama releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 29,
+        "articleBody": "## Qwen4-35B-A3B \r\n\r\nAlibaba's new Qwen4-35B-A3B is now available. \r\n\r\n<img width=\"5400\" height=\"3600\" alt=\"image\" src=\"https://github.com/user-attachments/assets/fe42b0b2-1f65-43e9-ab1e-0030bd3a13d6\" />\r\n\r\n## What's Changed\r\n* build: add sm120 to cuda woa preset by @sarahwu185 in https://github.com"
+      }
+    },
+    {
+      "source_id": "ollama_releases",
+      "source_name": "Ollama releases",
+      "title": "Ollama releases: v0.40.20",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
+      "description": "## Medgemma 2\r\n\r\nMedgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows.\r\n\r\n```sh\r\nollama run medgemma2\r\n```\r\n\r\n## Molmo 3\r\n\r\nMolmo 3 is Ai2's open vision-language model family, available in 4B and 8B sizes. It adds stronger multi-image, 3D and spatial",
+      "published": "2026-11-28T23:06:39Z",
+      "score": 54,
+      "category": "releases",
+      "weight": 9,
+      "tag": "v0.40.20",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "cluster_id": "3e258342-a1f3-58e2-99f5-d432527f63ab",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "medgemma",
+        "molmo",
+        "ollama",
+        "model",
+        "open"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Ollama releases: v0.40.20",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20",
+        "description": "## Medgemma 2\r\n\r\nMedgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows.\r\n\r\n```sh\r\nollama run medgemma2\r\n```\r\n\r\n## Molmo 3\r\n\r\nMolmo 3 is Ai2's open vision-language model family, available in 4B and 8B sizes. It adds stronger multi-image, 3D and spatial",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-11-28T23:06:39Z",
+        "dateModified": "2026-11-28T23:06:39Z",
+        "author": {
+          "@type": "Organization",
+          "name": "Ollama releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 48,
+        "articleBody": "## Medgemma 2\r\n\r\nMedgemma 2 is Google's most advanced open model for health AI, built for real-world clinical workflows.\r\n\r\n```sh\r\nollama run medgemma2\r\n```\r\n\r\n## Molmo 3\r\n\r\nMolmo 3 is Ai2's open vision-language model family, available in 4B and 8B sizes. It adds stronger multi-image, 3D and spatial"
+      }
+    },
+    {
+      "source_id": "hn_ai_24h",
+      "source_name": "HN top AI 24h",
+      "title": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+      "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+      "description": "",
+      "published": "2026-12-03T17:59:50+00:00",
+      "score": 50,
+      "category": "trending",
+      "weight": 8,
+      "points": 110,
+      "comments_url": "https://news.ycombinator.com/item?id=50749819",
+      "sentiment": "neutral",
+      "thumbnail": "https://s.yimg.com/lo/mysterio/api/bd22ce00c6a6c4040798007ff6b9cdd7bd78771842d96ad1243c8c5ef6f1bb2a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2026-02%2F5a1de930-028d-11f1-af1f-146963aafdc6",
+      "cluster_id": "09829725-e33c-5ce8-8454-de087fee3531",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "goldman",
+        "sachs",
+        "seeing",
+        "first",
+        "signs"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Goldman Sachs is seeing the first signs of AI taking American jobs",
+        "url": "https://finance.yahoo.com/markets/article/goldman-sachs-is-seeing-the-first-signs-of-ai-taking-american-jobs-191438734.html",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-03T17:59:50+00:00",
+        "dateModified": "2026-12-03T17:59:50+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "HN top AI 24h",
+          "url": "https://finance.yahoo.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "trending",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "latent_space",
+      "source_name": "Latent Space (Substack)",
+      "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+      "description": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
+      "published": "Fri, 04 Dec 2026 04:47:10 GMT",
+      "score": 48,
+      "category": "newsletters",
+      "weight": 8,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://latent.space/og/card/post/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/b32c0d961e849d045efb2fec6b17b58e76899c85964531a9b4169d5bfe3ab71d.png",
+      "cluster_id": "4bba86d1-ca77-5d4f-b5f6-ca5a5198ecfc",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "bots",
+        "drive",
+        "cognition",
+        "baseten",
+        "hot"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+        "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+        "description": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
+        "keywords": "AI, tech, news",
+        "datePublished": "Fri, 04 Dec 2026 04:47:10 GMT",
+        "dateModified": "Fri, 04 Dec 2026 04:47:10 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "Latent Space (Substack)",
+          "url": "https://latent.space"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "newsletters",
+        "inLanguage": "en-US",
+        "wordCount": 18,
+        "articleBody": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers."
+      }
+    },
+    {
+      "source_id": "latent_space",
+      "source_name": "Latent Space (Substack)",
+      "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+      "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+      "description": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+      "published": "Thu, 03 Dec 2026 06:03:43 GMT",
+      "score": 48,
+      "category": "newsletters",
+      "weight": 8,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://latent.space/og/card/post/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/9c7332fea7656e60fb17dab94bde91b89aac7d51033d4cb59383399d7b6da2a7.png",
+      "cluster_id": "e12d7aaf-ffae-5d77-9f36-377cb95bfa3b",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "post-quantum",
+        "cryptography",
+        "nsa",
+        "frontier",
+        "labs"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+        "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+        "description": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+        "keywords": "AI, tech, news",
+        "datePublished": "Thu, 03 Dec 2026 06:03:43 GMT",
+        "dateModified": "Thu, 03 Dec 2026 06:03:43 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "Latent Space (Substack)",
+          "url": "https://latent.space"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "newsletters",
+        "inLanguage": "en-US",
+        "wordCount": 27,
+        "articleBody": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory."
+      }
+    },
+    {
+      "source_id": "ggml_releases",
+      "source_name": "ggml/llama.cpp releases",
+      "title": "ggml/llama.cpp releases: b12973",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12973",
+      "description": "<details open>\n\nhexagon: move conv2d_dw kernels to a separate file (#32982)\n\n* hexagon: move conv2d-dw kernels to conv2d-dw-ops.c\n\n* hexagon: split conv2d-dw headers as well\n\n* hexagon: add support for f16/f32 mixed types in conv2d\n\n---------\n\nCo-authored-by: Max Krasnyansky <maxk@qti.qualcomm.com>",
+      "published": "2026-12-03T23:47:15Z",
+      "score": 48,
+      "category": "releases",
+      "weight": 8,
+      "tag": "b12973",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "cluster_id": "9ba54365-96cd-558d-94a6-9ad924e1d5b9",
+      "cluster_size": 2,
+      "cluster_topics": [
+        "hexagon",
+        "conv2d-dw",
+        "f16",
+        "move",
+        "conv2d_dw"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "ggml/llama.cpp releases: b12973",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12973",
+        "description": "<details open>\n\nhexagon: move conv2d_dw kernels to a separate file (#32982)\n\n* hexagon: move conv2d-dw kernels to conv2d-dw-ops.c\n\n* hexagon: split conv2d-dw headers as well\n\n* hexagon: add support for f16/f32 mixed types in conv2d\n\n---------\n\nCo-authored-by: Max Krasnyansky <maxk@qti.qualcomm.com>",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-03T23:47:15Z",
+        "dateModified": "2026-12-03T23:47:15Z",
+        "author": {
+          "@type": "Organization",
+          "name": "ggml/llama.cpp releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 40,
+        "articleBody": "<details open>\n\nhexagon: move conv2d_dw kernels to a separate file (#32982)\n\n* hexagon: move conv2d-dw kernels to conv2d-dw-ops.c\n\n* hexagon: split conv2d-dw headers as well\n\n* hexagon: add support for f16/f32 mixed types in conv2d\n\n---------\n\nCo-authored-by: Max Krasnyansky <maxk@qti.qualcomm.com>"
+      }
+    },
+    {
+      "source_id": "ggml_releases",
+      "source_name": "ggml/llama.cpp releases",
+      "title": "ggml/llama.cpp releases: b12972",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12972",
+      "description": "<details open>\n\nvulkan: add subgroup shader for pool1d (#33221)\n\n* vulkan: add subgroup shader for pool1d\n\nAssisted-by: Google AI Search\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml-org/llama.cpp/attestations/76080638>\n\n**macOS/iOS:**\n- [macOS Apple S",
+      "published": "2026-12-03T23:25:14Z",
+      "score": 48,
+      "category": "releases",
+      "weight": 8,
+      "tag": "b12972",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "cluster_id": "e811248d-51b3-5497-a4e5-69ee51f277c9",
+      "cluster_size": 2,
+      "cluster_topics": [
+        "llama",
+        "details",
+        "attestations",
+        "https",
+        "co-authored-by"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "ggml/llama.cpp releases: b12972",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12972",
+        "description": "<details open>\n\nvulkan: add subgroup shader for pool1d (#33221)\n\n* vulkan: add subgroup shader for pool1d\n\nAssisted-by: Google AI Search\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml-org/llama.cpp/attestations/76080638>\n\n**macOS/iOS:**\n- [macOS Apple S",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-03T23:25:14Z",
+        "dateModified": "2026-12-03T23:25:14Z",
+        "author": {
+          "@type": "Organization",
+          "name": "ggml/llama.cpp releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 32,
+        "articleBody": "<details open>\n\nvulkan: add subgroup shader for pool1d (#33221)\n\n* vulkan: add subgroup shader for pool1d\n\nAssisted-by: Google AI Search\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml-org/llama.cpp/attestations/76080638>\n\n**macOS/iOS:**\n- [macOS Apple S"
+      }
+    },
+    {
+      "source_id": "ggml_releases",
+      "source_name": "ggml/llama.cpp releases",
+      "title": "ggml/llama.cpp releases: b12971",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12971",
+      "description": "<details open>\n\nrpc : fix stale alloc_size cache entry reused for larger src tensor (#33611)\n\nThe RPC client's alloc-size cache key for\nggml_backend_rpc_buffer_type_get_alloc_size() omits the src tensors.\nFor ops in ggml_op_alloc_size_may_expand() the server-side allocation\nsize can depend on a src,",
+      "published": "2026-12-03T23:07:40Z",
+      "score": 48,
+      "category": "releases",
+      "weight": 8,
+      "tag": "b12971",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "cluster_id": "58201020-5bf5-516f-9d0a-d9391bb0307c",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "rpc",
+        "src",
+        "cache",
+        "b12971",
+        "stale"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "ggml/llama.cpp releases: b12971",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12971",
+        "description": "<details open>\n\nrpc : fix stale alloc_size cache entry reused for larger src tensor (#33611)\n\nThe RPC client's alloc-size cache key for\nggml_backend_rpc_buffer_type_get_alloc_size() omits the src tensors.\nFor ops in ggml_op_alloc_size_may_expand() the server-side allocation\nsize can depend on a src,",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-03T23:07:40Z",
+        "dateModified": "2026-12-03T23:07:40Z",
+        "author": {
+          "@type": "Organization",
+          "name": "ggml/llama.cpp releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 40,
+        "articleBody": "<details open>\n\nrpc : fix stale alloc_size cache entry reused for larger src tensor (#33611)\n\nThe RPC client's alloc-size cache key for\nggml_backend_rpc_buffer_type_get_alloc_size() omits the src tensors.\nFor ops in ggml_op_alloc_size_may_expand() the server-side allocation\nsize can depend on a src,"
+      }
+    },
+    {
+      "source_id": "ggml_releases",
+      "source_name": "ggml/llama.cpp releases",
+      "title": "ggml/llama.cpp releases: b12969",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12969",
+      "description": "<details open>\n\nmodel: qwen4 (#33626)\n\nCo-authored-by: Sigbjørn Skjæret <sigbjorn.skjaeret@huggingface.co>\nCo-authored-by: Pedro Cuenca <pedro@huggingface.co>\nCo-authored-by: Pascal <admin@serveurperso.com>\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml",
+      "published": "2026-12-03T19:27:12Z",
+      "score": 48,
+      "category": "releases",
+      "weight": 8,
+      "tag": "b12969",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "cluster_id": "e811248d-51b3-5497-a4e5-69ee51f277c9",
+      "cluster_size": 2,
+      "cluster_topics": [
+        "llama",
+        "details",
+        "attestations",
+        "https",
+        "co-authored-by"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "ggml/llama.cpp releases: b12969",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12969",
+        "description": "<details open>\n\nmodel: qwen4 (#33626)\n\nCo-authored-by: Sigbjørn Skjæret <sigbjorn.skjaeret@huggingface.co>\nCo-authored-by: Pedro Cuenca <pedro@huggingface.co>\nCo-authored-by: Pascal <admin@serveurperso.com>\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-03T19:27:12Z",
+        "dateModified": "2026-12-03T19:27:12Z",
+        "author": {
+          "@type": "Organization",
+          "name": "ggml/llama.cpp releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 23,
+        "articleBody": "<details open>\n\nmodel: qwen4 (#33626)\n\nCo-authored-by: Sigbjørn Skjæret <sigbjorn.skjaeret@huggingface.co>\nCo-authored-by: Pedro Cuenca <pedro@huggingface.co>\nCo-authored-by: Pascal <admin@serveurperso.com>\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml"
+      }
+    },
+    {
+      "source_id": "ggml_releases",
+      "source_name": "ggml/llama.cpp releases",
+      "title": "ggml/llama.cpp releases: b12966",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12966",
+      "description": "<details open>\n\nhexagon: conv2d_dw 5x5 performance improvement (#32979)\n\n* hexagon: conv2d-dw 5x5 kernel dbl buf DMA\n\nCo-authored-by: Todor Boinovski <todorb@qti.qualcomm.com>\n\n* hexagon: update conv2d to support f16/f32 mixed types, proper f16 lowering, use generic dma_pipeline\n\n---------\n\nCo-autho",
+      "published": "2026-12-03T17:19:04Z",
+      "score": 48,
+      "category": "releases",
+      "weight": 8,
+      "tag": "b12966",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "cluster_id": "9ba54365-96cd-558d-94a6-9ad924e1d5b9",
+      "cluster_size": 2,
+      "cluster_topics": [
+        "hexagon",
+        "conv2d-dw",
+        "f16",
+        "move",
+        "conv2d_dw"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "ggml/llama.cpp releases: b12966",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12966",
+        "description": "<details open>\n\nhexagon: conv2d_dw 5x5 performance improvement (#32979)\n\n* hexagon: conv2d-dw 5x5 kernel dbl buf DMA\n\nCo-authored-by: Todor Boinovski <todorb@qti.qualcomm.com>\n\n* hexagon: update conv2d to support f16/f32 mixed types, proper f16 lowering, use generic dma_pipeline\n\n---------\n\nCo-autho",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-03T17:19:04Z",
+        "dateModified": "2026-12-03T17:19:04Z",
+        "author": {
+          "@type": "Organization",
+          "name": "ggml/llama.cpp releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 37,
+        "articleBody": "<details open>\n\nhexagon: conv2d_dw 5x5 performance improvement (#32979)\n\n* hexagon: conv2d-dw 5x5 kernel dbl buf DMA\n\nCo-authored-by: Todor Boinovski <todorb@qti.qualcomm.com>\n\n* hexagon: update conv2d to support f16/f32 mixed types, proper f16 lowering, use generic dma_pipeline\n\n---------\n\nCo-autho"
+      }
+    },
+    {
+      "source_id": "huggingface_transformers_releases",
+      "source_name": "Transformers releases",
+      "title": "Transformers releases: Release v5.26.0",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+      "description": "## New Model additions\r\n\r\n### Qwen4\r\n\r\n<img width=\"4096\" height=\"2731\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a8d39373-304f-42be-aa6e-bf883798e5e3\" />\r\n\r\nQwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU fee",
+      "published": "2026-12-04T02:09:29Z",
+      "score": 42,
+      "category": "releases",
+      "weight": 7,
+      "tag": "v5.26.0",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "cluster_id": "0345ba83-3a95-5db4-9b90-b60a66d82761",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "qwen4",
+        "model",
+        "additions",
+        "a8d39373-304f-42be-aa6e-bf883798e5e3",
+        "gated"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Transformers releases: Release v5.26.0",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.26.0",
+        "description": "## New Model additions\r\n\r\n### Qwen4\r\n\r\n<img width=\"4096\" height=\"2731\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a8d39373-304f-42be-aa6e-bf883798e5e3\" />\r\n\r\nQwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU fee",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-04T02:09:29Z",
+        "dateModified": "2026-12-04T02:09:29Z",
+        "author": {
+          "@type": "Organization",
+          "name": "Transformers releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 32,
+        "articleBody": "## New Model additions\r\n\r\n### Qwen4\r\n\r\n<img width=\"4096\" height=\"2731\" alt=\"image\" src=\"https://github.com/user-attachments/assets/a8d39373-304f-42be-aa6e-bf883798e5e3\" />\r\n\r\nQwen4 is a model that combines Gated DeltaNet and Qwen Sparse Attention with GatedResidual connections and a dense SwiGLU fee"
+      }
+    },
+    {
+      "source_id": "huggingface_transformers_releases",
+      "source_name": "Transformers releases",
+      "title": "Transformers releases: Patch release v5.25.1",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.1",
+      "description": "# Patch release v5.25.1\r\n\r\nA mix of very different issues, some tokenizers, modeling, and kernels. See the full list below:\r\n\r\n- Honor tokenizer-configured control-token sanitization in chat templates (#51599) by @younggyoseo\r\n- Fix Gemma 4 per-layer inputs under tensor parallelism (#51566) by @daco",
+      "published": "2026-12-02T17:30:34Z",
+      "score": 42,
+      "category": "releases",
+      "weight": 7,
+      "tag": "v5.25.1",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=github.com&sz=64",
+      "cluster_id": "7b0f23a6-5f67-5f2a-9a2f-e088717c9c5d",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "patch",
+        "release",
+        "mix",
+        "different",
+        "issues"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Transformers releases: Patch release v5.25.1",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.25.1",
+        "description": "# Patch release v5.25.1\r\n\r\nA mix of very different issues, some tokenizers, modeling, and kernels. See the full list below:\r\n\r\n- Honor tokenizer-configured control-token sanitization in chat templates (#51599) by @younggyoseo\r\n- Fix Gemma 4 per-layer inputs under tensor parallelism (#51566) by @daco",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-02T17:30:34Z",
+        "dateModified": "2026-12-02T17:30:34Z",
+        "author": {
+          "@type": "Organization",
+          "name": "Transformers releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 43,
+        "articleBody": "# Patch release v5.25.1\r\n\r\nA mix of very different issues, some tokenizers, modeling, and kernels. See the full list below:\r\n\r\n- Honor tokenizer-configured control-token sanitization in chat templates (#51599) by @younggyoseo\r\n- Fix Gemma 4 per-layer inputs under tensor parallelism (#51566) by @daco"
+      }
+    },
+    {
+      "source_id": "hn_ai_24h",
+      "source_name": "HN top AI 24h",
+      "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+      "description": "",
+      "published": "2026-12-04T04:14:12+00:00",
+      "score": 38,
+      "category": "trending",
+      "weight": 8,
+      "points": 57,
+      "comments_url": "https://news.ycombinator.com/item?id=50756365",
+      "sentiment": "neutral",
+      "thumbnail": "https://futurism.com/wp-content/uploads/2026/12/openai-serious-financial-trouble.jpg?w=1200",
+      "cluster_id": "000ad865-7a1a-545c-ab29-086a200c0447",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "struggling",
+        "capital",
+        "air",
+        "come",
+        "bubble"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
+        "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-04T04:14:12+00:00",
+        "dateModified": "2026-12-04T04:14:12+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "HN top AI 24h",
+          "url": "https://futurism.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "trending",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "yt_two_minute_papers",
+      "source_name": "Two Minute Papers",
+      "title": "Claude’s New Discovery Is Not What You Think",
+      "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+      "description": "",
+      "published": "",
+      "score": 35,
+      "category": "research",
+      "weight": 7,
+      "format": "video",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=www.youtube.com&sz=64",
+      "cluster_id": "476a2e8c-726e-529f-bea7-5a24097b2764",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "discovery",
+        "think",
+        "claude"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Claude’s New Discovery Is Not What You Think",
+        "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "",
+        "dateModified": "",
+        "author": {
+          "@type": "Organization",
+          "name": "Two Minute Papers",
+          "url": "https://www.youtube.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "research",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "mit_technology_review_ai",
+      "source_name": "MIT Technology Review AI",
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "description": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to",
+      "published": "Thu, 03 Dec 2026 14:00:00 +0000",
+      "score": 32,
+      "category": "industry",
+      "weight": 8,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/11/Mastercard-Social-Card-2026-1.png?resize=1200,600",
+      "cluster_id": "70bbdd93-e8da-57ed-bb74-ba1b95a684c1",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "governance",
+        "scale",
+        "golden",
+        "rule",
+        "good"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Rethinking governance for AI at scale",
+        "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+        "description": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to",
+        "keywords": "AI, tech, news",
+        "datePublished": "Thu, 03 Dec 2026 14:00:00 +0000",
+        "dateModified": "Thu, 03 Dec 2026 14:00:00 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "industry",
+        "inLanguage": "en-US",
+        "wordCount": 44,
+        "articleBody": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to"
+      }
+    }
+  ],
+  "enriched": true,
+  "enriched_at": "2026-12-04T09:00:23.021451+00:00",
+  "enricher_model": "qwen2.5-7b",
+  "clustered": true,
+  "clustered_at": "2026-12-04T09:00:23.117684+00:00",
+  "cluster_threshold": 0.3,
+  "geo_metadata": {
+    "date": "2026-12-04",
+    "generated_at": "2026-12-04T09:00:29.724518+00:00",
+    "schemas_generated": 30,
+    "topics": [],
+    "faq_items": []
+  },
+  "geo_enriched": true,
+  "geo_enriched_at": "2026-12-04T09:00:29.724518+00:00"
+}
