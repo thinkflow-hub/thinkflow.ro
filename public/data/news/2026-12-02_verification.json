@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-05T09:00:32.268149+00:00",
+  "generated_at": "2026-12-05T13:00:06.093483+00:00",
   "results": {
     "huggingface_transformers_releases": {
       "verification_status": "unconfirmed",
@@ -14,14 +14,6 @@
       "sources_count": 1,
       "sources": [
         "OpenAI Blog"
-      ]
-    },
-    "nousresearch_releases": {
-      "verification_status": "verified",
-      "sources_count": 2,
-      "sources": [
-        "OpenAI Blog",
-        "NousResearch releases"
       ]
     },
     "huggingface_blog": {
@@ -38,27 +30,11 @@
         "HN top AI 24h"
       ]
     },
-    "latent_space": {
-      "verification_status": "verified",
-      "sources_count": 2,
-      "sources": [
-        "Latent Space (Substack)",
-        "HN top AI 24h"
-      ]
-    },
     "mistral_blog": {
-      "verification_status": "verified",
-      "sources_count": 2,
-      "sources": [
-        "ggml/llama.cpp releases",
-        "Mistral AI"
-      ]
-    },
-    "ggml_releases": {
       "verification_status": "unconfirmed",
       "sources_count": 1,
       "sources": [
-        "ggml/llama.cpp releases"
+        "Mistral AI"
       ]
     },
     "mit_technology_review_ai": {
