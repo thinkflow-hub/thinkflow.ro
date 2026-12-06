@@ -1,0 +1,975 @@
+{
+  "date": "2026-12-06",
+  "last_updated": "2026-12-06T06:00:01.612087+00:00",
+  "total_items": 20,
+  "items": [
+    {
+      "source_id": "openai_blog",
+      "source_name": "OpenAI Blog",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "published": "Sat, 05 Dec 2026 09:00:00 GMT",
+      "score": 75,
+      "category": "ai_labs",
+      "weight": 10,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+      "cluster_id": "0494ef44-0c7d-5b01-8a33-ff807dbd7425",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "openai",
+        "anthropic",
+        "cryptography",
+        "joint",
+        "statement"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "description": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+        "keywords": "AI, tech, news",
+        "datePublished": "Sat, 05 Dec 2026 09:00:00 GMT",
+        "dateModified": "Sat, 05 Dec 2026 09:00:00 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "OpenAI Blog",
+          "url": "https://openai.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 21,
+        "articleBody": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+      }
+    },
+    {
+      "source_id": "trending_agent",
+      "source_name": "GitHub Trending — AI Agents",
+      "title": "siyuan-note/siyuan — An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作",
+      "url": "https://github.com/siyuan-note/siyuan",
+      "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
+      "published": "2026-12-06T05:27:51Z",
+      "score": 66,
+      "category": "open_source",
+      "weight": 10,
+      "stars": 47559,
+      "language": "TypeScript",
+      "sentiment": "neutral",
+      "thumbnail": "https://repository-images.githubusercontent.com/291438522/83d02045-6956-4cbe-b255-62cf230b655f",
+      "cluster_id": "64da2d0a-9273-5fca-87b0-5954b04e9dec",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "privacy-first",
+        "self-hosted",
+        "workspace",
+        "humans",
+        "work"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "siyuan-note/siyuan — An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作",
+        "url": "https://github.com/siyuan-note/siyuan",
+        "description": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-06T05:27:51Z",
+        "dateModified": "2026-12-06T05:27:51Z",
+        "author": {
+          "@type": "Organization",
+          "name": "GitHub Trending — AI Agents",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "open_source",
+        "inLanguage": "en-US",
+        "wordCount": 14,
+        "articleBody": "An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作"
+      }
+    },
+    {
+      "source_id": "trending_ai",
+      "source_name": "GitHub Trending — AI",
+      "title": "e2b-dev/awesome-ai-agents — A list of AI autonomous agents",
+      "url": "https://github.com/e2b-dev/awesome-ai-agents",
+      "description": "A list of AI autonomous agents",
+      "published": "2026-12-05T18:29:00Z",
+      "score": 62,
+      "category": "open_source",
+      "weight": 9,
+      "stars": 31215,
+      "language": null,
+      "sentiment": "neutral",
+      "thumbnail": "https://repository-images.githubusercontent.com/655459367/cdaf989b-adaf-46f8-ab38-92ede96dc33a",
+      "cluster_id": "55d711b2-e016-5657-abe1-735fa3af90f4",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "list",
+        "autonomous",
+        "agents",
+        "e2b-dev",
+        "awesome-ai-agents"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "e2b-dev/awesome-ai-agents — A list of AI autonomous agents",
+        "url": "https://github.com/e2b-dev/awesome-ai-agents",
+        "description": "A list of AI autonomous agents",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-05T18:29:00Z",
+        "dateModified": "2026-12-05T18:29:00Z",
+        "author": {
+          "@type": "Organization",
+          "name": "GitHub Trending — AI",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "open_source",
+        "inLanguage": "en-US",
+        "wordCount": 6,
+        "articleBody": "A list of AI autonomous agents"
+      }
+    },
+    {
+      "source_id": "hn_ai_24h",
+      "source_name": "HN top AI 24h",
+      "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+      "description": "",
+      "published": "2026-12-05T21:20:56+00:00",
+      "score": 59,
+      "category": "trending",
+      "weight": 8,
+      "points": 179,
+      "comments_url": "https://news.ycombinator.com/item?id=50777949",
+      "sentiment": "neutral",
+      "thumbnail": "https://latinamericanpost.com/wp-content/uploads/2026/12/20261204-featured-brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors-1.jpeg",
+      "cluster_id": "3fa9983d-f100-5229-84b6-1603530317e1",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "brazil",
+        "sends",
+        "bill",
+        "youtube",
+        "fake"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+        "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-05T21:20:56+00:00",
+        "dateModified": "2026-12-05T21:20:56+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "HN top AI 24h",
+          "url": "https://latinamericanpost.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "trending",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "hn_ai_24h",
+      "source_name": "HN top AI 24h",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "description": "",
+      "published": "2026-12-05T15:38:36+00:00",
+      "score": 59,
+      "category": "trending",
+      "weight": 8,
+      "points": 367,
+      "comments_url": "https://news.ycombinator.com/item?id=50774578",
+      "sentiment": "neutral",
+      "thumbnail": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+      "cluster_id": "43059d58-830a-5b8a-826d-22c2e4995338",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "mistral",
+        "vibe",
+        "agent",
+        "chonky",
+        "codebases"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Mistral Vibe: The coding agent for chonky codebases",
+        "url": "https://mistral.ai/products/vibe/",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-05T15:38:36+00:00",
+        "dateModified": "2026-12-05T15:38:36+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "HN top AI 24h",
+          "url": "https://mistral.ai"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "trending",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "hn_ai_24h",
+      "source_name": "HN top AI 24h",
+      "title": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+      "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+      "description": "",
+      "published": "2026-12-05T14:23:49+00:00",
+      "score": 55,
+      "category": "trending",
+      "weight": 8,
+      "points": 132,
+      "comments_url": "https://news.ycombinator.com/item?id=50773867",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=journals.sagepub.com&sz=64",
+      "cluster_id": "493ac1de-6d82-516a-beba-a11ecc302e5e",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "ai-driven",
+        "scam",
+        "economy",
+        "persuasion",
+        "consumer"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment",
+        "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-05T14:23:49+00:00",
+        "dateModified": "2026-12-05T14:23:49+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "HN top AI 24h",
+          "url": "https://journals.sagepub.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "trending",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "ollama_releases",
+      "source_name": "Ollama releases",
+      "title": "Ollama releases: v0.40.22",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+      "description": "## What's Changed\r\n* renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in https://github.com/ollama/ollama/pull/20178\r\n* inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in https://github.com/ollama/ollama/pull/20127\r\n* mlxrunner: persist inactive conversation caches by @",
+      "published": "2026-12-05T16:41:42Z",
+      "score": 54,
+      "category": "releases",
+      "weight": 9,
+      "tag": "v0.40.22-rc0",
+      "sentiment": "neutral",
+      "thumbnail": "https://opengraph.githubassets.com/e1185c0c73103bd15c5a0ff31fa913e10160872f283f4ea9f47a82fa64de8693/ollama/ollama/releases/tag/v0.40.22-rc0",
+      "cluster_id": "c91dde62-3697-567c-8cce-669b77eefe93",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "ollama",
+        "dhiltgen",
+        "pull",
+        "github",
+        "com"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Ollama releases: v0.40.22",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+        "description": "## What's Changed\r\n* renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in https://github.com/ollama/ollama/pull/20178\r\n* inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in https://github.com/ollama/ollama/pull/20127\r\n* mlxrunner: persist inactive conversation caches by @",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-05T16:41:42Z",
+        "dateModified": "2026-12-05T16:41:42Z",
+        "author": {
+          "@type": "Organization",
+          "name": "Ollama releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 36,
+        "articleBody": "## What's Changed\r\n* renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in https://github.com/ollama/ollama/pull/20178\r\n* inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in https://github.com/ollama/ollama/pull/20127\r\n* mlxrunner: persist inactive conversation caches by @"
+      }
+    },
+    {
+      "source_id": "latent_space",
+      "source_name": "Latent Space (Substack)",
+      "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+      "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+      "description": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ...",
+      "published": "Sun, 06 Dec 2026 05:37:01 GMT",
+      "score": 48,
+      "category": "newsletters",
+      "weight": 8,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://latent.space/og/card/post/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/34dd821367eb950068bd56abd7dd67a1fa4eca806769d97eb87b04cd82ac274b.png",
+      "cluster_id": "5c02b946-4715-5ac5-91c5-3a7b24d3b510",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "papers",
+        "top",
+        "neurips",
+        "preview",
+        "alphaxiv"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+        "url": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+        "description": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ...",
+        "keywords": "AI, tech, news",
+        "datePublished": "Sun, 06 Dec 2026 05:37:01 GMT",
+        "dateModified": "Sun, 06 Dec 2026 05:37:01 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "Latent Space (Substack)",
+          "url": "https://latent.space"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "newsletters",
+        "inLanguage": "en-US",
+        "wordCount": 43,
+        "articleBody": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in our 2026 Paper Index ( https://lspapers.netlify.app/ ..."
+      }
+    },
+    {
+      "source_id": "ggml_releases",
+      "source_name": "ggml/llama.cpp releases",
+      "title": "ggml/llama.cpp releases: b13024",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13024",
+      "description": "<details open>\n\nmoe-cache : pipelined direct I/O reads of the uploaded experts (#33698)\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml-org/llama.cpp/attestations/76994157>\n\n**macOS/iOS:**\n- [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama",
+      "published": "2026-12-06T03:52:57Z",
+      "score": 48,
+      "category": "releases",
+      "weight": 8,
+      "tag": "b13024",
+      "sentiment": "neutral",
+      "thumbnail": "https://opengraph.githubassets.com/f2ab11ecd865997a48ba2add187aee8c7a32e9ff3a9d8c7f94ae7fab86e7750c/ggml-org/llama.cpp/releases/tag/b13024",
+      "cluster_id": "845db8fc-8aee-5528-84bb-0f6123cdce07",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "llama",
+        "https",
+        "ggml-org",
+        "macos",
+        "attestations"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "ggml/llama.cpp releases: b13024",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13024",
+        "description": "<details open>\n\nmoe-cache : pipelined direct I/O reads of the uploaded experts (#33698)\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml-org/llama.cpp/attestations/76994157>\n\n**macOS/iOS:**\n- [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-06T03:52:57Z",
+        "dateModified": "2026-12-06T03:52:57Z",
+        "author": {
+          "@type": "Organization",
+          "name": "ggml/llama.cpp releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 26,
+        "articleBody": "<details open>\n\nmoe-cache : pipelined direct I/O reads of the uploaded experts (#33698)\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml-org/llama.cpp/attestations/76994157>\n\n**macOS/iOS:**\n- [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama"
+      }
+    },
+    {
+      "source_id": "ggml_releases",
+      "source_name": "ggml/llama.cpp releases",
+      "title": "ggml/llama.cpp releases: b13023",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13023",
+      "description": "<details open>\n\nhexagon: optimized Gated Delta Net and improved fusion (#33831)\n\n* hexagon : optimize chunked HMX GATED_DELTA_NET prefill\n\nEliminate vscatter/vextract, add 2-group HMX/HVX ping-pong, odd-stride VTCM bank padding, Wave 4 HVX micro-kernels, deep HMX GEMMs, dual_hvx, and ddr_spad_base s",
+      "published": "2026-12-05T22:51:14Z",
+      "score": 48,
+      "category": "releases",
+      "weight": 8,
+      "tag": "b13023",
+      "sentiment": "neutral",
+      "thumbnail": "https://opengraph.githubassets.com/3e1f907c76987aebb8e875d407bc6af057e27f50f6ef62ae04f93d27e4c87bd7/ggml-org/llama.cpp/releases/tag/b13023",
+      "cluster_id": "d4711ad4-43b6-520e-80df-64a81f1369e9",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "hmx",
+        "hexagon",
+        "hvx",
+        "b13023",
+        "optimized"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "ggml/llama.cpp releases: b13023",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13023",
+        "description": "<details open>\n\nhexagon: optimized Gated Delta Net and improved fusion (#33831)\n\n* hexagon : optimize chunked HMX GATED_DELTA_NET prefill\n\nEliminate vscatter/vextract, add 2-group HMX/HVX ping-pong, odd-stride VTCM bank padding, Wave 4 HVX micro-kernels, deep HMX GEMMs, dual_hvx, and ddr_spad_base s",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-05T22:51:14Z",
+        "dateModified": "2026-12-05T22:51:14Z",
+        "author": {
+          "@type": "Organization",
+          "name": "ggml/llama.cpp releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 40,
+        "articleBody": "<details open>\n\nhexagon: optimized Gated Delta Net and improved fusion (#33831)\n\n* hexagon : optimize chunked HMX GATED_DELTA_NET prefill\n\nEliminate vscatter/vextract, add 2-group HMX/HVX ping-pong, odd-stride VTCM bank padding, Wave 4 HVX micro-kernels, deep HMX GEMMs, dual_hvx, and ddr_spad_base s"
+      }
+    },
+    {
+      "source_id": "ggml_releases",
+      "source_name": "ggml/llama.cpp releases",
+      "title": "ggml/llama.cpp releases: b13019",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13019",
+      "description": "<details open>\n\nggml-et : fix inline-asm clobbers and constraints in softmax and ssm_scan (#33689)\n\nDeclare written accumulator registers in the loop inline-asm clobber lists (f20/f21 in softmax_f32.c, f23 in ssm_scan_f32.c), and move the mask-save operand [ms] in softmax_pass1_range from input-only",
+      "published": "2026-12-05T18:27:09Z",
+      "score": 48,
+      "category": "releases",
+      "weight": 8,
+      "tag": "b13019",
+      "sentiment": "neutral",
+      "thumbnail": "https://opengraph.githubassets.com/f39ce116cc38f5f62c025a97c63af54b168e76b3e385259a6ba4ece38507d55a/ggml-org/llama.cpp/releases/tag/b13019",
+      "cluster_id": "1f5b05c0-c0b5-56b8-94b9-27afba1da756",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "inline-asm",
+        "b13019",
+        "ggml-et",
+        "fix",
+        "clobbers"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "ggml/llama.cpp releases: b13019",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13019",
+        "description": "<details open>\n\nggml-et : fix inline-asm clobbers and constraints in softmax and ssm_scan (#33689)\n\nDeclare written accumulator registers in the loop inline-asm clobber lists (f20/f21 in softmax_f32.c, f23 in ssm_scan_f32.c), and move the mask-save operand [ms] in softmax_pass1_range from input-only",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-05T18:27:09Z",
+        "dateModified": "2026-12-05T18:27:09Z",
+        "author": {
+          "@type": "Organization",
+          "name": "ggml/llama.cpp releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 40,
+        "articleBody": "<details open>\n\nggml-et : fix inline-asm clobbers and constraints in softmax and ssm_scan (#33689)\n\nDeclare written accumulator registers in the loop inline-asm clobber lists (f20/f21 in softmax_f32.c, f23 in ssm_scan_f32.c), and move the mask-save operand [ms] in softmax_pass1_range from input-only"
+      }
+    },
+    {
+      "source_id": "ggml_releases",
+      "source_name": "ggml/llama.cpp releases",
+      "title": "ggml/llama.cpp releases: b13018",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13018",
+      "description": "<details open>\n\nggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K (#31736)\n\n* ggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K\n\nAdd a 256-bit SVE path for the Q5_Kx8 repacked gemv, used when\nggml_cpu_get_sve_cnt() == QK8_0 and SVE I8MM is available (the repacked\nQ5_K dispatch al",
+      "published": "2026-12-05T18:08:21Z",
+      "score": 48,
+      "category": "releases",
+      "weight": 8,
+      "tag": "b13018",
+      "sentiment": "neutral",
+      "thumbnail": "https://opengraph.githubassets.com/275adf214470bb3e0b61b194a2f6625b58cdd098ed7739da2db0c44c2d61c95e/ggml-org/llama.cpp/releases/tag/b13018",
+      "cluster_id": "4dfcf8f1-9109-5cda-b2eb-33c02cb31a1c",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "sve",
+        "add",
+        "ggml-cpu",
+        "implementation",
+        "ggml_gemv_q5_k_8x8_q8_k"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "ggml/llama.cpp releases: b13018",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13018",
+        "description": "<details open>\n\nggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K (#31736)\n\n* ggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K\n\nAdd a 256-bit SVE path for the Q5_Kx8 repacked gemv, used when\nggml_cpu_get_sve_cnt() == QK8_0 and SVE I8MM is available (the repacked\nQ5_K dispatch al",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-05T18:08:21Z",
+        "dateModified": "2026-12-05T18:08:21Z",
+        "author": {
+          "@type": "Organization",
+          "name": "ggml/llama.cpp releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 41,
+        "articleBody": "<details open>\n\nggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K (#31736)\n\n* ggml-cpu: add SVE implementation of ggml_gemv_q5_K_8x8_q8_K\n\nAdd a 256-bit SVE path for the Q5_Kx8 repacked gemv, used when\nggml_cpu_get_sve_cnt() == QK8_0 and SVE I8MM is available (the repacked\nQ5_K dispatch al"
+      }
+    },
+    {
+      "source_id": "ggml_releases",
+      "source_name": "ggml/llama.cpp releases",
+      "title": "ggml/llama.cpp releases: b13017",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13017",
+      "description": "<details open>\n\nvulkan: optimize vision encoder performance on AMD RDNA3/4 (#33800)\n\n* vulkan: extend FA flip shader to handle head widths divisible by eight and partial KV tiles\n\n* optimize fp16 matmul for vision decoder shapes\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <h",
+      "published": "2026-12-05T17:43:11Z",
+      "score": 48,
+      "category": "releases",
+      "weight": 8,
+      "tag": "b13017",
+      "sentiment": "neutral",
+      "thumbnail": "https://opengraph.githubassets.com/281bbe597556a583019713f60e70e03da5db5b979e8e204d6e2c860248eeae4b/ggml-org/llama.cpp/releases/tag/b13017",
+      "cluster_id": "da75c291-9d9c-5d66-baeb-52560fd49679",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "vulkan",
+        "vision",
+        "optimize",
+        "llama",
+        "details"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "ggml/llama.cpp releases: b13017",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13017",
+        "description": "<details open>\n\nvulkan: optimize vision encoder performance on AMD RDNA3/4 (#33800)\n\n* vulkan: extend FA flip shader to handle head widths divisible by eight and partial KV tiles\n\n* optimize fp16 matmul for vision decoder shapes\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <h",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-05T17:43:11Z",
+        "dateModified": "2026-12-05T17:43:11Z",
+        "author": {
+          "@type": "Organization",
+          "name": "ggml/llama.cpp releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 43,
+        "articleBody": "<details open>\n\nvulkan: optimize vision encoder performance on AMD RDNA3/4 (#33800)\n\n* vulkan: extend FA flip shader to handle head widths divisible by eight and partial KV tiles\n\n* optimize fp16 matmul for vision decoder shapes\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <h"
+      }
+    },
+    {
+      "source_id": "hn_ai_24h",
+      "source_name": "HN top AI 24h",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "description": "",
+      "published": "2026-12-06T04:03:56+00:00",
+      "score": 46,
+      "category": "trending",
+      "weight": 8,
+      "points": 92,
+      "comments_url": "https://news.ycombinator.com/item?id=50780836",
+      "sentiment": "neutral",
+      "thumbnail": "https://microsoft.ai/wp-content/uploads/2026/12/Transcribe_2.5_Header_2.jpg",
+      "cluster_id": "a2ed73f8-a2ed-5242-95c3-89279b27553b",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "mai",
+        "transcribe",
+        "frontier",
+        "speech",
+        "recognition"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "MAI Transcribe 2.5: The new frontier of speech recognition",
+        "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-06T04:03:56+00:00",
+        "dateModified": "2026-12-06T04:03:56+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "HN top AI 24h",
+          "url": "https://microsoft.ai"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "trending",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "hn_ai_24h",
+      "source_name": "HN top AI 24h",
+      "title": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+      "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+      "description": "",
+      "published": "2026-12-05T15:34:07+00:00",
+      "score": 44,
+      "category": "trending",
+      "weight": 8,
+      "points": 80,
+      "comments_url": "https://news.ycombinator.com/item?id=50774533",
+      "sentiment": "neutral",
+      "thumbnail": "https://www.ctvnews.ca/resizer/v2/MN454NP3MNHH5MWXKCKEVUVDIY.png?smart=true&auth=99d510411de01a6151292b025839a9557a1549596549156264380e14620449ec&width=1200&height=630",
+      "cluster_id": "b532f392-85b2-5ed0-b660-16e55b3cd2fd",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "cyberattack",
+        "government",
+        "canada",
+        "left",
+        "defence"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "AI Cyberattack on the Government of Canada has left defence vulnerable",
+        "url": "https://www.ctvnews.ca/sci-tech/article/why-some-defence-companies-feel-exposed-after-the-ai-cyberattack-on-canada/",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-05T15:34:07+00:00",
+        "dateModified": "2026-12-05T15:34:07+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "HN top AI 24h",
+          "url": "https://www.ctvnews.ca"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "trending",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "hn_llm_24h",
+      "source_name": "HN top LLM 24h",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "description": "",
+      "published": "2026-12-06T02:30:00+00:00",
+      "score": 39,
+      "category": "trending",
+      "weight": 9,
+      "points": 45,
+      "comments_url": "https://news.ycombinator.com/item?id=50780294",
+      "sentiment": "neutral",
+      "thumbnail": "https://hazyresearch.stanford.edu/hazy-logo.png",
+      "cluster_id": "01cf23b9-db6f-5a91-8443-c2f5a920b5cc",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "plato",
+        "key-a",
+        "rotation",
+        "global",
+        "scale"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+        "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-06T02:30:00+00:00",
+        "dateModified": "2026-12-06T02:30:00+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "HN top LLM 24h",
+          "url": "https://hazyresearch.stanford.edu"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "trending",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "hn_ai_24h",
+      "source_name": "HN top AI 24h",
+      "title": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+      "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+      "description": "",
+      "published": "2026-12-05T17:04:27+00:00",
+      "score": 38,
+      "category": "trending",
+      "weight": 8,
+      "points": 57,
+      "comments_url": "https://news.ycombinator.com/item?id=50775498",
+      "sentiment": "neutral",
+      "thumbnail": "https://static0.xdaimages.com/wordpress/wp-content/uploads/wm/2026/10/lenovo-googlebook-15-chrome.jpg?w=1600&h=900&fit=crop",
+      "cluster_id": "d6d898f1-118d-569a-b947-77b093f43c8e",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "rushed",
+        "swap",
+        "chrome",
+        "key",
+        "days"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Google rushed to swap Chrome P-256 key 11 days before NSA AI crypto warning",
+        "url": "https://www.xda-developers.com/google-rushed-replace-cryptographic-signing-key-chrome-before-nsa/",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-05T17:04:27+00:00",
+        "dateModified": "2026-12-05T17:04:27+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "HN top AI 24h",
+          "url": "https://www.xda-developers.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "trending",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "hn_show_ai_7d",
+      "source_name": "Show HN AI 7d",
+      "title": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
+      "url": "https://uikits.tech",
+      "description": "",
+      "published": "2026-12-05T05:39:49+00:00",
+      "score": 30,
+      "category": "open_source",
+      "weight": 9,
+      "points": 7,
+      "comments_url": "https://news.ycombinator.com/item?id=50770664",
+      "sentiment": "neutral",
+      "thumbnail": "https://uikits.tech/opengraph-image?9e2eacae2c667639",
+      "cluster_id": "136831e7-5e47-562a-b7b7-011b84a101ac",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "uikits",
+        "tech",
+        "skill",
+        "packs",
+        "open-source"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Show HN: Uikits.tech – 84 open-source UI Skill Packs for AI coding agents",
+        "url": "https://uikits.tech",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-05T05:39:49+00:00",
+        "dateModified": "2026-12-05T05:39:49+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "Show HN AI 7d",
+          "url": "https://uikits.tech"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "open_source",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "hn_show_ai_7d",
+      "source_name": "Show HN AI 7d",
+      "title": "Show HN: Study with a pen and paper, using AI as a tutor and grader",
+      "url": "https://github.com/nichochar/ari",
+      "description": "",
+      "published": "2026-12-05T22:26:13+00:00",
+      "score": 30,
+      "category": "open_source",
+      "weight": 9,
+      "points": 6,
+      "comments_url": "https://news.ycombinator.com/item?id=50778562",
+      "sentiment": "neutral",
+      "thumbnail": "https://opengraph.githubassets.com/b8638066ee28b79150d134e674d65cee2ceca354a112abcbccc51abd61c740af/nichochar/ari",
+      "cluster_id": "7464541d-d763-5035-ab9c-c5150ce59292",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "study",
+        "pen",
+        "tutor",
+        "grader",
+        "paper"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Show HN: Study with a pen and paper, using AI as a tutor and grader",
+        "url": "https://github.com/nichochar/ari",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-05T22:26:13+00:00",
+        "dateModified": "2026-12-05T22:26:13+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "Show HN AI 7d",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "open_source",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "hn_show_ai_7d",
+      "source_name": "Show HN AI 7d",
+      "title": "Show HN: 3,700 AI UGC reactions for TikTok and Instagram to promote your app",
+      "url": "https://www.ugcreactionvideos.com/",
+      "description": "",
+      "published": "2026-12-05T18:34:40+00:00",
+      "score": 30,
+      "category": "open_source",
+      "weight": 9,
+      "points": 6,
+      "comments_url": "https://news.ycombinator.com/item?id=50776387",
+      "sentiment": "neutral",
+      "thumbnail": "https://www.ugcreactionvideos.com/og.jpg?v=4a36d489",
+      "cluster_id": "d4471279-e4f7-52e6-9cfe-7b793876dd4b",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "ugc",
+        "reactions",
+        "tiktok",
+        "instagram",
+        "promote"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Show HN: 3,700 AI UGC reactions for TikTok and Instagram to promote your app",
+        "url": "https://www.ugcreactionvideos.com/",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-05T18:34:40+00:00",
+        "dateModified": "2026-12-05T18:34:40+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "Show HN AI 7d",
+          "url": "https://www.ugcreactionvideos.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "open_source",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    }
+  ],
+  "enriched": true,
+  "enriched_at": "2026-12-06T09:00:15.984764+00:00",
+  "enricher_model": "qwen2.5-7b",
+  "clustered": true,
+  "clustered_at": "2026-12-06T09:00:16.148211+00:00",
+  "cluster_threshold": 0.3,
+  "geo_metadata": {
+    "date": "2026-12-06",
+    "generated_at": "2026-12-06T09:00:20.490961+00:00",
+    "schemas_generated": 20,
+    "topics": [],
+    "faq_items": []
+  },
+  "geo_enriched": true,
+  "geo_enriched_at": "2026-12-06T09:00:20.490961+00:00"
+}
