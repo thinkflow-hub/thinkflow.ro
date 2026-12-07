@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { getTranslations, getLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import Link from "next/link";
 import { NewsFeed } from "@/components/news/NewsFeed";
 import { DailyBriefingCard, BriefingSkeleton } from "@/components/news/DailyBriefing";
@@ -17,6 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 export default async function NewsPage({ params }: { params?: Promise<{ locale: string }> }) {
   const locale = (await params)?.locale || "en";
+  setRequestLocale(locale);
   const dates = getAllDates();
   const latest = getLatestDate();
   const items = latest ? readNewsFile(latest) : [];
@@ -60,5 +61,3 @@ export default async function NewsPage({ params }: { params?: Promise<{ locale: 
     </div>
   );
 }
-
-export const revalidate = 3600;  // ISR: revalidate every hour

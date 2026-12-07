@@ -1,8 +1,14 @@
 import type { Metadata } from "next";
 import { NewsFeed } from "@/components/news/NewsFeed";
 import { readNewsFile, getAllDates } from "@/lib/news";
+import { setRequestLocale } from "next-intl/server";
 
 // Topic pages are dynamic — cannot pre-generate all topics
+
+// Too many URLs to prebuild: each one is rendered on first visit, then cached until the next deploy.
+export function generateStaticParams() {
+  return [];
+}
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
@@ -10,7 +16,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 }
 
 export default async function NewsTopicPage({ params }: { params: Promise<{ locale: string; slug: string }> }) {
-  const { slug } = await params;
+  const { slug, locale } = await params;
+  setRequestLocale(locale);
   const topic = slug.replace(/-/g, " ").toLowerCase();
 
   const dates = getAllDates();

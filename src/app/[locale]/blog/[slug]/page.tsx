@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
-import { getTranslations, getLocale } from "next-intl/server";
+import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { getAllPosts, getPost } from "@/lib/posts";
 import { routing } from "@/i18n/routing";
@@ -69,6 +69,7 @@ function extractHeadings(html: string): { level: number; text: string; id: strin
 
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string; locale: string }> }) {
   const { slug, locale } = await params;
+  setRequestLocale(locale);
   const t = await getTranslations({ locale });
   const post = await getPost(slug, locale);
 

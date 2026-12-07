@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { NewsFeed } from "@/components/news/NewsFeed";
 import { readNewsFile, getAllDates, readDailyBriefing } from "@/lib/news";
 import type { Category } from "@/lib/news-types";
+import { setRequestLocale } from "next-intl/server";
 
 const VALID_CATEGORIES: Category[] = [
   "trending", "community", "open_source", "releases",
@@ -19,7 +20,8 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 }
 
 export default async function NewsCategoryPage({ params }: { params: Promise<{ locale: string; type: string }> }) {
-  const { type } = await params;
+  const { type, locale } = await params;
+  setRequestLocale(locale);
   if (!VALID_CATEGORIES.includes(type as Category)) notFound();
 
   const dates = getAllDates();

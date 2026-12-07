@@ -275,3 +275,11 @@ Trimitere email → Brevo SMTP (smtp-relay.brevo.com:587) → destinație
 - `src/app/sitemap-images/route.ts` — Image sitemap
 - `src/components/BlogContent.tsx` — Blog listing (to refactor)
 - `scripts/blog_image_generator.py` — Python hero image generator
+
+## Rendering and cache rules (2026-12-07, Claude · claude-sonnet-5-5)
+Dynamic rendering exhausted the Vercel Hobby limits and paused the account. Keep pages static.
+- Never call `getLocale()`, `headers()` or `cookies()` in `app/layout.tsx`. The `<html>` shell is `src/components/RootDocument.tsx`.
+- Every new server page or layout under `[locale]` calls `setRequestLocale(locale)` before using next-intl.
+- News data changes only on deploy: do not add `revalidate`. Large param sets use `generateStaticParams() { return []; }`.
+- Before pushing, run `npx next build`: pages under `[locale]` must show `●`. Only `news/channels/[id]` is `ƒ`.
+- `news_pipeline.py` runs `git push` on the current branch of the main checkout every 4 h: any local commit on `main` there gets published. Work in a worktree.

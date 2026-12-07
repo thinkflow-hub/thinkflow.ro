@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { findNewsItem, readNewsFile, getAllDates, semanticCluster } from "@/lib/news";
 import type { Category } from "@/lib/news-types";
 import { CATEGORY_COLORS } from "@/lib/news-types";
+import { setRequestLocale } from "next-intl/server";
 
 // `published` arrives as an RFC 2822 string (e.g. "Mon, 27 Jul 2026 03:30:00 GMT"), not ISO.
 function formatPublished(published?: string): string {
@@ -11,6 +12,11 @@ function formatPublished(published?: string): string {
   const d = new Date(published);
   if (Number.isNaN(d.getTime())) return "";
   return d.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
+}
+
+// Too many URLs to prebuild: each one is rendered on first visit, then cached until the next deploy.
+export function generateStaticParams() {
+  return [];
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; source_id: string }> }): Promise<Metadata> {
@@ -22,6 +28,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 export default async function ArticlePage({ params }: { params: Promise<{ locale: string; source_id: string }> }) {
   const { locale, source_id } = await params;
+  setRequestLocale(locale);
   const item = findNewsItem(source_id);
   if (!item) notFound();
 
