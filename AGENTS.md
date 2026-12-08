@@ -281,5 +281,6 @@ Dynamic rendering exhausted the Vercel Hobby limits and paused the account. Keep
 - Never call `getLocale()`, `headers()` or `cookies()` in `app/layout.tsx`. The `<html>` shell is `src/components/RootDocument.tsx`.
 - Every new server page or layout under `[locale]` calls `setRequestLocale(locale)` before using next-intl.
 - News data changes only on deploy: do not add `revalidate`. Large param sets use `generateStaticParams() { return []; }`.
-- Before pushing, run `npx next build`: pages under `[locale]` must show `●`. Only `news/channels/[id]` is `ƒ`.
+- Before pushing, run `npm run build`: pages under `[locale]` must show `●`. Only `news/channels/[id]` is `ƒ`.
+- Topic pages exist only for slugs in `src/generated/topic-slugs.json` (built by `scripts/gen-topic-slugs.mjs`); the middleware 404s the rest. Build with `npm run build`, not `npx next build`.
 - `news_pipeline.py` runs `git push` on the current branch of the main checkout every 4 h: any local commit on `main` there gets published. Work in a worktree.

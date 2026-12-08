@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { findNewsItem, readNewsFile, getAllDates, semanticCluster } from "@/lib/news";
 import type { Category } from "@/lib/news-types";
 import { CATEGORY_COLORS } from "@/lib/news-types";
+import { hasTopicPage, topicSlug } from "@/lib/topics";
 import { setRequestLocale } from "next-intl/server";
 
 // `published` arrives as an RFC 2822 string (e.g. "Mon, 27 Jul 2026 03:30:00 GMT"), not ISO.
@@ -132,15 +133,21 @@ export default async function ArticlePage({ params }: { params: Promise<{ locale
           <div className="mb-8">
             <h2 className="text-sm font-semibold text-muted uppercase tracking-wider mb-2">Keywords</h2>
             <div className="flex flex-wrap gap-1.5">
-              {item.keywords.map((kw) => (
-                <Link
-                  key={kw}
-                  href={`/${locale}/news/topic/${kw.toLowerCase().replace(/\s+/g, "-")}`}
-                  className="rounded-full border border-border bg-white/5 px-2.5 py-1 text-xs text-muted hover:text-foreground hover:border-accent/30 transition-colors"
-                >
-                  {kw}
-                </Link>
-              ))}
+              {item.keywords.map((kw) =>
+                hasTopicPage(kw) ? (
+                  <Link
+                    key={kw}
+                    href={`/${locale}/news/topic/${topicSlug(kw)}`}
+                    className="rounded-full border border-border bg-white/5 px-2.5 py-1 text-xs text-muted hover:text-foreground hover:border-accent/30 transition-colors"
+                  >
+                    {kw}
+                  </Link>
+                ) : (
+                  <span key={kw} className="rounded-full border border-border bg-white/5 px-2.5 py-1 text-xs text-muted">
+                    {kw}
+                  </span>
+                ),
+              )}
             </div>
           </div>
         )}

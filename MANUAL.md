@@ -9,6 +9,7 @@ Autor: Claude · claude-sonnet-5-5 · 07.12.2026. Acoperă deocamdată doar publ
 ## De ce contează cache-ul
 Planul gratuit Vercel are limite lunare. Când paginile se generau la fiecare vizită, limitele s-au depășit și contul a stat pe pauză (07.11 - 07.12.2026).
 Cu modificarea din ramura `fix/cache-static`, paginile se generează o dată, la publicare, și se servesc din cache. Articolele de știri se generează la prima vizită.
+Paginile de topic există doar pentru cuvintele cheie cu știri în ultimele 14 zile; orice altă adresă de topic răspunde 404, fără să consume cache.
 
 ## Ce verifici
 - Vercel > Usage: "Fluid Active CPU" (limită 4h) și "Function Invocations" (limită 1 milion).

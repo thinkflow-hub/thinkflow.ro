@@ -1,36 +1,27 @@
 import type { Metadata } from "next";
 import { NewsFeed } from "@/components/news/NewsFeed";
-import { readNewsFile, getAllDates } from "@/lib/news";
+import { getAllDates } from "@/lib/news";
+import { topicItems, topicName } from "@/lib/topics";
 import { setRequestLocale } from "next-intl/server";
 
-// Topic pages are dynamic — cannot pre-generate all topics
-
-// Too many URLs to prebuild: each one is rendered on first visit, then cached until the next deploy.
+// Rendered on first visit, then cached until the next deploy. Only listed topics get here.
 export function generateStaticParams() {
   return [];
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string; slug: string }> }): Promise<Metadata> {
-  const { slug } = await params;
+  const slug = decodeURIComponent((await params).slug);
   return { title: `News — Topic: ${slug}`, description: `News filtered by topic: ${slug}` };
 }
 
 export default async function NewsTopicPage({ params }: { params: Promise<{ locale: string; slug: string }> }) {
-  const { slug, locale } = await params;
+  const { slug: segment, locale } = await params;
+  const slug = decodeURIComponent(segment); // non-ASCII topics arrive percent-encoded
   setRequestLocale(locale);
-  const topic = slug.replace(/-/g, " ").toLowerCase();
+  const topic = topicName(slug);
 
   const dates = getAllDates();
-  const allItems = dates.length > 0
-    ? dates.slice(0, 14).flatMap((d) => readNewsFile(d))
-    : [];
-
-  const items = allItems.filter((item) => {
-    const text = [item.title, item.description, ...(item.keywords || [])]
-      .join(" ")
-      .toLowerCase();
-    return text.includes(topic);
-  });
+  const items = topicItems(slug);
 
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-8">
