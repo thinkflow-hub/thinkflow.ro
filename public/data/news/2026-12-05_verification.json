@@ -1,13 +1,13 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-08T09:00:18.986655+00:00",
+  "generated_at": "2026-12-08T13:00:06.760196+00:00",
   "results": {
     "marktechpost": {
       "verification_status": "verified",
       "sources_count": 2,
       "sources": [
-        "ggml/llama.cpp releases",
-        "MarkTechPost"
+        "MarkTechPost",
+        "ggml/llama.cpp releases"
       ]
     },
     "ggml_releases": {
@@ -50,13 +50,6 @@
       "sources_count": 1,
       "sources": [
         "Show HN AI 7d"
-      ]
-    },
-    "latent_space": {
-      "verification_status": "unconfirmed",
-      "sources_count": 1,
-      "sources": [
-        "Latent Space (Substack)"
       ]
     }
   }
