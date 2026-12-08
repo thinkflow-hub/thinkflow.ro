@@ -17,9 +17,23 @@ function isListedTopic(segment: string): boolean {
   }
 }
 
+// The router also reaches the topic page through spellings such as /News/%74opic, so detect the
+// route on a normalised path, then accept only the exact canonical form of a listed topic.
+function isTopicRoute(pathname: string): boolean {
+  const normalised = pathname
+    .replace(/%([0-9a-f]{2})/gi, (_, hex) => String.fromCharCode(parseInt(hex, 16)))
+    .replace(/[\t\r\n]/g, "")
+    .replace(/\/{2,}/g, "/")
+    .toLowerCase();
+  return /^\/(?:(?:en|ro)\/)?news\/topic\//.test(normalised);
+}
+
 export default function middleware(request: NextRequest) {
-  const topic = request.nextUrl.pathname.match(TOPIC_PATH);
-  if (topic && !isListedTopic(topic[1])) return new NextResponse("Not Found", { status: 404 });
+  const { pathname } = request.nextUrl;
+  if (isTopicRoute(pathname)) {
+    const topic = pathname.match(TOPIC_PATH);
+    if (!topic || !isListedTopic(topic[1])) return new NextResponse("Not Found", { status: 404 });
+  }
   return intl(request);
 }
 

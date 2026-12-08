@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import { NewsFeed } from "@/components/news/NewsFeed";
 import { getAllDates } from "@/lib/news";
-import { topicItems, topicName } from "@/lib/topics";
+import { isListedSlug, topicItems, topicName } from "@/lib/topics";
 import { setRequestLocale } from "next-intl/server";
 
 // Rendered on first visit, then cached until the next deploy. Only listed topics get here.
@@ -18,6 +19,7 @@ export default async function NewsTopicPage({ params }: { params: Promise<{ loca
   const { slug: segment, locale } = await params;
   const slug = decodeURIComponent(segment); // non-ASCII topics arrive percent-encoded
   setRequestLocale(locale);
+  if (!isListedSlug(slug)) notFound(); // second line of defence behind the middleware
   const topic = topicName(slug);
 
   const dates = getAllDates();

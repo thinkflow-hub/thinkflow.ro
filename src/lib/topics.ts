@@ -20,6 +20,10 @@ export function hasTopicPage(keyword: string): boolean {
   return known.has(topicSlug(keyword));
 }
 
+export function isListedSlug(slug: string): boolean {
+  return known.has(slug);
+}
+
 export function topicItems(slug: string): NewsItem[] {
   const topic = topicName(slug);
   return getAllDates()
