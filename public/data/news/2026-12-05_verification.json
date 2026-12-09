@@ -1,13 +1,13 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-09T01:00:07.836758+00:00",
+  "generated_at": "2026-12-09T05:00:06.840642+00:00",
   "results": {
     "marktechpost": {
       "verification_status": "verified",
       "sources_count": 2,
       "sources": [
-        "MarkTechPost",
-        "ggml/llama.cpp releases"
+        "ggml/llama.cpp releases",
+        "MarkTechPost"
       ]
     },
     "ggml_releases": {
