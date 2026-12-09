@@ -1,6 +1,6 @@
 {
   "date": "2026-12-06",
-  "generated_at": "2026-12-09T05:00:06.840642+00:00",
+  "generated_at": "2026-12-09T09:00:33.725645+00:00",
   "results": {
     "hn_llm_24h": {
       "verification_status": "unconfirmed",
@@ -16,20 +16,11 @@
         "HN top AI 24h"
       ]
     },
-    "trending_agent": {
-      "verification_status": "verified",
-      "sources_count": 2,
-      "sources": [
-        "GitHub Trending — AI Agents",
-        "HN top AI 24h"
-      ]
-    },
     "latent_space": {
-      "verification_status": "verified",
-      "sources_count": 2,
+      "verification_status": "unconfirmed",
+      "sources_count": 1,
       "sources": [
-        "Latent Space (Substack)",
-        "HN top LLM 24h"
+        "Latent Space (Substack)"
       ]
     },
     "hn_show_ai_7d": {
@@ -37,14 +28,6 @@
       "sources_count": 1,
       "sources": [
         "Show HN AI 7d"
-      ]
-    },
-    "ggml_releases": {
-      "verification_status": "verified",
-      "sources_count": 2,
-      "sources": [
-        "Show HN AI 7d",
-        "ggml/llama.cpp releases"
       ]
     },
     "marktechpost": {

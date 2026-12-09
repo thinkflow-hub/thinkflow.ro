@@ -1,43 +1,7 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-09T05:00:06.840642+00:00",
+  "generated_at": "2026-12-09T09:00:33.725126+00:00",
   "results": {
-    "marktechpost": {
-      "verification_status": "verified",
-      "sources_count": 2,
-      "sources": [
-        "ggml/llama.cpp releases",
-        "MarkTechPost"
-      ]
-    },
-    "ggml_releases": {
-      "verification_status": "unconfirmed",
-      "sources_count": 1,
-      "sources": [
-        "ggml/llama.cpp releases"
-      ]
-    },
-    "openai_blog": {
-      "verification_status": "unconfirmed",
-      "sources_count": 1,
-      "sources": [
-        "OpenAI Blog"
-      ]
-    },
-    "trending_ai": {
-      "verification_status": "unconfirmed",
-      "sources_count": 1,
-      "sources": [
-        "GitHub Trending — AI"
-      ]
-    },
-    "hn_ai_24h": {
-      "verification_status": "unconfirmed",
-      "sources_count": 1,
-      "sources": [
-        "HN top AI 24h"
-      ]
-    },
     "ollama_releases": {
       "verification_status": "unconfirmed",
       "sources_count": 1,
@@ -45,11 +9,11 @@
         "Ollama releases"
       ]
     },
-    "hn_show_ai_7d": {
+    "marktechpost": {
       "verification_status": "unconfirmed",
       "sources_count": 1,
       "sources": [
-        "Show HN AI 7d"
+        "MarkTechPost"
       ]
     }
   }
