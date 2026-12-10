@@ -1,19 +1,12 @@
 {
   "date": "2026-08-11",
-  "generated_at": "2026-10-14T05:00:08.598201+00:00",
+  "generated_at": "2026-12-10T09:00:24.250643+00:00",
   "results": {
     "mistral_blog": {
       "verification_status": "unconfirmed",
       "sources_count": 1,
       "sources": [
         "Mistral AI"
-      ]
-    },
-    "vllm_releases": {
-      "verification_status": "unconfirmed",
-      "sources_count": 1,
-      "sources": [
-        "vLLM releases"
       ]
     }
   }
