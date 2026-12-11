@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-11T05:00:06.659435+00:00",
+  "generated_at": "2026-12-11T09:00:35.697771+00:00",
   "results": {
     "openai_blog": {
       "verification_status": "unconfirmed",
@@ -17,26 +17,24 @@
       ]
     },
     "huggingface_blog": {
-      "verification_status": "verified",
-      "sources_count": 2,
-      "sources": [
-        "Hugging Face Blog",
-        "Latent Space (Substack)"
-      ]
-    },
-    "latent_space": {
       "verification_status": "unconfirmed",
       "sources_count": 1,
       "sources": [
-        "Latent Space (Substack)"
+        "Hugging Face Blog"
       ]
     },
     "hn_llm_24h": {
-      "verification_status": "verified",
-      "sources_count": 2,
+      "verification_status": "unconfirmed",
+      "sources_count": 1,
       "sources": [
-        "HN top AI 24h",
         "HN top LLM 24h"
+      ]
+    },
+    "nousresearch_releases": {
+      "verification_status": "unconfirmed",
+      "sources_count": 1,
+      "sources": [
+        "NousResearch releases"
       ]
     },
     "hn_ai_24h": {
@@ -46,11 +44,11 @@
         "HN top AI 24h"
       ]
     },
-    "nousresearch_releases": {
+    "latent_space": {
       "verification_status": "unconfirmed",
       "sources_count": 1,
       "sources": [
-        "NousResearch releases"
+        "Latent Space (Substack)"
       ]
     },
     "vllm_releases": {
