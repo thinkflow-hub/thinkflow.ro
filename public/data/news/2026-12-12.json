@@ -1,0 +1,1249 @@
+{
+  "date": "2026-12-12",
+  "last_updated": "2026-12-12T06:00:02.021269+00:00",
+  "total_items": 26,
+  "items": [
+    {
+      "source_id": "openai_blog",
+      "source_name": "OpenAI Blog",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "published": "Fri, 11 Dec 2026 19:00:00 GMT",
+      "score": 75,
+      "category": "ai_labs",
+      "weight": 10,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+      "cluster_id": "0494ef44-0c7d-5b01-8a33-ff807dbd7425",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "introducing",
+        "gpt",
+        "astra",
+        "flagship",
+        "hardest"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Introducing GPT‑6.3 Astra",
+        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+        "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+        "keywords": "AI, tech, news",
+        "datePublished": "Fri, 11 Dec 2026 19:00:00 GMT",
+        "dateModified": "Fri, 11 Dec 2026 19:00:00 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "OpenAI Blog",
+          "url": "https://openai.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 12,
+        "articleBody": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work."
+      }
+    },
+    {
+      "source_id": "openai_blog",
+      "source_name": "OpenAI Blog",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "published": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "score": 75,
+      "category": "ai_labs",
+      "weight": 10,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill",
+      "cluster_id": "64da2d0a-9273-5fca-87b0-5954b04e9dec",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "mozilla",
+        "cyber",
+        "firefox",
+        "bugs",
+        "gpt-6"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+        "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+        "keywords": "AI, tech, news",
+        "datePublished": "Fri, 11 Dec 2026 00:00:00 GMT",
+        "dateModified": "Fri, 11 Dec 2026 00:00:00 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "OpenAI Blog",
+          "url": "https://openai.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 28,
+        "articleBody": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users."
+      }
+    },
+    {
+      "source_id": "trending_agent",
+      "source_name": "GitHub Trending — AI Agents",
+      "title": "thedaviddias/Front-End-Checklist — 🗂 The essential checklist for modern web development, for humans and AI agents",
+      "url": "https://github.com/thedaviddias/Front-End-Checklist",
+      "description": "🗂 The essential checklist for modern web development, for humans and AI agents",
+      "published": "2026-12-06T02:09:53Z",
+      "score": 66,
+      "category": "open_source",
+      "weight": 10,
+      "stars": 74984,
+      "language": "MDX",
+      "sentiment": "neutral",
+      "thumbnail": "https://repository-images.githubusercontent.com/107111421/4435fa1a-41a1-443a-baf7-e79560bf82df",
+      "cluster_id": "55d711b2-e016-5657-abe1-735fa3af90f4",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "essential",
+        "checklist",
+        "modern",
+        "web",
+        "development"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "thedaviddias/Front-End-Checklist — 🗂 The essential checklist for modern web development, for humans and AI agents",
+        "url": "https://github.com/thedaviddias/Front-End-Checklist",
+        "description": "🗂 The essential checklist for modern web development, for humans and AI agents",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-06T02:09:53Z",
+        "dateModified": "2026-12-06T02:09:53Z",
+        "author": {
+          "@type": "Organization",
+          "name": "GitHub Trending — AI Agents",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "open_source",
+        "inLanguage": "en-US",
+        "wordCount": 13,
+        "articleBody": "🗂 The essential checklist for modern web development, for humans and AI agents"
+      }
+    },
+    {
+      "source_id": "trending_ai",
+      "source_name": "GitHub Trending — AI",
+      "title": "simstudioai/sim — Sim translates company workflows into background agents. It automates the business processes best suited for AI agents.",
+      "url": "https://github.com/simstudioai/sim",
+      "description": "Sim translates company workflows into background agents. It automates the business processes best suited for AI agents.",
+      "published": "2026-12-12T03:08:32Z",
+      "score": 62,
+      "category": "open_source",
+      "weight": 9,
+      "stars": 30309,
+      "language": "TypeScript",
+      "sentiment": "neutral",
+      "thumbnail": "https://opengraph.githubassets.com/4fdbd8534626e85ed1e5e9464776ca5d9b261b024c5fd8f9a7214cfbc6ed63f0/simstudioai/sim",
+      "cluster_id": "3fa9983d-f100-5229-84b6-1603530317e1",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "agents",
+        "sim",
+        "translates",
+        "company",
+        "workflows"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "simstudioai/sim — Sim translates company workflows into background agents. It automates the business processes best suited for AI agents.",
+        "url": "https://github.com/simstudioai/sim",
+        "description": "Sim translates company workflows into background agents. It automates the business processes best suited for AI agents.",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-12T03:08:32Z",
+        "dateModified": "2026-12-12T03:08:32Z",
+        "author": {
+          "@type": "Organization",
+          "name": "GitHub Trending — AI",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "open_source",
+        "inLanguage": "en-US",
+        "wordCount": 17,
+        "articleBody": "Sim translates company workflows into background agents. It automates the business processes best suited for AI agents."
+      }
+    },
+    {
+      "source_id": "nousresearch_releases",
+      "source_name": "NousResearch releases",
+      "title": "NousResearch releases: Hermes Agent v1.0.2",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2",
+      "description": "# Hermes Agent v1.0.2\n\n**Release Date:** December 10, 2026\n\n> Patch release. v1.0.2 ships the desktop builds v1.0.1 left out: the macOS app (.dmg / .zip), the Windows installers (x64, arm64 and the universal bundle), the Linux AppImages (x64 and arm64), plus the Microsoft Store app, Docker and the C",
+      "published": "2026-12-11T08:05:57Z",
+      "score": 60,
+      "category": "releases",
+      "weight": 10,
+      "tag": "v1.0.2",
+      "sentiment": "neutral",
+      "thumbnail": "https://opengraph.githubassets.com/776205fe9693611cd874ca392cfbeea3dce76067b655c2045419dfb988d746a3/NousResearch/hermes-agent/releases/tag/v1.0.2",
+      "cluster_id": "5bf6abe9-e273-556e-8879-d34cc049d0b1",
+      "cluster_size": 2,
+      "cluster_topics": [
+        "release",
+        "hermes",
+        "agent",
+        "app",
+        "x64"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "NousResearch releases: Hermes Agent v1.0.2",
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.2",
+        "description": "# Hermes Agent v1.0.2\n\n**Release Date:** December 10, 2026\n\n> Patch release. v1.0.2 ships the desktop builds v1.0.1 left out: the macOS app (.dmg / .zip), the Windows installers (x64, arm64 and the universal bundle), the Linux AppImages (x64 and arm64), plus the Microsoft Store app, Docker and the C",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-11T08:05:57Z",
+        "dateModified": "2026-12-11T08:05:57Z",
+        "author": {
+          "@type": "Organization",
+          "name": "NousResearch releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 50,
+        "articleBody": "# Hermes Agent v1.0.2\n\n**Release Date:** December 10, 2026\n\n> Patch release. v1.0.2 ships the desktop builds v1.0.1 left out: the macOS app (.dmg / .zip), the Windows installers (x64, arm64 and the universal bundle), the Linux AppImages (x64 and arm64), plus the Microsoft Store app, Docker and the C"
+      }
+    },
+    {
+      "source_id": "nousresearch_releases",
+      "source_name": "NousResearch releases",
+      "title": "NousResearch releases: Hermes Agent v1.0.1",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1",
+      "description": "# Hermes Agent v1.0.1\n\n**Release Date:** December 10, 2026\n\n> Patch release. This tag rolls up the ~311 PRs merged since v1.0.0 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this window ship with v1.1.0.\n\n<",
+      "published": "2026-12-11T00:41:13Z",
+      "score": 60,
+      "category": "releases",
+      "weight": 10,
+      "tag": "v1.0.1",
+      "sentiment": "neutral",
+      "thumbnail": "https://opengraph.githubassets.com/6e2042a801ecb07153fdfc43be89cc138c64c8dd2e88dc3d16d52c5345d434f4/NousResearch/hermes-agent/releases/tag/v1.0.1",
+      "cluster_id": "5bf6abe9-e273-556e-8879-d34cc049d0b1",
+      "cluster_size": 2,
+      "cluster_topics": [
+        "release",
+        "hermes",
+        "agent",
+        "app",
+        "x64"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "NousResearch releases: Hermes Agent v1.0.1",
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.1",
+        "description": "# Hermes Agent v1.0.1\n\n**Release Date:** December 10, 2026\n\n> Patch release. This tag rolls up the ~311 PRs merged since v1.0.0 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this window ship with v1.1.0.\n\n<",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-11T00:41:13Z",
+        "dateModified": "2026-12-11T00:41:13Z",
+        "author": {
+          "@type": "Organization",
+          "name": "NousResearch releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 51,
+        "articleBody": "# Hermes Agent v1.0.1\n\n**Release Date:** December 10, 2026\n\n> Patch release. This tag rolls up the ~311 PRs merged since v1.0.0 into a stable release for the GitHub release (CLI and installers), the Microsoft Store app, Docker and Hermes Cloud. Full curated notes for this window ship with v1.1.0.\n\n<"
+      }
+    },
+    {
+      "source_id": "nousresearch_releases",
+      "source_name": "NousResearch releases",
+      "title": "NousResearch releases: Hermes Agent canary canary.20261211T065518Z-v1.0.1",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261211T065518Z-v1.0.1",
+      "description": "# Hermes Agent v1.0.1+canary.20261211T065518Z (canary.20261211T065518Z-v1.0.1)\n\n**Release Date:** December 11, 2026\n\n<!-- HERMES_BUILDS_TABLE -->\n## Downloads\n\n### Hermes Desktop\n\n| OS | Architecture | Download |\n|---|---|---|\n| macOS | Apple Silicon (M-series) | [DMG](https://hermes-assets.nousrese",
+      "published": "2026-12-11T07:32:54Z",
+      "score": 60,
+      "category": "releases",
+      "weight": 10,
+      "tag": "canary.20261211T065518Z-v1.0.1",
+      "sentiment": "neutral",
+      "thumbnail": "https://opengraph.githubassets.com/17780df8d75a4417e62aa1926f0d1a12de2ebe64b1f56e62e3e613330422c236/NousResearch/hermes-agent/releases/tag/canary.20261211T065518Z-v1.0.1",
+      "cluster_id": "368c1e29-fe71-5c49-999c-cb120e5dcf8f",
+      "cluster_size": 3,
+      "cluster_topics": [
+        "canary",
+        "hermes",
+        "agent",
+        "hermes_builds_table",
+        "architecture"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "NousResearch releases: Hermes Agent canary canary.20261211T065518Z-v1.0.1",
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261211T065518Z-v1.0.1",
+        "description": "# Hermes Agent v1.0.1+canary.20261211T065518Z (canary.20261211T065518Z-v1.0.1)\n\n**Release Date:** December 11, 2026\n\n<!-- HERMES_BUILDS_TABLE -->\n## Downloads\n\n### Hermes Desktop\n\n| OS | Architecture | Download |\n|---|---|---|\n| macOS | Apple Silicon (M-series) | [DMG](https://hermes-assets.nousrese",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-11T07:32:54Z",
+        "dateModified": "2026-12-11T07:32:54Z",
+        "author": {
+          "@type": "Organization",
+          "name": "NousResearch releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 34,
+        "articleBody": "# Hermes Agent v1.0.1+canary.20261211T065518Z (canary.20261211T065518Z-v1.0.1)\n\n**Release Date:** December 11, 2026\n\n<!-- HERMES_BUILDS_TABLE -->\n## Downloads\n\n### Hermes Desktop\n\n| OS | Architecture | Download |\n|---|---|---|\n| macOS | Apple Silicon (M-series) | [DMG](https://hermes-assets.nousrese"
+      }
+    },
+    {
+      "source_id": "nousresearch_releases",
+      "source_name": "NousResearch releases",
+      "title": "NousResearch releases: Hermes Agent canary canary.20261210T065530Z-v1.0.0",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261210T065530Z-v1.0.0",
+      "description": "# Hermes Agent v1.0.0+canary.20261210T065530Z (canary.20261210T065530Z-v1.0.0)\n\n**Release Date:** December 10, 2026\n\n<!-- HERMES_BUILDS_TABLE -->\n## Downloads\n\n### Hermes Desktop\n\n| OS | Architecture | Download |\n|---|---|---|\n| macOS | Apple Silicon (M-series) | [DMG](https://hermes-assets.nousrese",
+      "published": "2026-12-10T07:49:57Z",
+      "score": 60,
+      "category": "releases",
+      "weight": 10,
+      "tag": "canary.20261210T065530Z-v1.0.0",
+      "sentiment": "neutral",
+      "thumbnail": "https://opengraph.githubassets.com/b4bc291ddb9d7c8020cfa935e88a6e8b603f3ae68a848246a1dd3b96de144ef8/NousResearch/hermes-agent/releases/tag/canary.20261210T065530Z-v1.0.0",
+      "cluster_id": "368c1e29-fe71-5c49-999c-cb120e5dcf8f",
+      "cluster_size": 3,
+      "cluster_topics": [
+        "canary",
+        "hermes",
+        "agent",
+        "hermes_builds_table",
+        "architecture"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "NousResearch releases: Hermes Agent canary canary.20261210T065530Z-v1.0.0",
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261210T065530Z-v1.0.0",
+        "description": "# Hermes Agent v1.0.0+canary.20261210T065530Z (canary.20261210T065530Z-v1.0.0)\n\n**Release Date:** December 10, 2026\n\n<!-- HERMES_BUILDS_TABLE -->\n## Downloads\n\n### Hermes Desktop\n\n| OS | Architecture | Download |\n|---|---|---|\n| macOS | Apple Silicon (M-series) | [DMG](https://hermes-assets.nousrese",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-10T07:49:57Z",
+        "dateModified": "2026-12-10T07:49:57Z",
+        "author": {
+          "@type": "Organization",
+          "name": "NousResearch releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 34,
+        "articleBody": "# Hermes Agent v1.0.0+canary.20261210T065530Z (canary.20261210T065530Z-v1.0.0)\n\n**Release Date:** December 10, 2026\n\n<!-- HERMES_BUILDS_TABLE -->\n## Downloads\n\n### Hermes Desktop\n\n| OS | Architecture | Download |\n|---|---|---|\n| macOS | Apple Silicon (M-series) | [DMG](https://hermes-assets.nousrese"
+      }
+    },
+    {
+      "source_id": "nousresearch_releases",
+      "source_name": "NousResearch releases",
+      "title": "NousResearch releases: Hermes Agent canary canary.20261210T022429Z-v1.0.0",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261210T022429Z-v1.0.0",
+      "description": "# Hermes Agent v1.0.0+canary.20261210T022429Z (canary.20261210T022429Z-v1.0.0)\n\n**Release Date:** December 10, 2026\n\n<!-- HERMES_BUILDS_TABLE -->\n## Downloads\n\n### Hermes Desktop\n\n| OS | Architecture | Download |\n|---|---|---|\n| macOS | Apple Silicon (M-series) | [DMG](https://hermes-assets.nousrese",
+      "published": "2026-12-10T03:21:40Z",
+      "score": 60,
+      "category": "releases",
+      "weight": 10,
+      "tag": "canary.20261210T022429Z-v1.0.0",
+      "sentiment": "neutral",
+      "thumbnail": "https://opengraph.githubassets.com/3c4cfd07f65d83b0840c44547d9fdd60b783f928ed6e032050b62b9b205f27a6/NousResearch/hermes-agent/releases/tag/canary.20261210T022429Z-v1.0.0",
+      "cluster_id": "368c1e29-fe71-5c49-999c-cb120e5dcf8f",
+      "cluster_size": 3,
+      "cluster_topics": [
+        "canary",
+        "hermes",
+        "agent",
+        "hermes_builds_table",
+        "architecture"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "NousResearch releases: Hermes Agent canary canary.20261210T022429Z-v1.0.0",
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261210T022429Z-v1.0.0",
+        "description": "# Hermes Agent v1.0.0+canary.20261210T022429Z (canary.20261210T022429Z-v1.0.0)\n\n**Release Date:** December 10, 2026\n\n<!-- HERMES_BUILDS_TABLE -->\n## Downloads\n\n### Hermes Desktop\n\n| OS | Architecture | Download |\n|---|---|---|\n| macOS | Apple Silicon (M-series) | [DMG](https://hermes-assets.nousrese",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-10T03:21:40Z",
+        "dateModified": "2026-12-10T03:21:40Z",
+        "author": {
+          "@type": "Organization",
+          "name": "NousResearch releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 34,
+        "articleBody": "# Hermes Agent v1.0.0+canary.20261210T022429Z (canary.20261210T022429Z-v1.0.0)\n\n**Release Date:** December 10, 2026\n\n<!-- HERMES_BUILDS_TABLE -->\n## Downloads\n\n### Hermes Desktop\n\n| OS | Architecture | Download |\n|---|---|---|\n| macOS | Apple Silicon (M-series) | [DMG](https://hermes-assets.nousrese"
+      }
+    },
+    {
+      "source_id": "ollama_releases",
+      "source_name": "Ollama releases",
+      "title": "Ollama releases: v0.40.22",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+      "description": "## Conversation paging\r\n\r\nOllama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt",
+      "published": "2026-12-05T16:41:42Z",
+      "score": 54,
+      "category": "releases",
+      "weight": 9,
+      "tag": "v0.40.22",
+      "sentiment": "neutral",
+      "thumbnail": "https://opengraph.githubassets.com/72a6682ec8c6925a46e601c791f68dbf94d8ce0cd391b006dded65162a0e8fa2/ollama/ollama/releases/tag/v0.40.22",
+      "cluster_id": "deb20ed4-df48-59ea-81e2-2fa5b7ac7bae",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "ollama",
+        "model",
+        "conversation",
+        "paging",
+        "mlx"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Ollama releases: v0.40.22",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+        "description": "## Conversation paging\r\n\r\nOllama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-05T16:41:42Z",
+        "dateModified": "2026-12-05T16:41:42Z",
+        "author": {
+          "@type": "Organization",
+          "name": "Ollama releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 48,
+        "articleBody": "## Conversation paging\r\n\r\nOllama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reprocessing the prompt"
+      }
+    },
+    {
+      "source_id": "latent_space",
+      "source_name": "Latent Space (Substack)",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+      "description": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+      "published": "Sat, 12 Dec 2026 04:30:34 GMT",
+      "score": 48,
+      "category": "newsletters",
+      "weight": 8,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://latent.space/og/card/post/ainews-template-substack-style-c0d3c3f9f64c1b07/5ef603a7cb5e7243b36be3e2a10139fab8d8978be15c287d8287093d29fb2b49.png",
+      "cluster_id": "a6451826-04f1-57b3-afb6-53399b1f5080",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "openai",
+        "birthday",
+        "gift",
+        "smarter",
+        "cheaper"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+        "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+        "description": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+        "keywords": "AI, tech, news",
+        "datePublished": "Sat, 12 Dec 2026 04:30:34 GMT",
+        "dateModified": "Sat, 12 Dec 2026 04:30:34 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "Latent Space (Substack)",
+          "url": "https://latent.space"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "newsletters",
+        "inLanguage": "en-US",
+        "wordCount": 20,
+        "articleBody": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case."
+      }
+    },
+    {
+      "source_id": "latent_space",
+      "source_name": "Latent Space (Substack)",
+      "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "description": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+      "published": "Sat, 12 Dec 2026 01:57:00 GMT",
+      "score": 48,
+      "category": "newsletters",
+      "weight": 8,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://latent.space/og/card/post/ainews-template-substack-style-02ee96225573512b/4be979b83a4bb33ce0fb0b38e98322574dd889644aef5b621cca163aea089d4e.png",
+      "cluster_id": "e13deffd-50ea-517b-864c-3c23fd9a3cdd",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "trace",
+        "act",
+        "weights",
+        "downloads",
+        "tracks"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "[AINews] TRACE Act tracks Open Weights Downloads",
+        "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+        "description": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+        "keywords": "AI, tech, news",
+        "datePublished": "Sat, 12 Dec 2026 01:57:00 GMT",
+        "dateModified": "Sat, 12 Dec 2026 01:57:00 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "Latent Space (Substack)",
+          "url": "https://latent.space"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "newsletters",
+        "inLanguage": "en-US",
+        "wordCount": 23,
+        "articleBody": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them."
+      }
+    },
+    {
+      "source_id": "import_ai",
+      "source_name": "Import AI (Jack Clark)",
+      "title": "Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space",
+      "url": "https://importai.substack.com/p/import-ai-476-creativity-and-rsi",
+      "description": "Will we give robots the moon?",
+      "published": "Mon, 12 Oct 2026 12:30:39 GMT",
+      "score": 48,
+      "category": "newsletters",
+      "weight": 8,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://substackcdn.com/image/youtube/w_728,c_limit/4v837X1Py4M",
+      "cluster_id": "f2ac8ad4-6889-5bcf-bc97-e5f468f31f07",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "import",
+        "creativity",
+        "rsi",
+        "worse-than-china",
+        "weight"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space",
+        "url": "https://importai.substack.com/p/import-ai-476-creativity-and-rsi",
+        "description": "Will we give robots the moon?",
+        "keywords": "AI, tech, news",
+        "datePublished": "Mon, 12 Oct 2026 12:30:39 GMT",
+        "dateModified": "Mon, 12 Oct 2026 12:30:39 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "Import AI (Jack Clark)",
+          "url": "https://importai.substack.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "newsletters",
+        "inLanguage": "en-US",
+        "wordCount": 6,
+        "articleBody": "Will we give robots the moon?"
+      }
+    },
+    {
+      "source_id": "ggml_releases",
+      "source_name": "ggml/llama.cpp releases",
+      "title": "ggml/llama.cpp releases: b13171",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13171",
+      "description": "<details open>\n\nvulkan : support LIGHTNING_INDEXER on devices without fp16 (#33937)\n\n* vulkan : support LIGHTNING_INDEXER on devices without fp16\n\nAssisted-by: Claude Opus 5.5\n\n* vulkan : compute the exact lightning indexer shared memory size\n\nAssisted-by: Claude Opus 5.5\n\n* vulkan : use FLOAT16 and",
+      "published": "2026-12-11T06:49:18Z",
+      "score": 48,
+      "category": "releases",
+      "weight": 8,
+      "tag": "b13171",
+      "sentiment": "neutral",
+      "thumbnail": "https://opengraph.githubassets.com/75cf990e4fb75b11f7f5c6c9c41f44b143c2e9ae021c301173aafa9e366ff6cc/ggml-org/llama.cpp/releases/tag/b13171",
+      "cluster_id": "2f3da7b2-ead4-5688-9f18-53b459cd113f",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "vulkan",
+        "lightning_indexer",
+        "devices",
+        "without",
+        "fp16"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "ggml/llama.cpp releases: b13171",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13171",
+        "description": "<details open>\n\nvulkan : support LIGHTNING_INDEXER on devices without fp16 (#33937)\n\n* vulkan : support LIGHTNING_INDEXER on devices without fp16\n\nAssisted-by: Claude Opus 5.5\n\n* vulkan : compute the exact lightning indexer shared memory size\n\nAssisted-by: Claude Opus 5.5\n\n* vulkan : use FLOAT16 and",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-11T06:49:18Z",
+        "dateModified": "2026-12-11T06:49:18Z",
+        "author": {
+          "@type": "Organization",
+          "name": "ggml/llama.cpp releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 45,
+        "articleBody": "<details open>\n\nvulkan : support LIGHTNING_INDEXER on devices without fp16 (#33937)\n\n* vulkan : support LIGHTNING_INDEXER on devices without fp16\n\nAssisted-by: Claude Opus 5.5\n\n* vulkan : compute the exact lightning indexer shared memory size\n\nAssisted-by: Claude Opus 5.5\n\n* vulkan : use FLOAT16 and"
+      }
+    },
+    {
+      "source_id": "ggml_releases",
+      "source_name": "ggml/llama.cpp releases",
+      "title": "ggml/llama.cpp releases: b13170",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13170",
+      "description": "<details open>\n\nrpc : do not run custom ops on the server (#34302)\n\nThe op params of a custom op are client pointers: a function and its\nuserdata, or the id string of an internal op. The server called the\nbackend supports_op on them, and the CPU backend read the id string of\nggml_internal_top_k_rows",
+      "published": "2026-12-11T05:58:04Z",
+      "score": 48,
+      "category": "releases",
+      "weight": 8,
+      "tag": "b13170",
+      "sentiment": "neutral",
+      "thumbnail": "https://opengraph.githubassets.com/c58e4995cddd429b6d7f1499d68bb27f78364771d0e181eb97a3499d190ce0ac/ggml-org/llama.cpp/releases/tag/b13170",
+      "cluster_id": "c926f349-e208-5132-be1b-bd4c5feebc28",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "custom",
+        "server",
+        "string",
+        "backend",
+        "b13170"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "ggml/llama.cpp releases: b13170",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13170",
+        "description": "<details open>\n\nrpc : do not run custom ops on the server (#34302)\n\nThe op params of a custom op are client pointers: a function and its\nuserdata, or the id string of an internal op. The server called the\nbackend supports_op on them, and the CPU backend read the id string of\nggml_internal_top_k_rows",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-11T05:58:04Z",
+        "dateModified": "2026-12-11T05:58:04Z",
+        "author": {
+          "@type": "Organization",
+          "name": "ggml/llama.cpp releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 54,
+        "articleBody": "<details open>\n\nrpc : do not run custom ops on the server (#34302)\n\nThe op params of a custom op are client pointers: a function and its\nuserdata, or the id string of an internal op. The server called the\nbackend supports_op on them, and the CPU backend read the id string of\nggml_internal_top_k_rows"
+      }
+    },
+    {
+      "source_id": "ggml_releases",
+      "source_name": "ggml/llama.cpp releases",
+      "title": "ggml/llama.cpp releases: b13159",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13159",
+      "description": "<details open>\n\nggml-cpu : add RVV dot products for F16 and F8_E4M3 (#33440)\n\nAssisted-by: Antigravity\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml-org/llama.cpp/attestations/79664963>\n\n**macOS/iOS:**\n- [macOS Apple Silicon (arm64)](https://github.com",
+      "published": "2026-12-11T05:25:54Z",
+      "score": 48,
+      "category": "releases",
+      "weight": 8,
+      "tag": "b13159",
+      "sentiment": "neutral",
+      "thumbnail": "https://opengraph.githubassets.com/942a206289ff08df30ccbd412837fba7d96e77174e1e4e34c9e727c326bfef6c/ggml-org/llama.cpp/releases/tag/b13159",
+      "cluster_id": "b6ae9e10-0666-5b4f-9f04-30131e21026d",
+      "cluster_size": 2,
+      "cluster_topics": [
+        "llama",
+        "https",
+        "attestations",
+        "cpp",
+        "github"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "ggml/llama.cpp releases: b13159",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13159",
+        "description": "<details open>\n\nggml-cpu : add RVV dot products for F16 and F8_E4M3 (#33440)\n\nAssisted-by: Antigravity\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml-org/llama.cpp/attestations/79664963>\n\n**macOS/iOS:**\n- [macOS Apple Silicon (arm64)](https://github.com",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-11T05:25:54Z",
+        "dateModified": "2026-12-11T05:25:54Z",
+        "author": {
+          "@type": "Organization",
+          "name": "ggml/llama.cpp releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 28,
+        "articleBody": "<details open>\n\nggml-cpu : add RVV dot products for F16 and F8_E4M3 (#33440)\n\nAssisted-by: Antigravity\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml-org/llama.cpp/attestations/79664963>\n\n**macOS/iOS:**\n- [macOS Apple Silicon (arm64)](https://github.com"
+      }
+    },
+    {
+      "source_id": "ggml_releases",
+      "source_name": "ggml/llama.cpp releases",
+      "title": "ggml/llama.cpp releases: b13146",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13146",
+      "description": "<details open>\n\nmoe-cache : look up and fill the cache within the graph (#33963)\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml-org/llama.cpp/attestations/79355293>\n\n**macOS/iOS:**\n- [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/re",
+      "published": "2026-12-10T16:20:36Z",
+      "score": 48,
+      "category": "releases",
+      "weight": 8,
+      "tag": "b13146",
+      "sentiment": "neutral",
+      "thumbnail": "https://opengraph.githubassets.com/1e866ceb978e2e2c655ef457491bbe9a5fcfe65b5042c0084cc48db99c815fa7/ggml-org/llama.cpp/releases/tag/b13146",
+      "cluster_id": "b6ae9e10-0666-5b4f-9f04-30131e21026d",
+      "cluster_size": 2,
+      "cluster_topics": [
+        "llama",
+        "https",
+        "attestations",
+        "cpp",
+        "github"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "ggml/llama.cpp releases: b13146",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13146",
+        "description": "<details open>\n\nmoe-cache : look up and fill the cache within the graph (#33963)\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml-org/llama.cpp/attestations/79355293>\n\n**macOS/iOS:**\n- [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/re",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-10T16:20:36Z",
+        "dateModified": "2026-12-10T16:20:36Z",
+        "author": {
+          "@type": "Organization",
+          "name": "ggml/llama.cpp releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 27,
+        "articleBody": "<details open>\n\nmoe-cache : look up and fill the cache within the graph (#33963)\n\n</details>\n\n**Website:**\n- <https://llama.app>\n\n**Attestations:**\n- <https://github.com/ggml-org/llama.cpp/attestations/79355293>\n\n**macOS/iOS:**\n- [macOS Apple Silicon (arm64)](https://github.com/ggml-org/llama.cpp/re"
+      }
+    },
+    {
+      "source_id": "ggml_releases",
+      "source_name": "ggml/llama.cpp releases",
+      "title": "ggml/llama.cpp releases: b13145",
+      "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13145",
+      "description": "<details open>\n\ndeepseek41: prompt processing optimization (#33578)\n\n* deepseek41: prompt processing optimization\n\n* deepseek41 : fix multi-ubatch SWA masking and rollback margin\n\nAssisted-by: Antigravity\n\n* deepseek41: added support for the DSpark model\n\n* deepseek41: bug fix for the stale KV for D",
+      "published": "2026-12-10T12:54:18Z",
+      "score": 48,
+      "category": "releases",
+      "weight": 8,
+      "tag": "b13145",
+      "sentiment": "neutral",
+      "thumbnail": "https://opengraph.githubassets.com/899135315c01b5805566f4037313bc41f37a7f6f4b0ff5f3b1c944fa20f9f97d/ggml-org/llama.cpp/releases/tag/b13145",
+      "cluster_id": "f5b205f5-806b-533f-8466-9f0f33564373",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "deepseek41",
+        "processing",
+        "optimization",
+        "fix",
+        "prompt"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "ggml/llama.cpp releases: b13145",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13145",
+        "description": "<details open>\n\ndeepseek41: prompt processing optimization (#33578)\n\n* deepseek41: prompt processing optimization\n\n* deepseek41 : fix multi-ubatch SWA masking and rollback margin\n\nAssisted-by: Antigravity\n\n* deepseek41: added support for the DSpark model\n\n* deepseek41: bug fix for the stale KV for D",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-10T12:54:18Z",
+        "dateModified": "2026-12-10T12:54:18Z",
+        "author": {
+          "@type": "Organization",
+          "name": "ggml/llama.cpp releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 42,
+        "articleBody": "<details open>\n\ndeepseek41: prompt processing optimization (#33578)\n\n* deepseek41: prompt processing optimization\n\n* deepseek41 : fix multi-ubatch SWA masking and rollback margin\n\nAssisted-by: Antigravity\n\n* deepseek41: added support for the DSpark model\n\n* deepseek41: bug fix for the stale KV for D"
+      }
+    },
+    {
+      "source_id": "huggingface_transformers_releases",
+      "source_name": "Transformers releases",
+      "title": "Transformers releases: Patch release v5.27.1",
+      "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
+      "description": "# Patch release v5.27.1\r\n\r\nThis patch fixes a few issues for Inkling 2 and other minor problems. See the full list below:\r\n\r\n- Keep the Inkling 2 Loop message gates' down_proj out of quantization (#51740) by @qgallouedec \r\n- Move Inkling 2's relative bias and dynamic conv into named functions (#5137",
+      "published": "2026-12-11T15:38:15Z",
+      "score": 42,
+      "category": "releases",
+      "weight": 7,
+      "tag": "v5.27.1",
+      "sentiment": "neutral",
+      "thumbnail": "https://opengraph.githubassets.com/edf6ff46e813ca46bf5b0d5165de286d15ee4b13ec58b3cb6b0248b87f4014ec/huggingface/transformers/releases/tag/v5.27.1",
+      "cluster_id": "845ac3c1-8975-5475-a3d9-a9218d193793",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "inkling",
+        "patch",
+        "release",
+        "transformers",
+        "few"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Transformers releases: Patch release v5.27.1",
+        "url": "https://github.com/huggingface/transformers/releases/tag/v5.27.1",
+        "description": "# Patch release v5.27.1\r\n\r\nThis patch fixes a few issues for Inkling 2 and other minor problems. See the full list below:\r\n\r\n- Keep the Inkling 2 Loop message gates' down_proj out of quantization (#51740) by @qgallouedec \r\n- Move Inkling 2's relative bias and dynamic conv into named functions (#5137",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-11T15:38:15Z",
+        "dateModified": "2026-12-11T15:38:15Z",
+        "author": {
+          "@type": "Organization",
+          "name": "Transformers releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 50,
+        "articleBody": "# Patch release v5.27.1\r\n\r\nThis patch fixes a few issues for Inkling 2 and other minor problems. See the full list below:\r\n\r\n- Keep the Inkling 2 Loop message gates' down_proj out of quantization (#51740) by @qgallouedec \r\n- Move Inkling 2's relative bias and dynamic conv into named functions (#5137"
+      }
+    },
+    {
+      "source_id": "hn_show_ai_7d",
+      "source_name": "Show HN AI 7d",
+      "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+      "url": "https://eraofai.org/",
+      "description": "",
+      "published": "2026-12-12T01:34:36+00:00",
+      "score": 37,
+      "category": "open_source",
+      "weight": 9,
+      "points": 37,
+      "comments_url": "https://news.ycombinator.com/item?id=50861666",
+      "sentiment": "neutral",
+      "thumbnail": "https://eraofai.org/og.png",
+      "cluster_id": "02d8d72d-4a0e-5d46-8996-8e6353b1c04a",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "era",
+        "timeline",
+        "since",
+        "show",
+        "artificial"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+        "url": "https://eraofai.org/",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-12T01:34:36+00:00",
+        "dateModified": "2026-12-12T01:34:36+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "Show HN AI 7d",
+          "url": "https://eraofai.org"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "open_source",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "mit_technology_review_ai",
+      "source_name": "MIT Technology Review AI",
+      "title": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+      "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to",
+      "published": "Fri, 11 Dec 2026 13:10:00 +0000",
+      "score": 32,
+      "category": "industry",
+      "weight": 8,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ivf-stepb.jpg?resize=1200,600",
+      "cluster_id": "0c8a4d9c-8b1a-5859-8f04-c3957f7573ef",
+      "cluster_size": 2,
+      "cluster_topics": [
+        "ivf",
+        "infiltrating",
+        "don",
+        "know",
+        "actually"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan",
+        "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/",
+        "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to",
+        "keywords": "AI, tech, news",
+        "datePublished": "Fri, 11 Dec 2026 13:10:00 +0000",
+        "dateModified": "Fri, 11 Dec 2026 13:10:00 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "industry",
+        "inLanguage": "en-US",
+        "wordCount": 47,
+        "articleBody": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI is infiltrating IVF. We don’t know if it’s actually helping. Artificial intelligence is rapidly infiltrating medicine—and it might even be able to"
+      }
+    },
+    {
+      "source_id": "mit_technology_review_ai",
+      "source_name": "MIT Technology Review AI",
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "description": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI",
+      "published": "Fri, 11 Dec 2026 10:00:00 +0000",
+      "score": 32,
+      "category": "industry",
+      "weight": 8,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/ivf-stepb.jpg?resize=1200,600",
+      "cluster_id": "0c8a4d9c-8b1a-5859-8f04-c3957f7573ef",
+      "cluster_size": 2,
+      "cluster_topics": [
+        "ivf",
+        "infiltrating",
+        "don",
+        "know",
+        "actually"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+        "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+        "description": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI",
+        "keywords": "AI, tech, news",
+        "datePublished": "Fri, 11 Dec 2026 10:00:00 +0000",
+        "dateModified": "Fri, 11 Dec 2026 10:00:00 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "industry",
+        "inLanguage": "en-US",
+        "wordCount": 47,
+        "articleBody": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI"
+      }
+    },
+    {
+      "source_id": "hn_show_ai_7d",
+      "source_name": "Show HN AI 7d",
+      "title": "Show HN: Pandra – Declarative, portable, and reproducible AI agents",
+      "url": "https://github.com/pandra-io/pandra/",
+      "description": "",
+      "published": "2026-12-11T15:52:00+00:00",
+      "score": 30,
+      "category": "open_source",
+      "weight": 9,
+      "points": 5,
+      "comments_url": "https://news.ycombinator.com/item?id=50854743",
+      "sentiment": "neutral",
+      "thumbnail": "https://repository-images.githubusercontent.com/1354612367/a36e28dd-517a-4d3d-8a15-dbd90334d680",
+      "cluster_id": "1075c97d-da3b-5183-b784-033a368f1005",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "pandra",
+        "declarative",
+        "portable",
+        "reproducible",
+        "show"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Show HN: Pandra – Declarative, portable, and reproducible AI agents",
+        "url": "https://github.com/pandra-io/pandra/",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-11T15:52:00+00:00",
+        "dateModified": "2026-12-11T15:52:00+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "Show HN AI 7d",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "open_source",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "hn_show_ai_7d",
+      "source_name": "Show HN AI 7d",
+      "title": "Show HN: Mouthfle – Guess the spelling of AI-pronounced nonsense words",
+      "url": "https://mouthfle.hahamoment.dev/",
+      "description": "",
+      "published": "2026-12-08T00:49:25+00:00",
+      "score": 30,
+      "category": "open_source",
+      "weight": 9,
+      "points": 5,
+      "comments_url": "https://news.ycombinator.com/item?id=50802843",
+      "sentiment": "neutral",
+      "thumbnail": "https://mouthfle.hahamoment.dev/og.png",
+      "cluster_id": "c70c6fd6-ebc8-5adf-8fe2-88026a6989df",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "mouthfle",
+        "guess",
+        "spelling",
+        "ai-pronounced",
+        "nonsense"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Show HN: Mouthfle – Guess the spelling of AI-pronounced nonsense words",
+        "url": "https://mouthfle.hahamoment.dev/",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-08T00:49:25+00:00",
+        "dateModified": "2026-12-08T00:49:25+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "Show HN AI 7d",
+          "url": "https://mouthfle.hahamoment.dev"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "open_source",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "marktechpost",
+      "source_name": "MarkTechPost",
+      "title": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
+      "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+      "description": "<p>Thinking Machines Lab released Inkling 2 Mini Base, the pretrained checkpoint behind Inkling 2 Mini. The 26.4B looped MoE ships under Apache 2.0 on Hugging Face and Tinker for character and post-training research.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/11/thinking-machines-",
+      "published": "Sat, 12 Dec 2026 00:56:45 +0000",
+      "score": 24,
+      "category": "industry",
+      "weight": 6,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-2-scaled.png",
+      "cluster_id": "372c8bd8-d151-5121-9690-3a7234a1a6bb",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "mini",
+        "base",
+        "inkling",
+        "thinking",
+        "machines"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Thinking Machines Releases Inkling 2 Mini Base, a 26.4B Open Base Model",
+        "url": "https://www.marktechpost.com/2026/12/11/thinking-machines-inkling-2-mini-base/",
+        "description": "<p>Thinking Machines Lab released Inkling 2 Mini Base, the pretrained checkpoint behind Inkling 2 Mini. The 26.4B looped MoE ships under Apache 2.0 on Hugging Face and Tinker for character and post-training research.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/11/thinking-machines-",
+        "keywords": "AI, tech, news",
+        "datePublished": "Sat, 12 Dec 2026 00:56:45 +0000",
+        "dateModified": "Sat, 12 Dec 2026 00:56:45 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "MarkTechPost",
+          "url": "https://www.marktechpost.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "industry",
+        "inLanguage": "en-US",
+        "wordCount": 37,
+        "articleBody": "<p>Thinking Machines Lab released Inkling 2 Mini Base, the pretrained checkpoint behind Inkling 2 Mini. The 26.4B looped MoE ships under Apache 2.0 on Hugging Face and Tinker for character and post-training research.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/11/thinking-machines-"
+      }
+    },
+    {
+      "source_id": "marktechpost",
+      "source_name": "MarkTechPost",
+      "title": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
+      "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+      "description": "<p>Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters. It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-re",
+      "published": "Fri, 11 Dec 2026 12:02:45 +0000",
+      "score": 24,
+      "category": "industry",
+      "weight": 6,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-1-1-scaled.png",
+      "cluster_id": "582095d7-1661-50c3-9ba0-8e1b339ab578",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "diffusion",
+        "zyphra",
+        "zaya1",
+        "active",
+        "parameters"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Zyphra Releases ZAYA1.5-8B-Diffusion: A Self-Speculative MoE Diffusion LLM With 1.3B Active Parameters and Up to 2.1x Faster Decoding",
+        "url": "https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-release/",
+        "description": "<p>Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters. It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-re",
+        "keywords": "AI, tech, news",
+        "datePublished": "Fri, 11 Dec 2026 12:02:45 +0000",
+        "dateModified": "Fri, 11 Dec 2026 12:02:45 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "MarkTechPost",
+          "url": "https://www.marktechpost.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "industry",
+        "inLanguage": "en-US",
+        "wordCount": 35,
+        "articleBody": "<p>Zyphra released ZAYA1.5-8B-Diffusion, an Apache 2.0 MoE diffusion language model with 8.8B total and 1.3B active parameters. It drafts and verifies tokens in 1 forward pass, decoding up to 2.1x faster.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/11/zyphra-zaya1-5-8b-diffusion-re"
+      }
+    }
+  ],
+  "enriched": true,
+  "enriched_at": "2026-12-12T09:00:21.583442+00:00",
+  "enricher_model": "qwen2.5-7b",
+  "clustered": true,
+  "clustered_at": "2026-12-12T09:00:21.663303+00:00",
+  "cluster_threshold": 0.3,
+  "geo_metadata": {
+    "date": "2026-12-12",
+    "generated_at": "2026-12-12T09:00:26.241845+00:00",
+    "schemas_generated": 26,
+    "topics": [],
+    "faq_items": []
+  },
+  "geo_enriched": true,
+  "geo_enriched_at": "2026-12-12T09:00:26.241845+00:00"
+}
