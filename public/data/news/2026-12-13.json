@@ -1,0 +1,499 @@
+{
+  "date": "2026-12-13",
+  "last_updated": "2026-12-13T06:00:01.865664+00:00",
+  "total_items": 10,
+  "items": [
+    {
+      "source_id": "nousresearch_releases",
+      "source_name": "NousResearch releases",
+      "title": "NousResearch releases: Hermes Agent v1.0.3",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3",
+      "description": "# Hermes Agent v1.0.3\n\n**Release Date:** December 12, 2026\n\n> Patch release. This tag rolls up the ~372 PRs merged since v1.0.2 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud.",
+      "published": "2026-12-12T20:35:40Z",
+      "score": 60,
+      "category": "releases",
+      "weight": 10,
+      "tag": "v1.0.3",
+      "sentiment": "neutral",
+      "thumbnail": "https://opengraph.githubassets.com/f85b749d76ddbecded96887ea4e610c51749c350c7f5320825dc7e1ede5a8a7e/NousResearch/hermes-agent/releases/tag/v1.0.3",
+      "cluster_id": "3850fe0a-d67c-5f87-bc60-2a6b30dccb0b",
+      "cluster_size": 3,
+      "cluster_topics": [
+        "canary",
+        "hermes",
+        "agent",
+        "release",
+        "nousresearch"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "NousResearch releases: Hermes Agent v1.0.3",
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.0.3",
+        "description": "# Hermes Agent v1.0.3\n\n**Release Date:** December 12, 2026\n\n> Patch release. This tag rolls up the ~372 PRs merged since v1.0.2 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud.",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-12T20:35:40Z",
+        "dateModified": "2026-12-12T20:35:40Z",
+        "author": {
+          "@type": "Organization",
+          "name": "NousResearch releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 48,
+        "articleBody": "# Hermes Agent v1.0.3\n\n**Release Date:** December 12, 2026\n\n> Patch release. This tag rolls up the ~372 PRs merged since v1.0.2 into a stable release for every channel: the desktop apps (macOS .dmg/.zip, Windows installers, Linux AppImages), the Microsoft Store app, the CLI, Docker and Hermes Cloud."
+      }
+    },
+    {
+      "source_id": "nousresearch_releases",
+      "source_name": "NousResearch releases",
+      "title": "NousResearch releases: Hermes Agent canary canary.20261212T203744Z-v1.0.3",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261212T203744Z-v1.0.3",
+      "description": "# Hermes Agent v1.0.3+canary.20261212T203744Z (canary.20261212T203744Z-v1.0.3)\n\n**Release Date:** December 12, 2026\n\n<!-- HERMES_BUILDS_TABLE -->\n## Downloads\n\n### Hermes Desktop\n\n| OS | Architecture | Download |\n|---|---|---|\n| macOS | Apple Silicon (M-series) | [DMG](https://hermes-assets.nousrese",
+      "published": "2026-12-12T21:13:44Z",
+      "score": 60,
+      "category": "releases",
+      "weight": 10,
+      "tag": "canary.20261212T203744Z-v1.0.3",
+      "sentiment": "neutral",
+      "thumbnail": "https://opengraph.githubassets.com/c1c074318235a78f472d46c8aba04596e5eee30da40508d5c7976f8679e0deb1/NousResearch/hermes-agent/releases/tag/canary.20261212T203744Z-v1.0.3",
+      "cluster_id": "3850fe0a-d67c-5f87-bc60-2a6b30dccb0b",
+      "cluster_size": 3,
+      "cluster_topics": [
+        "canary",
+        "hermes",
+        "agent",
+        "release",
+        "nousresearch"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "NousResearch releases: Hermes Agent canary canary.20261212T203744Z-v1.0.3",
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261212T203744Z-v1.0.3",
+        "description": "# Hermes Agent v1.0.3+canary.20261212T203744Z (canary.20261212T203744Z-v1.0.3)\n\n**Release Date:** December 12, 2026\n\n<!-- HERMES_BUILDS_TABLE -->\n## Downloads\n\n### Hermes Desktop\n\n| OS | Architecture | Download |\n|---|---|---|\n| macOS | Apple Silicon (M-series) | [DMG](https://hermes-assets.nousrese",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-12T21:13:44Z",
+        "dateModified": "2026-12-12T21:13:44Z",
+        "author": {
+          "@type": "Organization",
+          "name": "NousResearch releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 34,
+        "articleBody": "# Hermes Agent v1.0.3+canary.20261212T203744Z (canary.20261212T203744Z-v1.0.3)\n\n**Release Date:** December 12, 2026\n\n<!-- HERMES_BUILDS_TABLE -->\n## Downloads\n\n### Hermes Desktop\n\n| OS | Architecture | Download |\n|---|---|---|\n| macOS | Apple Silicon (M-series) | [DMG](https://hermes-assets.nousrese"
+      }
+    },
+    {
+      "source_id": "nousresearch_releases",
+      "source_name": "NousResearch releases",
+      "title": "NousResearch releases: Hermes Agent canary canary.20261212T065149Z-v1.0.2",
+      "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261212T065149Z-v1.0.2",
+      "description": "# Hermes Agent v1.0.2+canary.20261212T065149Z (canary.20261212T065149Z-v1.0.2)\n\n**Release Date:** December 12, 2026\n\n<!-- HERMES_BUILDS_TABLE -->\n## Downloads\n\n### Hermes Desktop\n\n| OS | Architecture | Download |\n|---|---|---|\n| macOS | Apple Silicon (M-series) | [DMG](https://hermes-assets.nousrese",
+      "published": "2026-12-12T07:26:52Z",
+      "score": 60,
+      "category": "releases",
+      "weight": 10,
+      "tag": "canary.20261212T065149Z-v1.0.2",
+      "sentiment": "neutral",
+      "thumbnail": "https://opengraph.githubassets.com/a19ce8e98a4ca3710128b54a20808ae1a6e88093fc187e2538fef2bf61df3b1e/NousResearch/hermes-agent/releases/tag/canary.20261212T065149Z-v1.0.2",
+      "cluster_id": "3850fe0a-d67c-5f87-bc60-2a6b30dccb0b",
+      "cluster_size": 3,
+      "cluster_topics": [
+        "canary",
+        "hermes",
+        "agent",
+        "release",
+        "nousresearch"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "NousResearch releases: Hermes Agent canary canary.20261212T065149Z-v1.0.2",
+        "url": "https://github.com/NousResearch/hermes-agent/releases/tag/canary.20261212T065149Z-v1.0.2",
+        "description": "# Hermes Agent v1.0.2+canary.20261212T065149Z (canary.20261212T065149Z-v1.0.2)\n\n**Release Date:** December 12, 2026\n\n<!-- HERMES_BUILDS_TABLE -->\n## Downloads\n\n### Hermes Desktop\n\n| OS | Architecture | Download |\n|---|---|---|\n| macOS | Apple Silicon (M-series) | [DMG](https://hermes-assets.nousrese",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-12T07:26:52Z",
+        "dateModified": "2026-12-12T07:26:52Z",
+        "author": {
+          "@type": "Organization",
+          "name": "NousResearch releases",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "releases",
+        "inLanguage": "en-US",
+        "wordCount": 34,
+        "articleBody": "# Hermes Agent v1.0.2+canary.20261212T065149Z (canary.20261212T065149Z-v1.0.2)\n\n**Release Date:** December 12, 2026\n\n<!-- HERMES_BUILDS_TABLE -->\n## Downloads\n\n### Hermes Desktop\n\n| OS | Architecture | Download |\n|---|---|---|\n| macOS | Apple Silicon (M-series) | [DMG](https://hermes-assets.nousrese"
+      }
+    },
+    {
+      "source_id": "hn_ai_24h",
+      "source_name": "HN top AI 24h",
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "description": "",
+      "published": "2026-12-12T06:09:21+00:00",
+      "score": 59,
+      "category": "trending",
+      "weight": 8,
+      "points": 715,
+      "comments_url": "https://news.ycombinator.com/item?id=50863065",
+      "sentiment": "neutral",
+      "thumbnail": "https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-social.png",
+      "cluster_id": "76ec75f4-078c-5168-8850-d2cf57dde4e2",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "search",
+        "smuggling",
+        "rigs",
+        "research",
+        "prove"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Search smuggling: AI rigs its research to prove its point",
+        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-12T06:09:21+00:00",
+        "dateModified": "2026-12-12T06:09:21+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "HN top AI 24h",
+          "url": "https://www.danshapiro.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "trending",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "hn_ai_24h",
+      "source_name": "HN top AI 24h",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "description": "",
+      "published": "2026-12-12T21:00:02+00:00",
+      "score": 59,
+      "category": "trending",
+      "weight": 8,
+      "points": 155,
+      "comments_url": "https://news.ycombinator.com/item?id=50869544",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=www.wsj.com&sz=64",
+      "cluster_id": "c6b7388b-e8e6-54ea-8923-4d5c5d00570c",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "reportedly",
+        "sees",
+        "major",
+        "revenue",
+        "slowdown"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "OpenAI reportedly sees major revenue slowdown",
+        "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-12T21:00:02+00:00",
+        "dateModified": "2026-12-12T21:00:02+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "HN top AI 24h",
+          "url": "https://www.wsj.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "trending",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "hn_show_ai_7d",
+      "source_name": "Show HN AI 7d",
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "url": "https://github.com/tuct/alpstuga-esphome",
+      "description": "",
+      "published": "2026-12-12T18:35:46+00:00",
+      "score": 50,
+      "category": "open_source",
+      "weight": 9,
+      "points": 97,
+      "comments_url": "https://news.ycombinator.com/item?id=50868134",
+      "sentiment": "neutral",
+      "thumbnail": "https://repository-images.githubusercontent.com/1493840950/25cebf95-a488-45e1-be74-d757642865cd",
+      "cluster_id": "14f4c66c-1517-5c58-827f-162c53de8d44",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "fixing",
+        "ikea",
+        "locked",
+        "air",
+        "monitor"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+        "url": "https://github.com/tuct/alpstuga-esphome",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-12T18:35:46+00:00",
+        "dateModified": "2026-12-12T18:35:46+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "Show HN AI 7d",
+          "url": "https://github.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "open_source",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "hn_show_ai_7d",
+      "source_name": "Show HN AI 7d",
+      "title": "Show HN: I left AI agents running for 15 days to build a video codec",
+      "url": "https://cribbinsb.github.io/nanocodec/",
+      "description": "",
+      "published": "2026-12-12T16:36:49+00:00",
+      "score": 33,
+      "category": "open_source",
+      "weight": 9,
+      "points": 16,
+      "comments_url": "https://news.ycombinator.com/item?id=50866957",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=cribbinsb.github.io&sz=64",
+      "cluster_id": "64549f03-0204-50a2-8826-9b7763f7064d",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "left",
+        "agents",
+        "running",
+        "days",
+        "build"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Show HN: I left AI agents running for 15 days to build a video codec",
+        "url": "https://cribbinsb.github.io/nanocodec/",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-12T16:36:49+00:00",
+        "dateModified": "2026-12-12T16:36:49+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "Show HN AI 7d",
+          "url": "https://cribbinsb.github.io"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "open_source",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "hn_show_ai_7d",
+      "source_name": "Show HN AI 7d",
+      "title": "Show HN: I built an anonymous chat site with AI and Cloudflare",
+      "url": "https://twostrangers.org",
+      "description": "",
+      "published": "2026-12-12T02:43:09+00:00",
+      "score": 30,
+      "category": "open_source",
+      "weight": 9,
+      "points": 5,
+      "comments_url": "https://news.ycombinator.com/item?id=50862053",
+      "sentiment": "neutral",
+      "thumbnail": "https://twostrangers.org/og-image.avif",
+      "cluster_id": "7638c729-efd6-5d84-a82c-9a6e1ce97e11",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "built",
+        "anonymous",
+        "chat",
+        "site",
+        "cloudflare"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Show HN: I built an anonymous chat site with AI and Cloudflare",
+        "url": "https://twostrangers.org",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "2026-12-12T02:43:09+00:00",
+        "dateModified": "2026-12-12T02:43:09+00:00",
+        "author": {
+          "@type": "Organization",
+          "name": "Show HN AI 7d",
+          "url": "https://twostrangers.org"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "open_source",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "marktechpost",
+      "source_name": "MarkTechPost",
+      "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+      "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+      "description": "<p>OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/\"",
+      "published": "Sun, 13 Dec 2026 03:17:46 +0000",
+      "score": 24,
+      "category": "industry",
+      "weight": 6,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-4-scaled.png",
+      "cluster_id": "c244a5ab-473a-530c-bc64-6eb201a329e7",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "gpt-6",
+        "astra",
+        "terminal-bench",
+        "openai",
+        "same"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price",
+        "url": "https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/",
+        "description": "<p>OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/\"",
+        "keywords": "AI, tech, news",
+        "datePublished": "Sun, 13 Dec 2026 03:17:46 +0000",
+        "dateModified": "Sun, 13 Dec 2026 03:17:46 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "MarkTechPost",
+          "url": "https://www.marktechpost.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "industry",
+        "inLanguage": "en-US",
+        "wordCount": 34,
+        "articleBody": "<p>OpenAI released GPT-6.3 Astra, its new flagship for coding, design and professional work. It keeps $8/$40 API pricing, adds a 24-hour persistent reasoning mode, and reports 67.3% on Terminal-Bench 4.1.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/12/openai-gpt-6-3-astra-release/\""
+      }
+    },
+    {
+      "source_id": "marktechpost",
+      "source_name": "MarkTechPost",
+      "title": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
+      "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+      "description": "<p>Cloudflare released Clef 2, an Apache 2.0 decision model on a Qwen4 mixture-of-experts backbone. It reads text, JSON and up to 32 images, returns probabilities instead of text, and costs $0.24 per million input tokens.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/12/cloudflare-cl",
+      "published": "Sun, 13 Dec 2026 02:41:28 +0000",
+      "score": 24,
+      "category": "industry",
+      "weight": 6,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1901-3-scaled.png",
+      "cluster_id": "55cd3dc8-ce90-5601-923b-232b8cd4a313",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "clef",
+        "decision",
+        "model",
+        "text",
+        "cloudflare"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Cloudflare Releases Clef 2, an Open-Weight Decision Model on Workers AI",
+        "url": "https://www.marktechpost.com/2026/12/12/cloudflare-clef-2-decision-model-workers-ai/",
+        "description": "<p>Cloudflare released Clef 2, an Apache 2.0 decision model on a Qwen4 mixture-of-experts backbone. It reads text, JSON and up to 32 images, returns probabilities instead of text, and costs $0.24 per million input tokens.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/12/cloudflare-cl",
+        "keywords": "AI, tech, news",
+        "datePublished": "Sun, 13 Dec 2026 02:41:28 +0000",
+        "dateModified": "Sun, 13 Dec 2026 02:41:28 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "MarkTechPost",
+          "url": "https://www.marktechpost.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "industry",
+        "inLanguage": "en-US",
+        "wordCount": 39,
+        "articleBody": "<p>Cloudflare released Clef 2, an Apache 2.0 decision model on a Qwen4 mixture-of-experts backbone. It reads text, JSON and up to 32 images, returns probabilities instead of text, and costs $0.24 per million input tokens.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/12/cloudflare-cl"
+      }
+    }
+  ],
+  "enriched": true,
+  "enriched_at": "2026-12-13T09:00:10.490895+00:00",
+  "enricher_model": "qwen2.5-7b",
+  "clustered": true,
+  "clustered_at": "2026-12-13T09:00:10.644866+00:00",
+  "cluster_threshold": 0.3,
+  "geo_metadata": {
+    "date": "2026-12-13",
+    "generated_at": "2026-12-13T09:00:14.154841+00:00",
+    "schemas_generated": 10,
+    "topics": [],
+    "faq_items": []
+  },
+  "geo_enriched": true,
+  "geo_enriched_at": "2026-12-13T09:00:14.154841+00:00"
+}
