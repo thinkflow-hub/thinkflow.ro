@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "generated_at": "2026-12-13T05:00:08.428650+00:00",
+  "generated_at": "2026-12-13T09:00:22.291774+00:00",
   "results": {
     "nousresearch_releases": {
       "verification_status": "unconfirmed",
@@ -31,19 +31,10 @@
       ]
     },
     "huggingface_blog": {
-      "verification_status": "verified",
-      "sources_count": 2,
+      "verification_status": "unconfirmed",
+      "sources_count": 1,
       "sources": [
-        "Hugging Face Blog",
-        "Latent Space (Substack)"
-      ]
-    },
-    "latent_space": {
-      "verification_status": "verified",
-      "sources_count": 2,
-      "sources": [
-        "MarkTechPost",
-        "Latent Space (Substack)"
+        "Hugging Face Blog"
       ]
     },
     "hn_ai_24h": {
@@ -53,18 +44,10 @@
         "HN top AI 24h"
       ]
     },
-    "hn_llm_24h": {
+    "latent_space": {
       "verification_status": "unconfirmed",
       "sources_count": 1,
       "sources": [
-        "HN top LLM 24h"
-      ]
-    },
-    "marktechpost": {
-      "verification_status": "verified",
-      "sources_count": 2,
-      "sources": [
-        "MarkTechPost",
         "Latent Space (Substack)"
       ]
     },
@@ -73,6 +56,13 @@
       "sources_count": 1,
       "sources": [
         "Show HN AI 7d"
+      ]
+    },
+    "hn_llm_24h": {
+      "verification_status": "unconfirmed",
+      "sources_count": 1,
+      "sources": [
+        "HN top LLM 24h"
       ]
     },
     "mit_technology_review_ai": {
