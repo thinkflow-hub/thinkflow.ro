@@ -1,7 +1,14 @@
 {
   "date": "2026-12-12",
-  "generated_at": "2026-12-15T05:00:08.890358+00:00",
+  "generated_at": "2026-12-15T09:00:39.296701+00:00",
   "results": {
+    "trending_agent": {
+      "verification_status": "unconfirmed",
+      "sources_count": 1,
+      "sources": [
+        "GitHub Trending — AI Agents"
+      ]
+    },
     "nousresearch_releases": {
       "verification_status": "unconfirmed",
       "sources_count": 1,
@@ -21,27 +28,6 @@
       "sources_count": 1,
       "sources": [
         "Show HN AI 7d"
-      ]
-    },
-    "trending_ai": {
-      "verification_status": "unconfirmed",
-      "sources_count": 1,
-      "sources": [
-        "GitHub Trending — AI"
-      ]
-    },
-    "latent_space": {
-      "verification_status": "unconfirmed",
-      "sources_count": 1,
-      "sources": [
-        "Latent Space (Substack)"
-      ]
-    },
-    "marktechpost": {
-      "verification_status": "unconfirmed",
-      "sources_count": 1,
-      "sources": [
-        "MarkTechPost"
       ]
     }
   }
