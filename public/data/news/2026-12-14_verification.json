@@ -1,7 +1,14 @@
 {
   "date": "2026-12-14",
-  "generated_at": "2026-12-17T05:00:08.476741+00:00",
+  "generated_at": "2026-12-17T09:00:36.273492+00:00",
   "results": {
+    "ollama_releases": {
+      "verification_status": "unconfirmed",
+      "sources_count": 1,
+      "sources": [
+        "Ollama releases"
+      ]
+    },
     "openai_blog": {
       "verification_status": "unconfirmed",
       "sources_count": 1,
@@ -35,13 +42,6 @@
       "sources_count": 1,
       "sources": [
         "HN top AI 24h"
-      ]
-    },
-    "ollama_releases": {
-      "verification_status": "unconfirmed",
-      "sources_count": 1,
-      "sources": [
-        "Ollama releases"
       ]
     },
     "ggml_releases": {
