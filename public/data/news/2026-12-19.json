@@ -1,0 +1,1009 @@
+{
+  "date": "2026-12-19",
+  "last_updated": "2026-12-19T06:00:01.620606+00:00",
+  "total_items": 21,
+  "items": [
+    {
+      "source_id": "openai_blog",
+      "source_name": "OpenAI Blog",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "description": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>",
+      "published": "Fri, 18 Dec 2026 11:30:00 GMT",
+      "score": 75,
+      "category": "ai_labs",
+      "weight": 10,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&h=900&fit=fill",
+      "cluster_id": "0494ef44-0c7d-5b01-8a33-ff807dbd7425",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "human",
+        "oversight",
+        "research",
+        "staying",
+        "loop"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "url": "https://openai.com/index/human-oversight-of-ai-research",
+        "description": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>",
+        "keywords": "AI, tech, news",
+        "datePublished": "Fri, 18 Dec 2026 11:30:00 GMT",
+        "dateModified": "Fri, 18 Dec 2026 11:30:00 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "OpenAI Blog",
+          "url": "https://openai.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 22,
+        "articleBody": "<p>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>"
+      }
+    },
+    {
+      "source_id": "openai_blog",
+      "source_name": "OpenAI Blog",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "description": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "score": 75,
+      "category": "ai_labs",
+      "weight": 10,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+      "cluster_id": "64da2d0a-9273-5fca-87b0-5954b04e9dec",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "intelligent",
+        "built",
+        "chatgpt",
+        "learn",
+        "response"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "How we built Intelligent UI in ChatGPT",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui",
+        "description": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>",
+        "keywords": "AI, tech, news",
+        "datePublished": "Fri, 18 Dec 2026 08:00:00 GMT",
+        "dateModified": "Fri, 18 Dec 2026 08:00:00 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "OpenAI Blog",
+          "url": "https://openai.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 20,
+        "articleBody": "<p>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>"
+      }
+    },
+    {
+      "source_id": "openai_blog",
+      "source_name": "OpenAI Blog",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "description": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>",
+      "published": "Fri, 18 Dec 2026 08:00:00 GMT",
+      "score": 75,
+      "category": "ai_labs",
+      "weight": 10,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+      "cluster_id": "55d711b2-e016-5657-abe1-735fa3af90f4",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "gpt-live-1",
+        "full-duplex",
+        "video",
+        "brings",
+        "see"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Introducing GPT-Live-1.2 with full-duplex video",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "description": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>",
+        "keywords": "AI, tech, news",
+        "datePublished": "Fri, 18 Dec 2026 08:00:00 GMT",
+        "dateModified": "Fri, 18 Dec 2026 08:00:00 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "OpenAI Blog",
+          "url": "https://openai.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 25,
+        "articleBody": "<p>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p>"
+      }
+    },
+    {
+      "source_id": "openai_blog",
+      "source_name": "OpenAI Blog",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "description": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>",
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "score": 75,
+      "category": "ai_labs",
+      "weight": 10,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill",
+      "cluster_id": "3fa9983d-f100-5229-84b6-1603530317e1",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "wealth",
+        "small",
+        "firm",
+        "puts",
+        "dots"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+        "description": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>",
+        "keywords": "AI, tech, news",
+        "datePublished": "Fri, 18 Dec 2026 00:00:00 GMT",
+        "dateModified": "Fri, 18 Dec 2026 00:00:00 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "OpenAI Blog",
+          "url": "https://openai.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 18,
+        "articleBody": "<p>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p>"
+      }
+    },
+    {
+      "source_id": "openai_blog",
+      "source_name": "OpenAI Blog",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "description": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "score": 75,
+      "category": "ai_labs",
+      "weight": 10,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
+      "cluster_id": "43059d58-830a-5b8a-826d-22c2e4995338",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "reviews",
+        "gpt-5",
+        "qodo",
+        "fast",
+        "fewer"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+        "url": "https://openai.com/business/customer-stories/qodo",
+        "description": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>",
+        "keywords": "AI, tech, news",
+        "datePublished": "Fri, 18 Dec 2026 00:00:00 GMT",
+        "dateModified": "Fri, 18 Dec 2026 00:00:00 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "OpenAI Blog",
+          "url": "https://openai.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 24,
+        "articleBody": "<p>GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.</p>"
+      }
+    },
+    {
+      "source_id": "openai_blog",
+      "source_name": "OpenAI Blog",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "description": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>",
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "score": 75,
+      "category": "ai_labs",
+      "weight": 10,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+      "cluster_id": "493ac1de-6d82-516a-beba-a11ecc302e5e",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "marketing",
+        "market",
+        "beyond",
+        "means",
+        "turn"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Market beyond your means",
+        "url": "https://openai.com/index/market-beyond-your-means",
+        "description": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>",
+        "keywords": "AI, tech, news",
+        "datePublished": "Fri, 18 Dec 2026 00:00:00 GMT",
+        "dateModified": "Fri, 18 Dec 2026 00:00:00 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "OpenAI Blog",
+          "url": "https://openai.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 21,
+        "articleBody": "<p>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>"
+      }
+    },
+    {
+      "source_id": "openai_blog",
+      "source_name": "OpenAI Blog",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "description": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>",
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "score": 75,
+      "category": "ai_labs",
+      "weight": 10,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&h=900&fit=fill",
+      "cluster_id": "c91dde62-3697-567c-8cce-669b77eefe93",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "inference",
+        "etched",
+        "models",
+        "better",
+        "faster"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "From better models to faster inference with Etched",
+        "url": "https://openai.com/index/faster-inference-with-etched",
+        "description": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>",
+        "keywords": "AI, tech, news",
+        "datePublished": "Fri, 18 Dec 2026 00:00:00 GMT",
+        "dateModified": "Fri, 18 Dec 2026 00:00:00 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "OpenAI Blog",
+          "url": "https://openai.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 26,
+        "articleBody": "<p>OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.</p>"
+      }
+    },
+    {
+      "source_id": "google_ai_blog",
+      "source_name": "Google AI Blog",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp\">Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "published": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "score": 67,
+      "category": "ai_labs",
+      "weight": 9,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero_dKpkCQW.width-1300.png",
+      "cluster_id": "5c02b946-4715-5ac5-91c5-3a7b24d3b510",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "year",
+        "google",
+        "review",
+        "breakthroughs",
+        "era"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+        "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp\">Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+        "keywords": "AI, tech, news",
+        "datePublished": "Fri, 18 Dec 2026 16:00:00 +0000",
+        "dateModified": "Fri, 18 Dec 2026 16:00:00 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "Google AI Blog",
+          "url": "https://blog.google"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 19,
+        "articleBody": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp\">Look back on a year of progress at Google that transformed how people work, create, and solve problems."
+      }
+    },
+    {
+      "source_id": "deepmind_blog",
+      "source_name": "DeepMind Blog",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "description": "",
+      "published": "Wed, 16 Dec 2026 20:03:38 +0000",
+      "score": 67,
+      "category": "ai_labs",
+      "weight": 9,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+      "cluster_id": "845db8fc-8aee-5528-84bb-0f6123cdce07",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "live",
+        "gemini",
+        "pushing",
+        "natural",
+        "conversations"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "Wed, 16 Dec 2026 20:03:38 +0000",
+        "dateModified": "Wed, 16 Dec 2026 20:03:38 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "DeepMind Blog",
+          "url": "https://deepmind.google"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "deepmind_blog",
+      "source_name": "DeepMind Blog",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "description": "",
+      "published": "Wed, 16 Dec 2026 16:00:35 +0000",
+      "score": 67,
+      "category": "ai_labs",
+      "weight": 9,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+      "cluster_id": "d4711ad4-43b6-520e-80df-64a81f1369e9",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "advancing",
+        "cyber",
+        "defense",
+        "titanium",
+        "frontier"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Advancing frontier cyber defense with Gemini Titanium",
+        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "Wed, 16 Dec 2026 16:00:35 +0000",
+        "dateModified": "Wed, 16 Dec 2026 16:00:35 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "DeepMind Blog",
+          "url": "https://deepmind.google"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "deepmind_blog",
+      "source_name": "DeepMind Blog",
+      "title": "Introducing Gemini Helium",
+      "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+      "description": "",
+      "published": "Tue, 08 Dec 2026 14:20:38 +0000",
+      "score": 67,
+      "category": "ai_labs",
+      "weight": 9,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+      "cluster_id": "1f5b05c0-c0b5-56b8-94b9-27afba1da756",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "helium",
+        "introducing",
+        "gemini"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Introducing Gemini Helium",
+        "url": "https://deepmind.google/blog/introducing-gemini-helium/",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "Tue, 08 Dec 2026 14:20:38 +0000",
+        "dateModified": "Tue, 08 Dec 2026 14:20:38 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "DeepMind Blog",
+          "url": "https://deepmind.google"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "huggingface_blog",
+      "source_name": "Hugging Face Blog",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "description": "",
+      "published": "Fri, 18 Dec 2026 00:00:00 GMT",
+      "score": 67,
+      "category": "ai_labs",
+      "weight": 9,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://huggingface.co/blog/assets/qwen4-harness-adapters/thumbnail.png",
+      "cluster_id": "4dfcf8f1-9109-5cda-b2eb-33c02cb31a1c",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "finest",
+        "qwen4",
+        "harness",
+        "adapters",
+        "single"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "description": "",
+        "keywords": "AI, tech, news",
+        "datePublished": "Fri, 18 Dec 2026 00:00:00 GMT",
+        "dateModified": "Fri, 18 Dec 2026 00:00:00 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "Hugging Face Blog",
+          "url": "https://huggingface.co"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 0,
+        "articleBody": ""
+      }
+    },
+    {
+      "source_id": "mistral_blog",
+      "source_name": "Mistral AI",
+      "title": "Agentic Search. More accurate and efficient results from your AI systems.",
+      "url": "https://mistral.ai/news/agentic-search/",
+      "description": "The retrieval layer that helps AI systems navigate, read, and verify information inside even the most complex documents",
+      "published": "Thu, 20 Aug 2026 12:00:17 GMT",
+      "score": 52,
+      "category": "ai_labs",
+      "weight": 7,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://mistral.ai/cms-media/api/media/file/Thumbnail-Blog-Agenticsearch.png",
+      "cluster_id": "da75c291-9d9c-5d66-baeb-52560fd49679",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "systems",
+        "search",
+        "more",
+        "accurate",
+        "results"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Agentic Search. More accurate and efficient results from your AI systems.",
+        "url": "https://mistral.ai/news/agentic-search/",
+        "description": "The retrieval layer that helps AI systems navigate, read, and verify information inside even the most complex documents",
+        "keywords": "AI, tech, news",
+        "datePublished": "Thu, 20 Aug 2026 12:00:17 GMT",
+        "dateModified": "Thu, 20 Aug 2026 12:00:17 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "Mistral AI",
+          "url": "https://mistral.ai"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "ai_labs",
+        "inLanguage": "en-US",
+        "wordCount": 18,
+        "articleBody": "The retrieval layer that helps AI systems navigate, read, and verify information inside even the most complex documents"
+      }
+    },
+    {
+      "source_id": "latent_space",
+      "source_name": "Latent Space (Substack)",
+      "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+      "url": "https://latent.space/p/databricks-unity-ontology/",
+      "description": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+      "published": "Fri, 18 Dec 2026 17:59:00 GMT",
+      "score": 48,
+      "category": "newsletters",
+      "weight": 8,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://latent.space/og/card/post/databricks-unity-ontology/010a47a8ef35af2439194be294bb0c035499ea085c9bccd2e6140dc5882c5266.png",
+      "cluster_id": "a2ed73f8-a2ed-5242-95c3-89279b27553b",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "databricks",
+        "unity",
+        "ontology",
+        "context",
+        "layer"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+        "url": "https://latent.space/p/databricks-unity-ontology/",
+        "description": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+        "keywords": "AI, tech, news",
+        "datePublished": "Fri, 18 Dec 2026 17:59:00 GMT",
+        "dateModified": "Fri, 18 Dec 2026 17:59:00 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "Latent Space (Substack)",
+          "url": "https://latent.space"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "newsletters",
+        "inLanguage": "en-US",
+        "wordCount": 21,
+        "articleBody": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents."
+      }
+    },
+    {
+      "source_id": "import_ai",
+      "source_name": "Import AI (Jack Clark)",
+      "title": "Import AI 477: In which I tell the IMF the Singularity has begun",
+      "url": "https://importai.substack.com/p/import-ai-477-in-which-i-tell-the",
+      "description": "What do you think?",
+      "published": "Mon, 19 Oct 2026 12:31:37 GMT",
+      "score": 48,
+      "category": "newsletters",
+      "weight": 8,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://substackcdn.com/image/fetch/$s_!08ie!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbab50107-8241-4342-a473-f546f17cf9a4_1826x1084.png",
+      "cluster_id": "b532f392-85b2-5ed0-b660-16e55b3cd2fd",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "import",
+        "tell",
+        "imf",
+        "singularity",
+        "begun"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Import AI 477: In which I tell the IMF the Singularity has begun",
+        "url": "https://importai.substack.com/p/import-ai-477-in-which-i-tell-the",
+        "description": "What do you think?",
+        "keywords": "AI, tech, news",
+        "datePublished": "Mon, 19 Oct 2026 12:31:37 GMT",
+        "dateModified": "Mon, 19 Oct 2026 12:31:37 GMT",
+        "author": {
+          "@type": "Organization",
+          "name": "Import AI (Jack Clark)",
+          "url": "https://importai.substack.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "newsletters",
+        "inLanguage": "en-US",
+        "wordCount": 4,
+        "articleBody": "What do you think?"
+      }
+    },
+    {
+      "source_id": "mit_technology_review_ai",
+      "source_name": "MIT Technology Review AI",
+      "title": "The Download: Changing Hollywood’s longevity narrative",
+      "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+      "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substan",
+      "published": "Fri, 18 Dec 2026 13:10:00 +0000",
+      "score": 32,
+      "category": "industry",
+      "weight": 8,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/261210_LongevityHollywood.jpg?resize=1200,600",
+      "cluster_id": "01cf23b9-db6f-5a91-8443-c2f5a920b5cc",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "download",
+        "longevity",
+        "changing",
+        "hollywood",
+        "narrative"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "The Download: Changing Hollywood’s longevity narrative",
+        "url": "https://www.technologyreview.com/2026/12/18/1154095/the-download-longevity-image-anthropic-claude-biology/",
+        "description": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substan",
+        "keywords": "AI, tech, news",
+        "datePublished": "Fri, 18 Dec 2026 13:10:00 +0000",
+        "dateModified": "Fri, 18 Dec 2026 13:10:00 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "industry",
+        "inLanguage": "en-US",
+        "wordCount": 49,
+        "articleBody": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Longevity seekers are usually the bad guys. One couple wants to flip the script. Poor Demi Moore. Or, rather, her middle-aged character in The Substan"
+      }
+    },
+    {
+      "source_id": "mit_technology_review_ai",
+      "source_name": "MIT Technology Review AI",
+      "title": "The shocking methane math of the data center boom",
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "description": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google,",
+      "published": "Fri, 18 Dec 2026 10:00:00 +0000",
+      "score": 32,
+      "category": "industry",
+      "weight": 8,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://wp.technologyreview.com/wp-content/uploads/2026/12/h_16495910.jpg?resize=1200,600",
+      "cluster_id": "d6d898f1-118d-569a-b947-77b093f43c8e",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "methane",
+        "computing",
+        "gas",
+        "data",
+        "shocking"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "The shocking methane math of the data center boom",
+        "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+        "description": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google,",
+        "keywords": "AI, tech, news",
+        "datePublished": "Fri, 18 Dec 2026 10:00:00 +0000",
+        "dateModified": "Fri, 18 Dec 2026 10:00:00 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "MIT Technology Review AI",
+          "url": "https://www.technologyreview.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "industry",
+        "inLanguage": "en-US",
+        "wordCount": 50,
+        "articleBody": "In the race to secure AI computing power, some of the biggest tech companies are counting on a type of gas engine that could substantially boost emissions of methane, a powerful greenhouse gas. Developers of large data centers that are or were set to provide computing resources to Anthropic, Google,"
+      }
+    },
+    {
+      "source_id": "marktechpost",
+      "source_name": "MarkTechPost",
+      "title": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
+      "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+      "description": "<p>Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks while a Muse model or your own agent works in the background, costs $0.02 per minute, and scores 87 on the AA index.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/18/meta-muse-realtime-",
+      "published": "Sat, 19 Dec 2026 01:33:27 +0000",
+      "score": 24,
+      "category": "industry",
+      "weight": 6,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-4-1-1024x768.png",
+      "cluster_id": "136831e7-5e47-562a-b7b7-011b84a101ac",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "model",
+        "meta",
+        "muse",
+        "realtime",
+        "voice"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Meta Releases Muse Realtime Voice: Speech-to-Speech Model at $0.02 per Minute",
+        "url": "https://www.marktechpost.com/2026/12/18/meta-muse-realtime-voice-speech-to-speech/",
+        "description": "<p>Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks while a Muse model or your own agent works in the background, costs $0.02 per minute, and scores 87 on the AA index.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/18/meta-muse-realtime-",
+        "keywords": "AI, tech, news",
+        "datePublished": "Sat, 19 Dec 2026 01:33:27 +0000",
+        "dateModified": "Sat, 19 Dec 2026 01:33:27 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "MarkTechPost",
+          "url": "https://www.marktechpost.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "industry",
+        "inLanguage": "en-US",
+        "wordCount": 43,
+        "articleBody": "<p>Meta has released Muse Realtime Voice, a speech-to-speech model on the Meta Model API. It talks while a Muse model or your own agent works in the background, costs $0.02 per minute, and scores 87 on the AA index.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/18/meta-muse-realtime-"
+      }
+    },
+    {
+      "source_id": "marktechpost",
+      "source_name": "MarkTechPost",
+      "title": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+      "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+      "description": "<p>Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/18/google-dee",
+      "published": "Fri, 18 Dec 2026 14:43:28 +0000",
+      "score": 24,
+      "category": "industry",
+      "weight": 6,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=www.marktechpost.com&sz=64",
+      "cluster_id": "7464541d-d763-5035-ab9c-c5150ce59292",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "deepmind",
+        "embeddinggemma",
+        "biomedicine",
+        "embedding",
+        "model"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Google DeepMind Releases EmbeddingGemma for Biomedicine Embedding Model",
+        "url": "https://www.marktechpost.com/2026/12/18/google-deepmind-embeddinggemma-for-biomedicine-open-medical-embedding-model/",
+        "description": "<p>Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/18/google-dee",
+        "keywords": "AI, tech, news",
+        "datePublished": "Fri, 18 Dec 2026 14:43:28 +0000",
+        "dateModified": "Fri, 18 Dec 2026 14:43:28 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "MarkTechPost",
+          "url": "https://www.marktechpost.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "industry",
+        "inLanguage": "en-US",
+        "wordCount": 36,
+        "articleBody": "<p>Google DeepMind released EmbeddingGemma for Biomedicine, an open 740M-parameter embedding model (440M active) that maps medical images, clinical text and single-cell data into 1 space, beating MedSigLIP on 26 of 27 tasks.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/18/google-dee"
+      }
+    },
+    {
+      "source_id": "marktechpost",
+      "source_name": "MarkTechPost",
+      "title": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
+      "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
+      "description": "<p>Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with verified licenses, prices and trade-offs.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/\">Leaving Kilo Code? 5 AI",
+      "published": "Fri, 18 Dec 2026 11:58:44 +0000",
+      "score": 24,
+      "category": "industry",
+      "weight": 6,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": null,
+      "favicon": "https://www.google.com/s2/favicons?domain=www.marktechpost.com&sz=64",
+      "cluster_id": "d4471279-e4f7-52e6-9cfe-7b793876dd4b",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "kilo",
+        "code",
+        "leaving",
+        "switching",
+        "rewrite"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Leaving Kilo Code? 5 AI Coding Agents Developers Are Switching To",
+        "url": "https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/",
+        "description": "<p>Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with verified licenses, prices and trade-offs.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/\">Leaving Kilo Code? 5 AI",
+        "keywords": "AI, tech, news",
+        "datePublished": "Fri, 18 Dec 2026 11:58:44 +0000",
+        "dateModified": "Fri, 18 Dec 2026 11:58:44 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "MarkTechPost",
+          "url": "https://www.marktechpost.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "industry",
+        "inLanguage": "en-US",
+        "wordCount": 30,
+        "articleBody": "<p>Kilo Code's v7 rewrite left some users rolling back to v5. Here are 5 maintained alternatives, with verified licenses, prices and trade-offs.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/18/leaving-kilo-code-5-ai-coding-agents-developers-are-switching-to/\">Leaving Kilo Code? 5 AI"
+      }
+    },
+    {
+      "source_id": "marktechpost",
+      "source_name": "MarkTechPost",
+      "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
+      "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+      "description": "<p>Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/\">Mistral AI R",
+      "published": "Fri, 18 Dec 2026 08:24:50 +0000",
+      "score": 24,
+      "category": "industry",
+      "weight": 6,
+      "format": "article",
+      "sentiment": "neutral",
+      "thumbnail": "https://www.marktechpost.com/wp-content/uploads/2026/12/WP-BLOG-BANNER-1908-1-4-scaled.png",
+      "cluster_id": "3e4c252f-9606-5d71-85db-2abdc30a6aea",
+      "cluster_size": 1,
+      "cluster_topics": [
+        "mistral",
+        "flash",
+        "nano",
+        "open-weight",
+        "moe"
+      ],
+      "schema_org": {
+        "@context": "https://schema.org",
+        "@type": "NewsArticle",
+        "headline": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models",
+        "url": "https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/",
+        "description": "<p>Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/\">Mistral AI R",
+        "keywords": "AI, tech, news",
+        "datePublished": "Fri, 18 Dec 2026 08:24:50 +0000",
+        "dateModified": "Fri, 18 Dec 2026 08:24:50 +0000",
+        "author": {
+          "@type": "Organization",
+          "name": "MarkTechPost",
+          "url": "https://www.marktechpost.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "ThinkFLOW",
+          "url": "https://thinkflow.ro"
+        },
+        "articleSection": "industry",
+        "inLanguage": "en-US",
+        "wordCount": 33,
+        "articleBody": "<p>Mistral AI released Mistral 5 Flash (422B total, 24B active) and Mistral 5 Nano (95B total, 6.7B active), open-weight MoE previews with 1M-token context, co-pretrained with NVIDIA.</p>\n<p>The post <a href=\"https://www.marktechpost.com/2026/12/18/mistral-5-flash-nano-open-weight-moe/\">Mistral AI R"
+      }
+    }
+  ],
+  "enriched": true,
+  "enriched_at": "2026-12-19T09:00:18.032009+00:00",
+  "enricher_model": "qwen2.5-7b",
+  "clustered": true,
+  "clustered_at": "2026-12-19T09:00:18.228551+00:00",
+  "cluster_threshold": 0.3,
+  "geo_metadata": {
+    "date": "2026-12-19",
+    "generated_at": "2026-12-19T09:00:18.988417+00:00",
+    "schemas_generated": 21,
+    "topics": [],
+    "faq_items": []
+  },
+  "geo_enriched": true,
+  "geo_enriched_at": "2026-12-19T09:00:18.988417+00:00"
+}
